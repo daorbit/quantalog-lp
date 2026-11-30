@@ -33,6 +33,8 @@ export const site = {
   orbitExtension:
     "https://chromewebstore.google.com/detail/orbit-ai/ilmdbgnbkgjldhelepoadfkmpahelmkg",
 
+  pexlora: "https://pexlora.daorbit.in",
+
   contactFormSrc:
     "https://forms.daorbit.in/form/6a89a4af44a2ed606590a54a/view",
 } as const;

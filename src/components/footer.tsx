@@ -37,6 +37,7 @@ const columns = [
       { href: "/blog", label: "Blog" },
       { href: "/tools/gst-invoice-generator", label: "GST invoice generator" },
       { href: "/tools/quotation-generator", label: "Quotation generator" },
+      { href: site.pexlora, label: "Pexlora metadata remover" },
     ],
   },
   {
