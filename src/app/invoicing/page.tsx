@@ -30,6 +30,7 @@ import { ProductComparisons } from "@/components/product/product-comparisons";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
 import { site } from "@/lib/site";
+import { seoKeywords } from "@/lib/seo-keywords";
 import { formatDate } from "@/lib/blog";
 import { pageAlternates } from "@/lib/alternates";
 
@@ -177,15 +178,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: META_DESCRIPTION,
   alternates: pageAlternates("/invoicing"),
-  keywords: [
-    "GST invoicing software",
-    "quotation to invoice",
-    "online invoicing software",
-    "quotation software",
-    "estimate to invoice",
-    "GST billing software for small business",
-    "invoice and quotation maker",
-  ],
+  keywords: seoKeywords("invoicing"),
   other: {
     "article:published_time": PUBLISHED,
     "article:modified_time": MODIFIED,

@@ -13,6 +13,7 @@ import { RelatedProducts } from "@/components/product/related-products";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
 import { site } from "@/lib/site";
+import { seoKeywords } from "@/lib/seo-keywords";
 import { pageAlternates } from "@/lib/alternates";
 
 const PATH = "/social";
@@ -98,14 +99,7 @@ export const metadata: Metadata = {
     "article:published_time": PUBLISHED,
     "article:modified_time": MODIFIED,
   },
-  keywords: [
-    "LinkedIn post scheduler",
-    "schedule LinkedIn posts",
-    "recurring LinkedIn posts",
-    "AI-written LinkedIn posts",
-    "social media scheduling tool",
-    "analytics to social content",
-  ],
+  keywords: seoKeywords("social"),
   openGraph: {
     type: "website",
     url: `${site.url}${PATH}`,

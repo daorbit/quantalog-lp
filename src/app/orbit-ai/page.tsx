@@ -23,6 +23,7 @@ import { RelatedProducts } from "@/components/product/related-products";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
 import { site } from "@/lib/site";
+import { seoKeywords } from "@/lib/seo-keywords";
 import { pageAlternates } from "@/lib/alternates";
 
 const PATH = "/orbit-ai";
@@ -122,15 +123,7 @@ export const metadata: Metadata = {
     "article:published_time": PUBLISHED,
     "article:modified_time": MODIFIED,
   },
-  keywords: [
-    "AI analytics assistant",
-    "AI analytics chatbot",
-    "in-app support assistant",
-    "docs-grounded AI assistant",
-    "ask AI about website traffic",
-    "AI SEO assistant",
-    "Orbit AI Chrome extension",
-  ],
+  keywords: seoKeywords("orbitAi"),
   openGraph: {
     type: "website",
     url: `${site.url}${PATH}`,

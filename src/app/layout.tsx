@@ -17,6 +17,7 @@ import { ChristmasBanner } from "@/components/christmas/christmas-banner";
 import { ChristmasIntroGate } from "@/components/christmas/christmas-intro-gate";
 import { isChristmasLive } from "@/lib/christmas";
 import { site } from "@/lib/site";
+import { seoKeywords } from "@/lib/seo-keywords";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], display: "swap", variable: "--font-inter" });
@@ -42,38 +43,7 @@ export const metadata: Metadata = {
     apple: [{ url: "/favicon.png", type: "image/png" }],
   },
 
-  keywords: [
-    "web analytics",
-    "real-time analytics",
-    "privacy-first analytics",
-    "cookieless analytics",
-    "analytics without cookie banner",
-    "GDPR compliant analytics",
-    "no cookie banner analytics",
-    "server side analytics",
-    "first party analytics",
-    "ad blocker proof analytics",
-    "embedded analytics",
-    "white label analytics",
-    "multi-tenant analytics API",
-    "analytics API for SaaS",
-    "client dashboard analytics",
-    "agency analytics reporting",
-    "SEO audit tool",
-    "Lighthouse SEO report",
-    "technical SEO audit",
-    "broken link checker",
-    "Core Web Vitals monitoring",
-    "INP optimization",
-    "Google Analytics alternative",
-    "GA4 alternative",
-    "migrate from Google Analytics",
-    "Plausible alternative",
-    "Matomo alternative",
-    "invoicing software",
-    "GST invoice generator",
-    "quotation software",
-  ],
+  keywords: seoKeywords("home"),
   openGraph: {
     type: "website",
     url: site.url,

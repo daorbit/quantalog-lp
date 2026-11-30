@@ -33,6 +33,7 @@ import { FormIntegrations } from "@/components/product/form-integrations";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
 import { site } from "@/lib/site";
+import { seoKeywords } from "@/lib/seo-keywords";
 import { formatDate } from "@/lib/blog";
 import { pageAlternates } from "@/lib/alternates";
 
@@ -190,23 +191,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: META_DESCRIPTION,
   alternates: pageAlternates("/forms"),
-  keywords: [
-    "form builder with Razorpay payment",
-    "Google Forms with payment option",
-    "registration form with UPI payment",
-    "booking form with Google Meet link",
-    "form to Google Sheets",
-    "form to HubSpot",
-    "Zoho CRM form integration",
-    "form builder",
-    "online form builder",
-    "form analytics",
-    "form drop-off tracking",
-    "form abandonment analytics",
-    "conditional logic forms",
-    "multi-step form builder",
-    "embeddable forms",
-  ],
+  keywords: seoKeywords("forms"),
   other: {
     "article:published_time": PUBLISHED,
     "article:modified_time": MODIFIED,

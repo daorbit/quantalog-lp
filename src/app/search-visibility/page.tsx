@@ -26,6 +26,7 @@ import { RelatedProducts } from "@/components/product/related-products";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
 import { site } from "@/lib/site";
+import { seoKeywords } from "@/lib/seo-keywords";
 import { pageAlternates } from "@/lib/alternates";
 
 const PATH = "/search-visibility";
@@ -161,17 +162,7 @@ export const metadata: Metadata = {
     "article:published_time": PUBLISHED,
     "article:modified_time": MODIFIED,
   },
-  keywords: [
-    "Google Search Console integration",
-    "Search Console dashboard",
-    "Search Console analytics",
-    "Google search performance",
-    "URL inspection tool",
-    "SEO opportunities",
-    "search queries report",
-    "Google index status checker",
-    "Search Console alternative dashboard",
-  ],
+  keywords: seoKeywords("searchVisibility"),
   openGraph: {
     type: "website",
     url: `${site.url}${PATH}`,

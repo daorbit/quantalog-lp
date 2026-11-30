@@ -1,21 +1,14 @@
 import { CalendarCheck, FileText, Receipt } from "lucide-react";
 import type { ProductFeature } from "@/components/product/product-feature-grid";
 import type { Faq } from "@/lib/faqs";
+import { seoKeywords } from "@/lib/seo-keywords";
 
 export const TITLE = "Free quotation generator with GST, no signup";
 
 export const META_DESCRIPTION =
   "Make a GST quotation in your browser: CGST, SGST or IGST worked out, HSN and SAC codes, a valid-until date and a line to accept it. Download a PDF. Free.";
 
-export const KEYWORDS = [
-  "quotation generator",
-  "free quotation maker",
-  "quotation format",
-  "GST quotation format",
-  "online quotation maker",
-  "price quotation template",
-  "quotation with GST",
-];
+export const KEYWORDS = seoKeywords("quotation");
 
 export const LEAD =
   "Fill in your business, your customer and what you are quoting for. GST is worked out the way the invoice will charge it, the total is written in words, and the quote says how long the price holds. Download it as an A4 PDF.";

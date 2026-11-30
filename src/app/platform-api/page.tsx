@@ -15,6 +15,7 @@ import { ApiEndpoints, type ApiEndpoint } from "@/components/product/api-endpoin
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
 import { site } from "@/lib/site";
+import { seoKeywords } from "@/lib/seo-keywords";
 import { pageAlternates } from "@/lib/alternates";
 
 const PUBLISHED = "2025-11-01";
@@ -130,16 +131,7 @@ export const metadata: Metadata = {
     "article:published_time": PUBLISHED,
     "article:modified_time": MODIFIED,
   },
-  keywords: [
-    "white label analytics API",
-    "embedded analytics",
-    "multi-tenant analytics API",
-    "analytics API for SaaS",
-    "embed analytics in my product",
-    "analytics for site builders",
-    "reseller analytics platform",
-    "per-customer analytics provisioning",
-  ],
+  keywords: seoKeywords("platformApi"),
   openGraph: {
     type: "website",
     url: `${site.url}/platform-api`,

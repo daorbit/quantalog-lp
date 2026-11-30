@@ -25,6 +25,7 @@ import { RelatedProducts } from "@/components/product/related-products";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
 import { site } from "@/lib/site";
+import { seoKeywords } from "@/lib/seo-keywords";
 import { pageAlternates } from "@/lib/alternates";
 
 const PUBLISHED = "2025-11-01";
@@ -162,18 +163,7 @@ export const metadata: Metadata = {
     "article:published_time": PUBLISHED,
     "article:modified_time": MODIFIED,
   },
-  keywords: [
-    "SEO audit tool",
-    "free SEO audit",
-    "Lighthouse SEO report",
-    "technical SEO audit",
-    "broken link checker",
-    "structured data validator",
-    "Core Web Vitals monitoring",
-    "on-page SEO checker",
-    "site crawl tool",
-    "competitor SEO comparison",
-  ],
+  keywords: seoKeywords("seoAudits"),
   openGraph: {
     type: "website",
     url: `${site.url}/seo-audits`,

@@ -15,6 +15,7 @@ import { faqPage } from "@/lib/quantalog-apps/schema";
 import { breadcrumbs, graph, ORG_ID, SITE_ID } from "@/lib/schema";
 import { pageAlternates } from "@/lib/alternates";
 import { site } from "@/lib/site";
+import { seoKeywords } from "@/lib/seo-keywords";
 
 const PATH = "/apps";
 const TITLE = "Quantalog Apps and integrations";
@@ -78,13 +79,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: META_DESCRIPTION,
   alternates: pageAlternates(PATH),
-  keywords: [
-    "analytics apps",
-    "website analytics integrations",
-    "lead form integrations",
-    "slack form notifications",
-    "whatsapp form alerts",
-  ],
+  keywords: seoKeywords("apps"),
   openGraph: { type: "website", url: `${site.url}${PATH}`, title: TITLE, description: META_DESCRIPTION },
   twitter: { card: "summary_large_image", title: TITLE, description: META_DESCRIPTION },
 };

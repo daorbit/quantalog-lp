@@ -25,6 +25,7 @@ import { ReportInboxPreview } from "@/components/product/report-inbox-preview";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
 import { site } from "@/lib/site";
+import { seoKeywords } from "@/lib/seo-keywords";
 import { pageAlternates } from "@/lib/alternates";
 
 const PUBLISHED = "2025-11-01";
@@ -139,18 +140,7 @@ export const metadata: Metadata = {
     "article:published_time": PUBLISHED,
     "article:modified_time": MODIFIED,
   },
-  keywords: [
-    "automated client reports",
-    "client reporting tool for agencies",
-    "automated analytics reports",
-    "scheduled analytics email",
-    "client reporting tool",
-    "agency analytics reporting",
-    "WhatsApp analytics report",
-    "analytics report spreadsheet export",
-    "recurring traffic report",
-    "no-login client dashboard",
-  ],
+  keywords: seoKeywords("reports"),
   openGraph: {
     type: "website",
     url: `${site.url}/reports`,
