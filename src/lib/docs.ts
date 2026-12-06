@@ -41,6 +41,7 @@ import { quantalogSeoReports } from "@/content/docs/quantalog-seo-reports";
 import { quantalogInvoicing } from "@/content/docs/quantalog-invoicing";
 import { quantalogCampaigns } from "@/content/docs/quantalog-campaigns";
 import { searchVisibility } from "@/content/docs/search-visibility";
+import { googleAnalytics } from "@/content/docs/google-analytics";
 import { retention } from "@/content/docs/retention";
 import { platformApi } from "@/content/docs/platform-api";
 import { apiReference } from "@/content/docs/api-reference";
@@ -107,6 +108,7 @@ const DOCS: Doc[] = [
   quantalogInvoicing,
   quantalogCampaigns,
   searchVisibility,
+  googleAnalytics,
   emailReports,
   scheduledPosts,
   leadCapture,
