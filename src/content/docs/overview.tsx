@@ -61,7 +61,7 @@ function Body() {
         <Li>
           Your Quantalog numbers sit next to Google Search Console, Google Analytics
           and SEO health. Widgets for a source you haven&apos;t connected show a
-          button to connect it.
+          button that opens its setup in Apps.
         </Li>
       </Ul>
       <P>On tablets the grid uses two columns, and on phones one.</P>

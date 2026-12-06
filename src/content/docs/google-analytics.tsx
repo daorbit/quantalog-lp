@@ -12,20 +12,39 @@ function Body() {
 
       <H2 id="connecting">Connecting Google Analytics</H2>
       <P>
-        Open <b>Apps</b>, find <b>Google Analytics</b> in the{" "}
-        <b>Search &amp; SEO</b> group and press <b>Connect</b>. A Google window
-        asks you to allow Quantalog to see your Google Analytics data. Use a
-        Google account that has at least Viewer access to the property.
+        There is no Google sign-in. Quantalog reads GA4 through its own Google
+        email, which you add to your property as a Viewer. Open <b>Apps</b>, find{" "}
+        <b>Google Analytics</b> in the <b>Search &amp; SEO</b> group, and copy the
+        email shown under <b>Give Quantalog access</b>. Then, in Google Analytics:
       </P>
+      <Ul>
+        <Li>Pick the GA4 property for your website.</Li>
+        <Li>
+          Open <b>Admin</b>, then <b>Property access management</b>, and add a
+          user.
+        </Li>
+        <Li>
+          Paste the email, choose the <b>Viewer</b> role and press <b>Add</b>.
+        </Li>
+      </Ul>
       <P>
-        After you sign in, pick the GA4 property to show. If the account can see
-        only one property, it is picked for you. Every Google Analytics widget in
-        the workspace reads that property, and you can switch it at any time
-        from the same panel.
+        Back in Quantalog, paste the <b>property ID</b> (in GA4 under{" "}
+        <b>Admin</b>, then <b>Property details</b>) and press{" "}
+        <b>Check access</b>. Every Google Analytics widget in the workspace reads
+        that property, and you can switch it at any time from the same panel.
       </P>
+      <Ul>
+        <Li>
+          The property needs a web data stream for a website in this workspace.
+          Add the website in Quantalog first if it isn&apos;t there yet.
+        </Li>
+        <Li>A property can be connected to one Quantalog workspace at a time.</Li>
+      </Ul>
       <Callout>
         Only workspace admins can connect Google Analytics or change the
-        property. Everyone in the workspace sees the widgets.
+        property. Everyone in the workspace sees the widgets. Remove
+        Quantalog&apos;s email in GA4 at any time to stop it reading your
+        property.
       </Callout>
 
       <H2 id="board">Your Google Analytics board</H2>
@@ -44,8 +63,9 @@ function Body() {
 
       <H2 id="widgets">Adding the widgets</H2>
       <P>
-        On Home, press <b>Customize</b> and open the <b>Google Analytics</b>{" "}
-        group. The same widgets are available in custom dashboards.
+        Home shows the main GA4 widgets once a property is connected. To add
+        more, open a custom dashboard, press <b>Add widgets</b> and open the{" "}
+        <b>Google Analytics</b> group.
       </P>
       <Ul>
         <Li>Users, new users, sessions, views, engagement rate, average session and key events, each compared with the period before.</Li>
@@ -63,7 +83,8 @@ function Body() {
       <P>
         Open <b>Google Analytics</b> in Apps and press <b>Disconnect</b>. The
         saved GA4 numbers are deleted and the widgets ask to connect again. Your
-        Google Analytics property is not touched.
+        Google Analytics property is not touched; remove Quantalog&apos;s email
+        under Property access management to take its access away completely.
       </P>
     </>
   );
@@ -72,7 +93,7 @@ function Body() {
 export const googleAnalytics: Doc = {
   slug: "google-analytics",
   title: "Google Analytics",
-  description: "Connect your GA4 property and show its users, sessions, top pages and key events as widgets.",
+  description: "Give Quantalog Viewer access to your GA4 property and show its users, sessions, top pages and key events as widgets.",
   category: "Tracking",
   order: 13.55,
   Body,

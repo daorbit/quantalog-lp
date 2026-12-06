@@ -38,39 +38,45 @@ function Body() {
         Google only collects data from the day a property is verified, so a brand-new property shows little to
         nothing for the first few days — this is expected, not a connection problem.
       </Callout>
-      <P>Two more things to have ready before connecting:</P>
-      <Ul>
-        <Li>You need admin access to the Quantalog workspace to connect Google or change a property.</Li>
-        <Li>The Google account you sign in with must be an owner or full user of the property you just verified.</Li>
-      </Ul>
+      <P>You need admin access to the Quantalog workspace to connect Search Console or change a property.</P>
 
-      <H2 id="connecting">Connecting Google</H2>
+      <H2 id="connecting">Giving Quantalog access</H2>
       <P>
-        Open <b>Search visibility</b> in the sidebar and press <b>Connect with Google</b>, or open{" "}
-        <b>Apps</b>, find <b>Google Search Console</b> under <b>Search &amp; SEO</b> and press{" "}
-        <b>Continue to Google</b>. A Google window opens:
+        There is no Google sign-in. Quantalog reads Search Console through its own Google email, and you add that email
+        to your property the same way you would add a teammate. Open <b>Apps</b>, find <b>Google Search Console</b>{" "}
+        under <b>Search &amp; SEO</b>, and copy the email shown under <b>Give Quantalog access</b>. Then, in Search
+        Console:
       </P>
       <Ul>
-        <Li>Choose the Google account that owns your Search Console property.</Li>
+        <Li>Pick the property for your website.</Li>
         <Li>
-          Tick <b>View and manage Search Console data for your verified sites</b>, then press <b>Continue</b>.
+          Open <b>Settings</b>, then <b>Users and permissions</b>, and press <b>Add user</b>.
+        </Li>
+        <Li>
+          Paste the email and choose <b>Restricted</b>. Choose <b>Full</b> instead if you want to submit sitemaps from
+          Quantalog.
         </Li>
       </Ul>
-      <Callout variant="warn">
-        Google sometimes shows that permission unticked. If you continue without ticking it, the connection fails with
-        a message asking you to tick it — press Connect again and tick the box.
+      <Callout>
+        You can remove the email in Search Console at any time, and Quantalog stops reading that property straight
+        away. Only an owner of the property can add users.
       </Callout>
-      <P>
-        One Google connection covers the whole workspace. Each site in the workspace is then linked to its own property.
-        The Google Search Console page in Apps lists every website with its property: use{" "}
-        <b>Link property</b>, <b>Change</b> or <b>Unlink</b> on any row, switch Google account, or <b>Disconnect</b>.
-      </P>
 
       <H2 id="linking">Linking a property</H2>
       <P>
-        After connecting, Quantalog lists every Search Console property that Google account can see and marks the ones
-        that cover your site&apos;s domain. The best match is selected for you; press <b>Link property</b> to finish.
+        Back in Apps, the Google Search Console page lists every website in the workspace. Press{" "}
+        <b>Link property</b> on a row: Quantalog shows the properties shared with its email that cover that
+        website&apos;s domain, with the best match selected. Press <b>Link property</b> to finish. You can also link
+        from the <b>Search visibility</b> page.
       </P>
+      <Ul>
+        <Li>A property only links to a website whose domain it covers.</Li>
+        <Li>A property can be linked in one Quantalog workspace at a time.</Li>
+        <Li>
+          Use <b>Change</b> or <b>Unlink</b> on any row, or <b>Disconnect</b> to remove Search Console from the
+          workspace.
+        </Li>
+      </Ul>
       <H3 id="property-types">Domain or URL-prefix?</H3>
       <Ul>
         <Li>
@@ -83,11 +89,6 @@ function Body() {
           properties.
         </Li>
       </Ul>
-      <P>
-        Properties on a different domain are listed under <b>Other properties on this account</b>. You can link one
-        with <b>Link anyway</b> — useful when a site&apos;s domain changed — but its Google data will then show for
-        this site.
-      </P>
       <P>
         To use a different property later, open the <b>⋯</b> menu on the Search visibility page and choose{" "}
         <b>Change property</b>.
@@ -233,13 +234,12 @@ function Body() {
       </P>
       <Ul>
         <Li>You need admin access to the Quantalog workspace.</Li>
-        <Li>The connected Google account must be an owner or full user of the property. Restricted users can only view.</Li>
+        <Li>
+          Quantalog&apos;s email needs <b>Full</b> permission on the property. If you raised it from Restricted, link
+          the property again in Apps so Quantalog picks up the change.
+        </Li>
         <Li>The sitemap must sit inside the linked property, for example on the same domain.</Li>
       </Ul>
-      <Callout>
-        Connected before sitemap submission was added? The tab shows <b>Reconnect Google</b>. Press it and allow the
-        new permission once; your linked properties are kept.
-      </Callout>
       <Callout>
         Clicks and visits measure different things. Google counts a click on your search result; Quantalog counts a page
         that actually loaded, from any source. A page with far more views than clicks gets most of its traffic from
@@ -333,8 +333,9 @@ function Body() {
         </Li>
         <Li>Google tokens are encrypted at rest and are never shown in the dashboard.</Li>
         <Li>
-          <b>Disconnect Search visibility</b> in the <b>⋯</b> menu revokes Quantalog&apos;s access with Google and
-          deletes the search data stored for every site in the workspace.
+          <b>Disconnect Search visibility</b> in the <b>⋯</b> menu stops Quantalog reading Search Console and deletes
+          the search data stored for every site in the workspace. Remove Quantalog&apos;s email in Search Console as
+          well if you want to take its access away completely.
         </Li>
       </Ul>
 
@@ -342,13 +343,14 @@ function Body() {
       <H3 id="not-configured">Search visibility isn&apos;t available</H3>
       <P>
         If the page shows that Google Search Console isn&apos;t set up on this deployment, the integration hasn&apos;t
-        been enabled yet — check with your Quantalog administrator. This is separate from connecting your own Google
-        account, which is the next step once it is enabled.
+        been enabled yet — check with your Quantalog administrator.
       </P>
       <H3 id="no-property">No property matches my site</H3>
       <P>
-        The signed-in Google account cannot see a property for your domain. Verify the site in Search Console, or use{" "}
-        <b>Switch account</b> to sign in with the Google account that owns it, then press <b>Refresh</b>.
+        Quantalog can&apos;t see a property for your domain yet. Check that you added Quantalog&apos;s email under{" "}
+        <b>Users and permissions</b> on the property that covers this exact domain (with or without <code>www</code>
+        for URL-prefix properties), then press <b>Refresh</b>. If it says the property is linked in another workspace,
+        unlink it there first.
       </P>
       <H3 id="no-data">The reports are empty</H3>
       <P>
@@ -362,10 +364,10 @@ function Body() {
         <code>www</code> address on a property without it. Use <b>Inspect in Search Console</b> on the card to check it
         directly.
       </P>
-      <H3 id="reconnect">&ldquo;Reconnect Search visibility&rdquo;</H3>
+      <H3 id="reconnect">&ldquo;Quantalog lost access&rdquo;</H3>
       <P>
-        Google access stopped working — the permission was removed from the Google account, or the account lost access
-        to the property. Press <b>Reconnect Google</b>; your linked properties are kept.
+        Quantalog&apos;s email was removed from the property in Search Console. Add it again under{" "}
+        <b>Users and permissions</b>; your linked properties are kept.
       </P>
     </>
   );
@@ -375,7 +377,7 @@ export const searchVisibility: Doc = {
   slug: "search-visibility",
   title: "Search visibility",
   description:
-    "Connect Google Search Console to see clicks, impressions, rankings, insights and index status next to your traffic.",
+    "Give Quantalog access to Google Search Console to see clicks, impressions, rankings, insights and index status next to your traffic.",
   category: "Tracking",
   order: 13.5,
   Body,

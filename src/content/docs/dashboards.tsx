@@ -50,6 +50,13 @@ function Body() {
           <b>Save changes</b>, or throw them away with <b>Discard</b>.
         </Li>
         <Li>
+          When you view a dashboard, numbers sit in a row across the top. Widgets
+          two or more columns wide stack in a wide column on the left, and
+          one-column widgets in a narrow column on the right, so there are never
+          gaps between them. Each widget shows where its data comes from and has
+          its own refresh button.
+        </Li>
+        <Li>
           <b>Edit with Orbit</b> reopens the studio on an existing dashboard, so
           you can ask for changes like &ldquo;add a world map and drop the
           browsers panel&rdquo;.

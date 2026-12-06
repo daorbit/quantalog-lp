@@ -199,11 +199,17 @@ export function GoogleDataSection() {
           them only to create your account and sign you in.
         </Li>
         <Li>
-          <b>Google Search Console</b> (<Code>webmasters</Code>) — we show clicks, impressions,
-          rankings, index status and sitemaps for the properties you link. The only change we make
-          to your Search Console account is submitting or removing a sitemap, and only when you ask
-          us to. We store the connected email address, encrypted tokens, the properties you link and
-          cached reports, which expire automatically.
+          <b>Google Search Console</b> (<Code>webmasters</Code>) — you add {site.name}&apos;s Google
+          service account email to a property under Users and permissions; we never sign in to your
+          Google account. We show clicks, impressions, rankings, index status and sitemaps for the
+          properties you link. The only change we make to your Search Console account is submitting
+          or removing a sitemap, and only when you ask us to and gave the email Full permission. We
+          store the properties you link and cached reports, which expire automatically.
+        </Li>
+        <Li>
+          <b>Google Analytics</b> (<Code>analytics.readonly</Code>) — you add the same service account
+          email to a GA4 property as a Viewer. We read reports for the one property you connect and
+          never change it. We store its id and name and cached reports, which expire automatically.
         </Li>
         <Li>
           <b>Google Business Profile</b> (<Code>business.manage</Code>) — we read your locations and
@@ -214,8 +220,10 @@ export function GoogleDataSection() {
         </Li>
       </Ul>
       <P>
-        Disconnecting Search Console or Business Profile in {site.name} revokes the token with Google
-        and deletes the tokens and all the data listed for that service.
+        Disconnecting Business Profile in {site.name} revokes the token with Google and deletes the
+        tokens and all the data listed for it. Disconnecting Search Console or Google Analytics
+        deletes all the data listed for that service; remove the service account email in Google to
+        take away its access as well.
       </P>
     </>
   );
