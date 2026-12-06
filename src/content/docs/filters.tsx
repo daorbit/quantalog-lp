@@ -26,7 +26,7 @@ function Body() {
       <H2 id="dimensions">Filterable dimensions</H2>
       <P>
         Page, referrer, country, language, device, browser, OS, UTM source, and UTM
-        campaign. The real-time &quot;Right now&quot; count stays unfiltered — it
+        campaign. The real-time &quot;Online right now&quot; count stays unfiltered — it
         always reflects everyone currently on the site.
       </P>
 

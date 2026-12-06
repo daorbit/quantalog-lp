@@ -42,6 +42,30 @@ function Body() {
         changes automatically. No consent banner required.
       </Callout>
 
+      <H2 id="home">Your Home page</H2>
+      <P>
+        Home is a fixed overview of your most useful widgets. Each widget shows the
+        logo of where its numbers come from (Quantalog, Google Search Console or
+        Google Analytics) and has its own refresh button. To build your own layout,
+        create a <A href="/docs/dashboards">dashboard</A>.
+      </P>
+      <Ul>
+        <Li>
+          <b>Online right now</b> shows how many people are on your sites and which
+          pages they are reading. It is always on Home.
+        </Li>
+        <Li>
+          <b>Countries</b> shows where your visitors are on a world map. Click a
+          country to filter your analytics.
+        </Li>
+        <Li>
+          Your Quantalog numbers sit next to Google Search Console, Google Analytics
+          and SEO health. Widgets for a source you haven&apos;t connected show a
+          button to connect it.
+        </Li>
+      </Ul>
+      <P>On tablets the grid uses two columns, and on phones one.</P>
+
       <H2 id="next">Where to next</H2>
       <Ul>
         <Li>
