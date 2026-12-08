@@ -14,7 +14,6 @@ import { PlansProvider } from "@/components/plans-provider";
 import { ContactFormPrewarm } from "@/components/contact-form-prewarm";
 import { GoogleTranslate } from "@/components/language/google-translate";
 import { ChristmasBanner } from "@/components/christmas/christmas-banner";
-import { ChristmasIntroGate } from "@/components/christmas/christmas-intro-gate";
 import { isChristmasLive } from "@/lib/christmas";
 import { site } from "@/lib/site";
 import { seoKeywords } from "@/lib/seo-keywords";
@@ -125,8 +124,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <OrbitBubble />
 
           <ContactFormPrewarm />
-
-          {isChristmasLive && <ChristmasIntroGate />}
         </ThemeProvider>
 
         <GoogleTranslate />
