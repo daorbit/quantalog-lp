@@ -55,10 +55,10 @@ function Body() {
         show it as a <b>table</b>, <b>bars</b>, <b>donut</b> or <b>columns</b>.
       </P>
       <Ul>
-        <Li>Drag a widget by its title to move it, drop it on another widget to stack them as tabs, or drop it on an edge to split.</Li>
-        <Li>Drag the gap between widgets to resize them.</Li>
-        <Li>Switch the metric or the chart type from the widget's header, or expand it to fill the board.</Li>
-        <Li>Your layout is saved in this browser. <b>Reset layout</b> brings back the default board.</Li>
+        <Li>Drag a widget by its header and drop it on any side of another widget to place it there.</Li>
+        <Li>Drag the gap between widgets to resize them, and the handle under the board to make it taller.</Li>
+        <Li>Switch the chart type, expand a widget or remove it from the <b>⋯</b> menu in its header.</Li>
+        <Li>The layout is saved for the whole workspace, so everyone sees the same board. Editors and above can change it; <b>Lock layout</b> stops accidental moves.</Li>
       </Ul>
 
       <H2 id="widgets">Adding the widgets</H2>
