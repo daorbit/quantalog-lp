@@ -56,6 +56,11 @@ export const productNav = [
     blurb: "Google Search Console clicks, rankings and index status",
   },
   {
+    href: "/google-analytics-search-console",
+    label: "GA4 & Search Console",
+    blurb: "Google Analytics and Search Console beside your own traffic",
+  },
+  {
     href: "/reports",
     label: "Reports",
     blurb: "Scheduled email and WhatsApp summaries for clients",

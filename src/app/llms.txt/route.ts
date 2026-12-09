@@ -26,7 +26,7 @@ export async function GET(): Promise<Response> {
     "",
     link("Home", "/", site.tagline),
     ...productNav.map((n) => link(n.label, n.href, n.blurb)),
-    link("Pricing", "/#pricing", "Plans and limits, including the free tier"),
+    link("Pricing", "/plans", "Plans and limits, including the free tier"),
     "",
     "## Free tools",
     "",

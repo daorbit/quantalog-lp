@@ -15,6 +15,7 @@ export const PRODUCT_MARKS: Record<string, AppMarkSpec> = {
   "/analytics": { kind: "product", file: "quantalog-analytics.svg" },
   "/seo-audits": { kind: "product", file: "quantalog-seo-audits.svg" },
   "/search-visibility": { kind: "product", file: "quantalog-search-visibility.svg" },
+  "/google-analytics-search-console": { kind: "logo", file: "google-analytics" },
   "/reports": { kind: "product", file: "quantalog-reports.svg" },
   "/orbit-ai": { kind: "product", file: "quantalog-orbit.svg" },
   "/social": { kind: "product", file: "quantalog-social-posts.svg" },

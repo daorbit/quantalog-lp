@@ -1,18 +1,18 @@
 "use client";
 
+import { useMemo } from "react";
 import { Check } from "lucide-react";
 import { useInView } from "../use-in-view";
 import { useReducedMotion } from "../use-reduced-motion";
-import { ASSISTANT_CHATS } from "./assistant-chats";
+import { ASSISTANT_CHATS, type AssistantChat as Chat } from "./assistant-chats";
 import { useChatScript } from "./use-chat-script";
 
-const ANSWER_LENGTHS = ASSISTANT_CHATS.map((c) => c.answer.length);
-
-export function AssistantChat() {
+export function AssistantChat({ chats = ASSISTANT_CHATS }: { chats?: readonly Chat[] }) {
   const { ref, inView } = useInView<HTMLDivElement>(0.35, false);
   const still = useReducedMotion();
-  const { index, phase, typed } = useChatScript(ANSWER_LENGTHS, inView && !still);
-  const chat = ASSISTANT_CHATS[index];
+  const answerLengths = useMemo(() => chats.map((c) => c.answer.length), [chats]);
+  const { index, phase, typed } = useChatScript(answerLengths, inView && !still);
+  const chat = chats[index];
 
   const showTool = still || phase !== "ask";
   const showAnswer = still || phase === "answer" || phase === "hold";
@@ -21,7 +21,7 @@ export function AssistantChat() {
   return (
     <div ref={ref} className="mx-auto w-full max-w-lg">
       <p key={`h${index}`} className="chat-in flex items-center gap-2.5 text-[14px] font-semibold text-fg">
-        <img src={chat.logo} alt={chat.assistant} width={22} height={22} className="h-5.5 w-5.5" />
+        <img src={chat.logo} alt={chat.assistant} width={22} height={22} className="h-5.5 w-5.5 rounded-md" />
         {chat.assistant}
         <span className="font-normal text-fg-faint">with Quantalog connected</span>
       </p>

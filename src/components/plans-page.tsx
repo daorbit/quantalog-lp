@@ -7,9 +7,10 @@ import { PlanCard } from "./plan-card";
 import { usePlans } from "./plans-provider";
 import { IntegrationLogo } from "./integration-logos";
 import { ProviderSignup } from "./provider-signup";
+import { BillingControls } from "./pricing/billing-controls";
 import { site } from "@/lib/site";
 import {
-  CURRENCIES, FEATURED_SLUG, MAX_SITES_PER_WORKSPACE,
+  FEATURED_SLUG, MAX_SITES_PER_WORKSPACE,
   allFeatures, detectCurrency, formatPrice,
 } from "@/lib/plans";
 import type { Currency, ResolvedPlan } from "@/lib/plans";
@@ -98,48 +99,8 @@ export function PlansPage() {
         </p>
       </div>
 
-      <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-        <div className="glass inline-flex items-center gap-1 rounded-full p-1">
-          {CURRENCIES.map((c) => (
-            <button
-              key={c}
-              type="button"
-              onClick={() => setCurrency(c)}
-              className={`rounded-full px-3.5 py-1.5 text-[13px] font-medium transition ${
-                currency === c
-                  ? "bg-surface-raised text-fg shadow-soft"
-                  : "text-fg-muted hover:text-fg"
-              }`}
-            >
-              {c}
-            </button>
-          ))}
-        </div>
-
-        <div className="flex items-center gap-2.5 text-[13px]">
-          <span className={yearly ? "text-fg-muted" : "text-fg"}>Monthly</span>
-          <button
-            type="button"
-            role="switch"
-            aria-checked={yearly}
-            aria-label="Bill yearly"
-            onClick={() => setYearly((v) => !v)}
-            /* 20px tall is well under the 44px touch target guideline; the
-               ::after pseudo-element grows the hit area without disturbing the
-               switch's own dimensions. */
-            className={`relative h-5 w-9 shrink-0 rounded-full border transition-colors duration-200 after:absolute after:left-1/2 after:top-1/2 after:h-11 after:w-11 after:-translate-x-1/2 after:-translate-y-1/2 after:content-[''] ${
-              yearly ? "border-accent/50 bg-accent/25" : "border-border bg-surface"
-            }`}
-          >
-            <span
-              className={`absolute top-0.5 h-3.5 w-3.5 rounded-full transition-all duration-200 ${
-                yearly ? "left-4.5 bg-accent" : "left-0.5 bg-fg-faint"
-              }`}
-            />
-          </button>
-          <span className={yearly ? "text-fg" : "text-fg-muted"}>Yearly</span>
-          <span className="text-fg-faint">2 months free with annual</span>
-        </div>
+      <div className="mt-8 flex">
+        <BillingControls currency={currency} onCurrency={setCurrency} yearly={yearly} onYearly={setYearly} />
       </div>
 
       {/* A skeleton in the shape of the cards rather than a spinner: the

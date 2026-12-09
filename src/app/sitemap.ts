@@ -19,6 +19,7 @@ const STATIC_ROUTES: { path: string; changeFrequency: Entry["changeFrequency"]; 
   { path: "/analytics", changeFrequency: "monthly", priority: 0.8 },
   { path: "/seo-audits", changeFrequency: "monthly", priority: 0.8 },
   { path: "/search-visibility", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/google-analytics-search-console", changeFrequency: "monthly", priority: 0.8 },
   { path: "/forms", changeFrequency: "monthly", priority: 0.8 },
   { path: "/invoicing", changeFrequency: "monthly", priority: 0.8 },
   { path: "/tools/gst-invoice-generator", changeFrequency: "monthly", priority: 0.8 },

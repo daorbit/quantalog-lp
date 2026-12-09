@@ -13,7 +13,10 @@ function Body() {
         &quot;add a task for Priya to call back the three newest leads&quot;.
       </P>
       <P>
-        The connection covers <b>one workspace</b>. The assistant can look
+        One connection can cover <b>every workspace you belong to</b>, or just
+        one: you choose on the Quantalog sign-in screen. With all workspaces,
+        the assistant first lists them, then reads from the one you ask about,
+        and workspaces you join later are included too. The assistant can look
         things up, and it can add and update tasks and your notes. It cannot
         delete anything, and it cannot change forms, responses, settings or
         anything else in Quantalog.
@@ -21,10 +24,20 @@ function Body() {
 
       <H2 id="connector-url">The connector URL</H2>
       <P>
-        Both assistants use the same address. You can also copy it from{" "}
-        <b>Apps → Claude</b> or <b>Apps → ChatGPT</b> in the dashboard.
+        Every assistant and developer tool uses this address. In the dashboard,
+        click <b>Connect AI tools</b> at the bottom of the sidebar (or open{" "}
+        <b>Apps</b> and pick the tool) to copy the URL for your workspace,
+        along with setup steps for each tool.
       </P>
-      <Pre label="Connector URL">{"https://quantalog-be.daorbit.in/mcp"}</Pre>
+      <Pre label="Connector URL">{"https://quantalog-be.daorbit.in/mcp/claude"}</Pre>
+      <P>
+        The last part names the tool (<Code>claude</Code>, <Code>chatgpt</Code>,{" "}
+        <Code>claude-code</Code>, <Code>codex</Code>, <Code>gemini</Code>,{" "}
+        <Code>cursor</Code>, <Code>vscode</Code> or <Code>windsurf</Code>) so
+        the dashboard can show which tool is connected. The URL is the same for
+        all your workspaces. Older URLs that include a workspace id keep
+        working for that one workspace.
+      </P>
       <P>
         It speaks the open <A href="https://modelcontextprotocol.io">Model Context Protocol</A>{" "}
         (MCP), which is how both assistants talk to outside apps.
@@ -78,6 +91,44 @@ function Body() {
         Settings.
       </Callout>
 
+      <H2 id="developer-tools">Connect a developer tool</H2>
+      <P>
+        Claude Code, Codex, Gemini CLI, Cursor, VS Code (GitHub Copilot) and
+        Windsurf connect the same way. Copy the URL from{" "}
+        <b>Connect AI tools</b>, add it to the tool, then sign in to Quantalog
+        in the browser tab that opens and click <b>Allow access</b>.
+      </P>
+      <H3 id="claude-code">Claude Code</H3>
+      <Pre label="Terminal">{"claude mcp add --transport http quantalog <your URL>"}</Pre>
+      <P>
+        Start Claude Code, type <Code>/mcp</Code>, pick <Code>quantalog</Code>{" "}
+        and choose <b>Authenticate</b>.
+      </P>
+      <H3 id="codex">Codex</H3>
+      <Pre label="Terminal">{"codex mcp add quantalog --url <your URL>\ncodex mcp login quantalog"}</Pre>
+      <H3 id="gemini-cli">Gemini CLI</H3>
+      <Pre label="Terminal">{"gemini mcp add --transport http quantalog <your URL>"}</Pre>
+      <P>
+        Start Gemini CLI and type <Code>/mcp auth quantalog</Code>.
+      </P>
+      <H3 id="cursor">Cursor</H3>
+      <P>
+        Click <b>Add to Cursor</b> in the dashboard, or add the server to{" "}
+        <Code>~/.cursor/mcp.json</Code>, then click <b>Connect</b> next to it in
+        Cursor&apos;s MCP settings.
+      </P>
+      <Pre label="~/.cursor/mcp.json">{'{\n  "mcpServers": {\n    "quantalog": { "url": "<your URL>" }\n  }\n}'}</Pre>
+      <H3 id="vscode">VS Code</H3>
+      <P>
+        Click <b>Add to VS Code</b> in the dashboard, or add the server to{" "}
+        <Code>.vscode/mcp.json</Code>. Start it, allow the sign-in, and use it
+        from Copilot Chat in agent mode.
+      </P>
+      <Pre label=".vscode/mcp.json">{'{\n  "servers": {\n    "quantalog": { "type": "http", "url": "<your URL>" }\n  }\n}'}</Pre>
+      <H3 id="windsurf">Windsurf</H3>
+      <Pre label="~/.codeium/windsurf/mcp_config.json">{'{\n  "mcpServers": {\n    "quantalog": { "serverUrl": "<your URL>" }\n  }\n}'}</Pre>
+      <P>Refresh the MCP servers in Cascade and choose <b>Sign in</b>.</P>
+
       <H2 id="what-it-can-read">What the assistant can read</H2>
       <P>
         The consent screen lists exactly what you are granting. Everything is
@@ -104,6 +155,18 @@ function Body() {
           <b>Website analytics</b> — visitors, pageviews, sessions, bounce rate,
           top pages, referrers, countries and devices. Your plan&apos;s date
           ranges still apply.
+        </Li>
+        <Li>
+          <b>Google Analytics (GA4)</b> — when a GA4 property is connected in{" "}
+          <b>Apps</b>: users, sessions, views, engagement and key events for any
+          date range with the previous period, breakdowns by source, campaign,
+          page, event, country or device, and realtime users.
+        </Li>
+        <Li>
+          <b>Google Search Console</b> — when a property is linked: clicks,
+          impressions, CTR and position with the previous period, queries,
+          pages, countries and devices, and opportunities such as quick wins
+          and falling pages. Your plan&apos;s search history limit applies.
         </Li>
         <Li>
           <b>Tasks</b> — the board&apos;s columns, every task&apos;s status,
@@ -141,9 +204,9 @@ function Body() {
         applies. Each connection can make up to 20 changes a minute.
       </Callout>
       <P>
-        Connections made before tasks and notes were added keep their old,
-        read-only permissions. To add the new ones, disconnect and connect
-        again.
+        Connections made before tasks, notes, Google Analytics or Search
+        Console were added keep their old permissions. To add the new ones,
+        disconnect and connect again.
       </P>
 
       <H2 id="try-asking">Things to ask</H2>
@@ -153,6 +216,8 @@ function Body() {
         <Li>How many leads are still in the &quot;new&quot; stage?</Li>
         <Li>How many bookings are coming up this week?</Li>
         <Li>Summarise my website traffic for the last 7 days and compare it with the week before.</Li>
+        <Li>Which campaigns brought the most sessions in Google Analytics last month?</Li>
+        <Li>Which pages lost the most Google search clicks this month?</Li>
         <Li>What tasks are due this week, and which are assigned to me?</Li>
         <Li>Create a task to follow up with each lead in the &quot;qualified&quot; stage.</Li>
         <Li>Mark task #12 as done and add a checklist to #14.</Li>
@@ -193,10 +258,10 @@ function Body() {
 
       <H2 id="disconnect">Disconnecting</H2>
       <P>
-        In the dashboard, open <b>Apps</b>, choose <b>Claude</b> or{" "}
-        <b>ChatGPT</b>, and click <b>Disconnect</b> next to the connection. Access
-        ends at once. Removing the connector inside Claude or ChatGPT also stops
-        it on their side.
+        In the dashboard, click <b>Connect AI tools</b> in the sidebar, choose
+        the tool, and click <b>Disconnect</b> next to the connection. Access
+        ends at once. Removing the connector inside the tool also stops it on
+        their side.
       </P>
 
       <H2 id="troubleshooting">Troubleshooting</H2>
@@ -224,9 +289,9 @@ function Body() {
 
 export const aiAssistants: Doc = {
   slug: "ai-assistants",
-  title: "Claude & ChatGPT",
+  title: "Claude, ChatGPT & AI tools",
   description:
-    "Connect Claude or ChatGPT to a workspace to ask about your forms, leads, bookings and traffic, and to add and update tasks and notes. Revocable at any time.",
+    "Connect Claude, ChatGPT, Claude Code, Codex, Gemini CLI, Cursor, VS Code or Windsurf to a workspace to ask about your forms, leads, bookings and traffic, and to add and update tasks and notes. Revocable at any time.",
   category: "Getting started",
   order: 7,
   Body,

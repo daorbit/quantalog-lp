@@ -9,9 +9,9 @@ import { Explore } from "@/components/sections/explore";
 import { OrbitAi } from "@/components/sections/orbit-ai";
 import { CompareGa4 } from "@/components/sections/compare-ga4";
 import { DashboardsGoals } from "@/components/sections/dashboards-goals";
+import { GoogleData } from "@/components/sections/google-data";
 import { QuantalogApps } from "@/components/sections/quantalog-apps";
 import { HowItWorks } from "@/components/sections/how-it-works";
-import { Pricing } from "@/components/sections/pricing";
 import { Referrals } from "@/components/sections/referrals";
 import { Faq } from "@/components/sections/faq";
 import { faqs } from "@/lib/faqs";
@@ -69,6 +69,8 @@ const jsonLd = graph(
       "Retention cohorts",
       "Device, browser and country breakdowns",
       "Traffic by hour of day",
+      "Google Analytics 4 widgets and boards with read-only Viewer access",
+      "Google Search Console clicks, queries, pages, rankings and index status",
       "SEO audits with Lighthouse scores",
       "Broken link and structured data checks",
       "Multi-tenant Platform API",
@@ -85,7 +87,7 @@ const jsonLd = graph(
       "Form payments through Razorpay, Cashfree and PayU",
       "Form notification email through Brevo, Resend or your own SMTP server",
       "Submission webhooks for Zapier, Make and custom endpoints",
-      "Read-only Claude and ChatGPT connectors for forms, leads, bookings and traffic",
+      "Claude, ChatGPT and AI coding tool connectors for forms, leads, bookings, traffic, GA4 and Search Console",
       "Referral program with discount coupons for every invite that joins",
       "Quotations that convert to invoices in one click",
       "GST-ready tax invoices with HSN and SAC codes, CGST, SGST and IGST",
@@ -117,12 +119,12 @@ export default function HomePage() {
       <Explore />
       <BookMeeting />
       <DashboardsGoals />
+      <GoogleData />
       <QuantalogApps />
       <OrbitAi />
       <Invoicing />
       <HowItWorks />
       <CompareGa4 />
-      <Pricing />
       <Referrals />
       <Faq />
       <section>

@@ -3,6 +3,7 @@ import { ArrowRight, BarChart3, FileText, QrCode, Receipt } from "lucide-react";
 import { site } from "@/lib/site";
 import { Button, SectionHeading } from "../ui";
 import { InvoiceShowcase } from "../invoice-showcase/invoice-showcase";
+import { SpecList } from "../spec-list";
 
 const FEATURES = [
   { icon: FileText, title: "Quote to invoice", body: "An accepted quotation becomes an invoice in one click." },
@@ -41,17 +42,7 @@ export function Invoicing() {
           <InvoiceShowcase />
         </div>
 
-        <ul className="mt-12 grid grid-cols-2 gap-x-5 gap-y-8 border-t border-border pt-8 sm:mt-16 sm:gap-8 sm:pt-10 lg:grid-cols-4 lg:gap-0">
-          {FEATURES.map(({ icon: Icon, title, body }) => (
-            <li key={title} className="bm-spec">
-              <span className="bm-spec-icon">
-                <Icon className="h-4.5 w-4.5" />
-              </span>
-              <p className="mt-3 text-[14px] font-semibold tracking-[-0.01em] sm:mt-4 sm:text-[15px]">{title}</p>
-              <p className="mt-1 text-[13px] leading-relaxed text-fg-muted sm:mt-1.5 sm:text-[14px]">{body}</p>
-            </li>
-          ))}
-        </ul>
+        <SpecList items={FEATURES} />
 
         <p className="mx-auto mt-10 max-w-2xl text-pretty text-center text-[13px] leading-relaxed text-fg-faint">
           Invoicing is a free Quantalog app in every workspace. The money goes straight to your bank or UPI

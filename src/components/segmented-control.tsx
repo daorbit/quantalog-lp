@@ -1,58 +1,44 @@
-export type SegmentOption = {
-  id: string;
-  label: string;
-  icon?: (props: { className?: string }) => React.ReactNode;
-};
+import type { ReactNode } from "react";
 
-export function SegmentedControl({
+export type SegmentOption<T extends string> = { value: T; label: ReactNode };
+
+export function SegmentedControl<T extends string>({
   options,
   value,
   onChange,
   label,
-  idPrefix,
-  controls,
-  align = "center",
+  className = "",
 }: {
-  options: SegmentOption[];
-  value: string;
-  onChange: (id: string) => void;
+  options: readonly SegmentOption<T>[];
+  value: T;
+  onChange: (value: T) => void;
   label: string;
-  idPrefix: string;
-  controls: string;
-  align?: "center" | "start";
+  className?: string;
 }) {
   return (
-    <div className="-mx-4 overflow-x-auto px-4 pb-1">
-      <div
-        role="tablist"
-        aria-label={label}
-        className={`flex w-max gap-1 rounded-full bg-bg-subtle p-1 ring-1 ring-inset ring-hairline ${
-          align === "center" ? "mx-auto" : ""
-        }`}
-      >
-        {options.map((o) => {
-          const selected = o.id === value;
-          return (
-            <button
-              key={o.id}
-              type="button"
-              role="tab"
-              id={`${idPrefix}-${o.id}`}
-              aria-selected={selected}
-              aria-controls={controls}
-              onClick={() => onChange(o.id)}
-              className={`inline-flex h-10 items-center gap-2 whitespace-nowrap rounded-full px-4 text-[14px] transition-all duration-300 sm:px-5 ${
-                selected
-                  ? "bg-surface font-medium text-fg shadow-soft ring-1 ring-border dark:bg-surface-raised"
-                  : "text-fg-muted hover:text-fg"
-              }`}
-            >
-              {o.icon && <o.icon className={`h-4 w-4 ${selected ? "text-accent" : ""}`} />}
-              {o.label}
-            </button>
-          );
-        })}
-      </div>
+    <div
+      className={`flex gap-0.5 rounded-full bg-bg-subtle p-0.5 ring-1 ring-inset ring-hairline ${className}`}
+      role="group"
+      aria-label={label}
+    >
+      {options.map((option) => {
+        const active = option.value === value;
+        return (
+          <button
+            key={option.value}
+            type="button"
+            aria-pressed={active}
+            onClick={() => onChange(option.value)}
+            className={`inline-flex h-8 shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-3.5 text-[13px] transition-all duration-200 ${
+              active
+                ? "bg-surface font-medium text-fg shadow-soft ring-1 ring-border dark:bg-surface-raised"
+                : "text-fg-muted hover:text-fg"
+            }`}
+          >
+            {option.label}
+          </button>
+        );
+      })}
     </div>
   );
 }

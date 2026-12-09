@@ -85,12 +85,12 @@ const features = [
 
 const steps = [
   {
-    title: "Sign in with Google",
-    body: "Choose the Google account that owns your Search Console property and allow read-only access.",
+    title: "Share access",
+    body: "Copy Quantalog's email from Apps and add it to your Search Console property as a Restricted user.",
   },
   {
-    title: "Pick your property",
-    body: "Quantalog lists the properties on that account and recommends the one that covers your site.",
+    title: "Link your property",
+    body: "Quantalog lists the properties shared with its email and recommends the one that covers your site.",
   },
   {
     title: "Read your data",
@@ -116,7 +116,7 @@ const stats = [
 
 const dataPoints = [
   "Read-only Google permission — nothing in Search Console can be changed",
-  "Google tokens are encrypted at rest and never shown in the dashboard",
+  "No Google sign-in: remove Quantalog's email in Search Console to stop access at any time",
   "Disconnect in one click; stored search data is deleted with it",
   "Each workspace connects its own Google account",
   "Only workspace admins can connect or change a property",
@@ -298,7 +298,7 @@ export default function SearchVisibilityPage() {
 
       <ProductFaq faqs={faqs} idPrefix="sv-faq" />
 
-      <RelatedProducts hrefs={["/seo-audits", "/analytics", "/reports"]} />
+      <RelatedProducts hrefs={["/google-analytics-search-console", "/seo-audits", "/analytics"]} />
 
       <Cta
         title="See your Google search data in a minute."

@@ -197,6 +197,26 @@ const keywordSets = {
       "कीवर्ड रैंकिंग कैसे चेक करें",
     ],
   },
+  googleData: {
+    en: [
+      "Google Analytics 4 dashboard",
+      "GA4 dashboard for clients",
+      "GA4 and Search Console in one dashboard",
+      "Google Analytics and Search Console integration",
+      "GA4 reporting tool",
+      "simple GA4 reports",
+      "GA4 key events report",
+      "Search Console and Google Analytics together",
+      "GA4 MCP server",
+      "ask ChatGPT about Google Analytics",
+      "Claude Google Analytics connector",
+    ],
+    hi: [
+      "google analytics 4 kaise use kare",
+      "GA4 report kaise dekhe",
+      "google analytics aur search console ek saath",
+    ],
+  },
   reports: {
     en: [
       "automated client reports",
