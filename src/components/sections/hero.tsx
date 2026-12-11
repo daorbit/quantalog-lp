@@ -7,6 +7,7 @@ import { BookDemoButton } from "../book-demo-button";
 import { ProviderSignup } from "../provider-signup";
 import { TrustChips } from "../trust-chips";
 import { HeroVisual } from "../hero-visual";
+import { GoogleConnectLine } from "../google-data/google-connect-line";
 
 export function Hero() {
   return (
@@ -54,7 +55,9 @@ export function Hero() {
 
           <ProviderSignup location="hero" align="responsiveLg" className="rise rise-5 mt-7" />
 
-          <TrustChips className="rise rise-5 mt-10 justify-center lg:justify-start" />
+          <GoogleConnectLine className="rise rise-5 mt-8" />
+
+          <TrustChips className="rise rise-5 mt-4 justify-center lg:justify-start" />
         </div>
 
         <HeroVisual />

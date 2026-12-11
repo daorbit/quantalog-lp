@@ -22,6 +22,10 @@ export function appPageEditedAt(slug: string): string | undefined {
   return latestEdit([`src/lib/quantalog-apps/${slug}.ts`, "src/components/app-page", "src/app/apps/[slug]/page.tsx"]);
 }
 
+export function guidesEditedAt(): string | undefined {
+  return latestEdit(["src/lib/guides", "src/components/guides", "src/app/guides"]);
+}
+
 export function comparisonsEditedAt(): string | undefined {
   return latestEdit(["src/lib/comparisons.ts", "src/lib/comparison-data"]);
 }

@@ -2,7 +2,8 @@ import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/blog";
 import { getAllDocs } from "@/lib/docs";
 import { getAllComparisons } from "@/lib/comparisons";
-import { appPageEditedAt, comparisonsEditedAt, docEditedAt, routeEditedAt } from "@/lib/page-edit-dates";
+import { appPageEditedAt, comparisonsEditedAt, docEditedAt, guidesEditedAt, routeEditedAt } from "@/lib/page-edit-dates";
+import { GUIDES, guidePath } from "@/lib/guides";
 import { APP_PAGES, appPath } from "@/lib/quantalog-apps";
 import { site } from "@/lib/site";
 
@@ -65,6 +66,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
+  const guidesEdited = guidesEditedAt();
+  const guideRoutes: MetadataRoute.Sitemap = [
+    { url: `${site.url}/guides`, lastModified: guidesEdited, changeFrequency: "weekly", priority: 0.8 },
+    ...GUIDES.map((g) => ({
+      url: `${site.url}${guidePath(g.slug)}`,
+      lastModified: guidesEdited,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+  ];
+
   const comparisonRoutes: MetadataRoute.Sitemap = comparisons.map((c) => ({
     url: `${site.url}/compare/${c.slug}`,
     lastModified: comparisonsEdited,
@@ -81,5 +93,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     }));
 
-  return [...staticRoutes, ...appRoutes, ...comparisonRoutes, ...docRoutes, ...postRoutes];
+  return [...staticRoutes, ...appRoutes, ...guideRoutes, ...comparisonRoutes, ...docRoutes, ...postRoutes];
 }

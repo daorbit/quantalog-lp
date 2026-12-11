@@ -3,6 +3,8 @@ import { getDocNav } from "@/lib/docs";
 import { getAllPosts } from "@/lib/blog";
 import { getAllComparisons } from "@/lib/comparisons";
 import { APP_PAGES, appPath } from "@/lib/quantalog-apps";
+import { GUIDE_CATEGORIES, guidePath, guidesIn } from "@/lib/guides";
+import { KEY_FACTS, KEY_FACTS_SUMMARY } from "@/lib/key-facts";
 
 export const dynamic = "force-static";
 
@@ -17,10 +19,11 @@ export async function GET(): Promise<Response> {
     `> ${site.description}`,
     "",
 
-    `${site.name} is a growth workspace built on privacy-first, cookieless web analytics. ` +
-      "It adds lead capture forms, SEO audits, scheduled reports, social posting, Orbit AI, " +
-      "quotations and GST-ready invoicing, and a multi-tenant API for embedding analytics into your own product. " +
-      "It requires no cookie banner, and the tracking script is under 5 KB gzipped.",
+    KEY_FACTS_SUMMARY,
+    "",
+    "## Key facts",
+    "",
+    ...KEY_FACTS.map((f) => `- ${f.label}: ${f.value}`),
     "",
     "## Product",
     "",
@@ -41,6 +44,12 @@ export async function GET(): Promise<Response> {
       "Make a GST quotation in the browser with a valid-until date and a line for the customer to accept, then download it as a PDF. No signup."
     ),
     "",
+    ...GUIDE_CATEGORIES.flatMap((category) => [
+      `## Guides — ${category.label}`,
+      "",
+      ...guidesIn(category.id).map((g) => link(g.title, guidePath(g.slug), g.description)),
+      "",
+    ]),
     "## Quantalog Apps",
     "",
     link("Quantalog Apps", "/apps", "Every official Quantalog app and every integration, and how to set them up"),

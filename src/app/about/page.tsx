@@ -6,6 +6,7 @@ import { AboutHero } from "@/components/about/about-hero";
 import { AboutStory } from "@/components/about/about-story";
 import { AboutPrinciples } from "@/components/about/about-principles";
 import { AboutCompany } from "@/components/about/about-company";
+import { KeyFacts } from "@/components/key-facts";
 import { ABOUT_DESCRIPTION, aboutFaqs, aboutStats } from "@/components/about/about-data";
 import { graph, breadcrumbs, ORG_ID, SITE_ID } from "@/lib/schema";
 import { site } from "@/lib/site";
@@ -73,6 +74,7 @@ export default function AboutPage() {
       <AboutStory />
       <AboutPrinciples />
       <AboutCompany />
+      <KeyFacts />
 
       <section>
         <Cta />

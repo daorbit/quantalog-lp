@@ -36,6 +36,7 @@ const columns = [
     links: [
       { href: "/docs", label: "Documentation" },
       { href: "/blog", label: "Blog" },
+      { href: "/guides", label: "Guides" },
       { href: "/tools/gst-invoice-generator", label: "GST invoice generator" },
       { href: "/tools/quotation-generator", label: "Quotation generator" },
       { href: site.pexlora, label: "Pexlora metadata remover" },

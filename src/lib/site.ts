@@ -25,7 +25,7 @@ export const site = {
   github: "https://github.com/quantalog",
   linkedin: "https://www.linkedin.com/in/da-orbit-32865b388/",
   instagram: "https://www.instagram.com/daorbit/",
-  email: "daorbit2k25@gmail.com",
+  email: "ask@daorbit.in",
   legalName: "DA Orbit",
 
   demoCall: "https://forms.daorbit.in/form/6accc4af7ffcc5038e50d43f/view",
