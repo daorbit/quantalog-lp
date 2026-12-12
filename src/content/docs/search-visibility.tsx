@@ -132,6 +132,13 @@ function Body() {
           losses.
         </Li>
         <Li>
+          <b>Keywords</b> — type in the searches you want to rank for and Quantalog tracks them: average position and
+          its change, a line of the daily position for up to the last 90 days, clicks, and the page Google ranks for
+          each one. Free tracks 3 keywords per site, Starter 25 and Pro 100. Editors and above can add or remove them here, or add one from any search&apos;s details with <b>Track this keyword</b>.
+          Below that, <b>Competing pages</b> lists searches where two or more of your own pages show up and split the
+          clicks, so you can pick one page to rank and link the others to it (Starter and Pro).
+        </Li>
+        <Li>
           <b>Queries</b> and <b>Pages</b> — every query and page with clicks, change, impressions, CTR and position.
           Search, sort any column, and page through up to 25,000 rows. Pages also show <b>Views</b>: the visits
           Quantalog tracked for that page in the same period, from every source.

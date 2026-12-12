@@ -473,6 +473,35 @@ function Body() {
         shows up in your responses.
       </P>
 
+      <H2 id="revenue">Revenue by source</H2>
+      <P>
+        <b>Lead capture → Revenue</b> follows the money back to where it came
+        from: the visit, then the lead, then the payment. Pick the last 30 days,
+        90 days or 12 months and it shows total revenue, leads, paying
+        customers and revenue per lead, then splits them by channel, campaign
+        and landing page.
+      </P>
+      <Ul>
+        <Li>
+          <b>Form payments</b> count against the source of the response that
+          paid.
+        </Li>
+        <Li>
+          <b>Paid invoices</b> from Quantalog Invoicing count against the
+          first form response with the same email as the invoice&apos;s
+          client. An invoice with no matching response shows as{" "}
+          <b>Not from a form</b>.
+        </Li>
+        <Li>
+          Amounts are shown in your invoicing currency (INR or USD) using the
+          daily exchange rate. Other currencies are listed separately.
+        </Li>
+      </Ul>
+      <Callout>
+        Invoices only count when the Invoicing app is on. The figures refresh
+        about every 10 minutes.
+      </Callout>
+
       <H2 id="more">More on forms</H2>
       <Ul>
         <Li>
