@@ -1,4 +1,4 @@
-import { Lock } from "lucide-react";
+import { IconLock } from "@tabler/icons-react";
 import { SHARE_URL } from "./invoice-data";
 import { InvoiceDocument } from "./invoice-document";
 import { InvoicePayPane } from "./invoice-pay-pane";
@@ -9,7 +9,7 @@ export function InvoiceWindow({ demo }: { demo: InvoiceDemo }) {
     <div className="bm-window">
       <div className="bm-window-bar">
         <span className="bm-url">
-          <Lock className="h-3 w-3" />
+          <IconLock className="h-3 w-3" />
           {SHARE_URL}
         </span>
       </div>

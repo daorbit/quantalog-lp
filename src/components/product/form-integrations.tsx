@@ -1,4 +1,4 @@
-import { Webhook } from "lucide-react";
+import { IconWebhook } from "@tabler/icons-react";
 import { IntegrationLogo } from "../integration-logos";
 
 const GATEWAYS = [
@@ -44,7 +44,7 @@ export function FormIntegrations() {
             Custom SMTP
           </li>
           <li className="flex items-center gap-3">
-            <Webhook className="h-5 w-5 text-fg-muted" aria-hidden="true" />
+            <IconWebhook className="h-5 w-5 text-fg-muted" aria-hidden="true" />
             Webhook — Zapier, Make, or your own endpoint
           </li>
         </ul>

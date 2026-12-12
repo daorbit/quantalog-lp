@@ -1,4 +1,4 @@
-import { Check, Globe, Zap } from "lucide-react";
+import { IconCheck, IconWorld, IconBolt } from "@tabler/icons-react";
 import { SITE_KEY } from "./setup-steps";
 
 const card = "rounded-2xl border border-border bg-surface p-4 shadow-soft dark:bg-bg-subtle";
@@ -10,14 +10,14 @@ export function SiteVisual() {
     <div className={card}>
       <p className="text-[12px] text-fg-faint">Domain</p>
       <div className="mt-1.5 flex items-center gap-2 rounded-full bg-bg-subtle px-3 py-2 text-[13px] dark:bg-surface-raised">
-        <Globe className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+        <IconWorld className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
         <span className="truncate text-fg">yoursite.com</span>
       </div>
       <div className="mt-4 flex items-center justify-between border-t border-border pt-3 text-[12px]">
         <span className="text-fg-muted">Site key</span>
         <span className="inline-flex items-center gap-1.5 font-mono text-fg">
           {SITE_KEY}
-          <Check className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
+          <IconCheck className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
         </span>
       </div>
     </div>
@@ -40,7 +40,7 @@ export function TagVisual() {
         <span className="text-fg-faint">{"</head>"}</span>
       </pre>
       <p className="mt-4 flex items-center gap-1.5 border-t border-border pt-3 text-[12px] text-fg-muted">
-        <Zap className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
+        <IconBolt className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
         Async · never blocks rendering
       </p>
     </div>

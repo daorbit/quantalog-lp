@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { CodeCard } from "../code-card";
 import { SectionHeading } from "../ui";
 import { site } from "@/lib/site";
@@ -94,7 +94,7 @@ export function Platform() {
             className="group inline-flex items-center gap-2 text-sm font-medium text-accent"
           >
             How the Platform API works
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Link>
           <a
             href={site.docs}
@@ -102,7 +102,7 @@ export function Platform() {
             className="group inline-flex items-center gap-2 text-sm font-medium text-fg-muted transition hover:text-fg"
           >
             Read the API reference
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </a>
         </div>
       </div>

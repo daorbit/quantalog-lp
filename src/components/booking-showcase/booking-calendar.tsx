@@ -1,4 +1,4 @@
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { IconChevronLeft, IconChevronRight } from "@tabler/icons-react";
 import { BOOKING_MONTH, OPEN_DAYS, TODAY, WEEKDAYS, longDay, monthCells } from "./booking-data";
 
 type Props = { day: number; cueDay?: number; onPick: (day: number) => void };
@@ -13,10 +13,10 @@ export function BookingCalendar({ day: selected, cueDay, onPick }: Props) {
         <p className="text-[13px] font-semibold">{BOOKING_MONTH.label}</p>
         <div className="flex gap-1 text-fg-faint" aria-hidden="true">
           <span className="bm-nav">
-            <ChevronLeft className="h-4 w-4" />
+            <IconChevronLeft className="h-4 w-4" />
           </span>
           <span className="bm-nav">
-            <ChevronRight className="h-4 w-4" />
+            <IconChevronRight className="h-4 w-4" />
           </span>
         </div>
       </div>

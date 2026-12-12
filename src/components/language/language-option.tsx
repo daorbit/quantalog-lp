@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { IconCheck } from "@tabler/icons-react";
 import type { SiteLanguage } from "@/types/translate";
 import { Flag } from "./flag";
 
@@ -29,7 +29,7 @@ export function LanguageOption({ language, active, onSelect }: LanguageOptionPro
         </span>
         <span className="block truncate text-[12px] text-fg-faint">{language.label}</span>
       </span>
-      {active && <Check className="h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />}
+      {active && <IconCheck className="h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />}
     </button>
   );
 }

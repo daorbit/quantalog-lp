@@ -1,13 +1,4 @@
-import {
-  Activity,
-  Bot,
-  FileSearch,
-  LayoutGrid,
-  ListChecks,
-  Lock,
-  MousePointerClick,
-  Search,
-} from "lucide-react";
+import { IconActivity, IconRobot, IconFileSearch, IconLayoutGrid, IconListCheck, IconLock, IconClick, IconSearch } from "@tabler/icons-react";
 
 export const GOOGLE_STATS = [
   { value: "2", label: "Google sources, one dashboard" },
@@ -18,42 +9,42 @@ export const GOOGLE_STATS = [
 
 export const GOOGLE_FEATURES = [
   {
-    icon: LayoutGrid,
+    icon: IconLayoutGrid,
     title: "GA4 widgets on Home",
     body: "Users, new users, sessions, views, engagement rate, average session and key events, each compared with the period before.",
   },
   {
-    icon: Activity,
+    icon: IconActivity,
     title: "A Google Analytics board",
     body: "Channels, source / medium, pages, landing pages, events, countries, devices and more, as tables, bars, donuts or columns you arrange.",
   },
   {
-    icon: Search,
+    icon: IconSearch,
     title: "Every query and every page",
     body: "Search Console clicks, impressions, click-through and position for up to 25,000 queries and pages per report.",
   },
   {
-    icon: ListChecks,
+    icon: IconListCheck,
     title: "What to fix first",
     body: "Queries one push from page one, page-one results with weak click-through, and pages losing clicks, ranked by impact.",
   },
   {
-    icon: FileSearch,
+    icon: IconFileSearch,
     title: "Index status and sitemaps",
     body: "Whether Google indexed a page, when it last crawled it, and every submitted sitemap with its errors.",
   },
   {
-    icon: MousePointerClick,
+    icon: IconClick,
     title: "Google beside your own data",
     body: "GA4 sessions and Search Console clicks next to Quantalog's cookieless visits, form leads and invoices.",
   },
   {
-    icon: Bot,
+    icon: IconRobot,
     title: "Ask Claude or ChatGPT",
     body: "The Quantalog connector gives Claude, ChatGPT, Cursor and other AI tools read-only access to the same GA4 and Search Console numbers.",
   },
   {
-    icon: Lock,
+    icon: IconLock,
     title: "Read-only by design",
     body: "Quantalog reads your reports through its own Google email. It cannot change your GA4 property or your Search Console settings.",
   },

@@ -1,4 +1,4 @@
-import { ChevronRight, CornerDownRight, MessageSquareText, type LucideIcon } from "lucide-react";
+import { IconChevronRight, IconCornerDownRight, IconMessage, type TablerIcon } from "@tabler/icons-react";
 
 export function OrbitSuggestion({
   question,
@@ -9,14 +9,14 @@ export function OrbitSuggestion({
   question: string;
   onPick: (q: string) => void;
   variant?: "starter" | "follow-up";
-  icon?: LucideIcon;
+  icon?: TablerIcon;
 }) {
-  const Icon = icon ?? (variant === "starter" ? MessageSquareText : CornerDownRight);
+  const Icon = icon ?? (variant === "starter" ? IconMessage : IconCornerDownRight);
   return (
     <button type="button" className="orbit-suggestion" onClick={() => onPick(question)}>
       <Icon size={14} className="orbit-suggestion__icon" aria-hidden="true" />
       <span className="orbit-suggestion__text">{question}</span>
-      <ChevronRight size={16} className="orbit-suggestion__arrow" aria-hidden="true" />
+      <IconChevronRight size={16} className="orbit-suggestion__arrow" aria-hidden="true" />
     </button>
   );
 }

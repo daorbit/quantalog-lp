@@ -1,4 +1,4 @@
-import { RotateCcw, X } from "lucide-react";
+import { IconRotate, IconX } from "@tabler/icons-react";
 import { OrbitMark } from "./orbit-mark";
 
 export function OrbitHeader({
@@ -23,14 +23,14 @@ export function OrbitHeader({
           aria-label="Start over"
           className="flex h-9 w-9 items-center justify-center rounded-full bg-bg-subtle text-fg-muted transition-colors hover:bg-border hover:text-fg"
         >
-          <RotateCcw className="h-4 w-4" aria-hidden="true" />
+          <IconRotate className="h-4 w-4" aria-hidden="true" />
         </button>
         <button
           onClick={onClose}
           aria-label="Close Orbit"
           className="flex h-9 w-9 items-center justify-center rounded-full bg-bg-subtle text-fg-muted transition-colors hover:bg-border hover:text-fg"
         >
-          <X className="h-4 w-4" aria-hidden="true" />
+          <IconX className="h-4 w-4" aria-hidden="true" />
         </button>
       </div>
     </header>

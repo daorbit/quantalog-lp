@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Check, Minus } from "lucide-react";
+import { IconArrowRight, IconCheck, IconMinus } from "@tabler/icons-react";
 import { SectionHeading } from "../ui";
 
 const namedComparisons = [
@@ -23,14 +23,14 @@ const rows: { feature: string; values: [Support, Support, Support] }[] = [
   { feature: "Broken link and schema checks", values: ["yes", "no", "no"] },
   { feature: "Raw event export (CSV / XLSX)", values: ["yes", "partial", "no"] },
   { feature: "Multi-tenant API for your own users", values: ["yes", "no", "no"] },
-  { feature: "Under 5 KB on the page", values: ["yes", "no", "yes"] },
+  { feature: "Under 10 KB on the page", values: ["yes", "no", "yes"] },
 ];
 
 function Cell({ value }: { value: Support }) {
   if (value === "yes") {
     return (
       <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-accent/10 text-accent">
-        <Check className="h-3.5 w-3.5" strokeWidth={2.5} aria-hidden="true" />
+        <IconCheck className="h-3.5 w-3.5" stroke={2.5} aria-hidden="true" />
         <span className="sr-only">Yes</span>
       </span>
     );
@@ -38,7 +38,7 @@ function Cell({ value }: { value: Support }) {
   if (value === "partial") {
     return (
       <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-bg-subtle text-fg-faint">
-        <Minus className="h-3.5 w-3.5" strokeWidth={2.5} aria-hidden="true" />
+        <IconMinus className="h-3.5 w-3.5" stroke={2.5} aria-hidden="true" />
         <span className="sr-only">Partial</span>
       </span>
     );
@@ -125,7 +125,7 @@ export function Compare({ showLinks = true }: { showLinks?: boolean }) {
                 className="inline-flex items-center gap-1 rounded-full border border-border px-3 py-1 font-medium transition hover:border-accent hover:text-accent"
               >
                 {c.label}
-                <ArrowRight className="h-3 w-3" aria-hidden="true" />
+                <IconArrowRight className="h-3 w-3" aria-hidden="true" />
               </Link>
             ))}
           </div>

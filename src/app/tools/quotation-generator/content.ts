@@ -1,4 +1,4 @@
-import { CalendarCheck, FileText, Receipt } from "lucide-react";
+import { IconCalendarCheck, IconFileText, IconReceipt } from "@tabler/icons-react";
 import type { ProductFeature } from "@/components/product/product-feature-grid";
 import type { Faq } from "@/lib/faqs";
 import { seoKeywords } from "@/lib/seo-keywords";
@@ -32,18 +32,18 @@ export const STEPS = [
 
 export const QUOTE_VS_INVOICE: ProductFeature[] = [
   {
-    icon: FileText,
+    icon: IconFileText,
     title: "A quotation offers a price",
     body: "It sets out what you will charge before the customer agrees. Nothing is owed yet, and it is not a tax invoice.",
   },
   {
-    icon: Receipt,
+    icon: IconReceipt,
     title: "An invoice asks for payment",
     body: "Once the work is agreed or delivered, the invoice records the sale, carries the GST and starts the payment clock.",
     href: "/tools/gst-invoice-generator",
   },
   {
-    icon: CalendarCheck,
+    icon: IconCalendarCheck,
     title: "Keep the two in step",
     body: "Quote GST the same way the invoice will charge it, so the customer never meets a different total later.",
   },

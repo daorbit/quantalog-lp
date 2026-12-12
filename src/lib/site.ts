@@ -6,7 +6,7 @@ export const site = {
   // Kept under 160 characters so search results show it in full rather than
   // truncating mid-sentence. The longer pitch lives in the footer copy.
   description:
-    "Cookieless analytics, lead forms, SEO audits, social posts and GST-ready invoicing in one workspace, from first visit to paid invoice.",
+    "See which visits become leads, bookings and paid invoices. Website analytics, lead forms and GST-ready invoicing in one workspace.",
   url: "https://quantalog.daorbit.in",
   app: "https://studio-quantalog.daorbit.in",
   api: "https://quantalog-be.daorbit.in",

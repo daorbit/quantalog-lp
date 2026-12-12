@@ -1,14 +1,14 @@
 import Link from "next/link";
-import { ArrowRight, Database, Layers, ShieldCheck } from "lucide-react";
+import { IconArrowRight, IconDatabase, IconStack2, IconShieldCheck } from "@tabler/icons-react";
 import { site } from "@/lib/site";
 import { Button, SectionHeading } from "../ui";
 import { AssistantChat } from "../ai-assistants/assistant-chat";
 import { AiToolSetup } from "../ai-assistants/ai-tool-setup";
 
 const POINTS = [
-  { icon: Layers, text: "One URL covers every workspace you belong to, or only the ones you pick" },
-  { icon: Database, text: "Traffic, Google Analytics, Search Console, forms, leads, bookings, tasks and notes" },
-  { icon: ShieldCheck, text: "Adds and updates tasks and notes, never deletes, and you approve every connection" },
+  { icon: IconStack2, text: "One URL covers every workspace you belong to, or only the ones you pick" },
+  { icon: IconDatabase, text: "Traffic, Google Analytics, Search Console, forms, leads, bookings, tasks and notes" },
+  { icon: IconShieldCheck, text: "Adds and updates tasks and notes, never deletes, and you approve every connection" },
 ];
 
 export function AiAssistants() {
@@ -38,14 +38,14 @@ export function AiAssistants() {
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
           <Button href={`${site.app}/signup`} track="cta_start_free" trackProps={{ location: "ai_assistants" }}>
             Start free
-            <ArrowRight className="h-3.5 w-3.5" />
+            <IconArrowRight className="h-3.5 w-3.5" />
           </Button>
           <Link
             href="/docs/ai-assistants"
             className="inline-flex items-center gap-1 text-[15px] font-medium text-accent hover:underline hover:underline-offset-4"
           >
             Full setup guide
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </div>

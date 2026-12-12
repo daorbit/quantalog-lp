@@ -1,4 +1,4 @@
-import { Cookie, Database, Gauge, Scale } from "lucide-react";
+import { IconCookie, IconDatabase, IconGauge, IconScale } from "@tabler/icons-react";
 import { site } from "@/lib/site";
 
 export const ABOUT_DESCRIPTION =
@@ -13,24 +13,24 @@ export const aboutStats = [
 
 export const principles = [
   {
-    icon: Cookie,
+    icon: IconCookie,
     title: "No cookies, by design",
     body: "There is no setting to switch cookies on. A visitor is a salted hash of IP, user agent and site key that rotates every week, so nobody can be followed from one week to the next or across sites.",
   },
   {
-    icon: Database,
+    icon: IconDatabase,
     title: "No raw IP addresses",
     body: "IP addresses are hashed the moment a request arrives and then discarded. What is never stored cannot be leaked, sold or disclosed.",
   },
   {
-    icon: Scale,
+    icon: IconScale,
     title: "Customers pay, not advertisers",
     body: "Quantalog is funded by subscriptions. Data is never sold, shared with ad networks or used to build profiles — which is what keeps the numbers honest.",
   },
   {
-    icon: Gauge,
+    icon: IconGauge,
     title: "Lightweight on every page",
-    body: "The tracker is under 5 KB gzipped and loads asynchronously. Analytics should never slow down the pages it measures.",
+    body: "The tracker is about 8 KB gzipped and loads asynchronously. Analytics should never slow down the pages it measures.",
   },
 ] as const;
 

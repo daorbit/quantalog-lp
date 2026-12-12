@@ -16,7 +16,8 @@ function Body() {
       <P>
         Open <b>Apps</b>, find <b>Quantalog Alerts</b> in the{" "}
         <b>Quantalog apps</b> group and press <b>Enable</b>. Alerts then
-        appears in the sidebar, and the first check runs within a few minutes.
+        appears as the <b>Alerts</b> tab of <b>Growth Radar</b> in the
+        sidebar, and the first check runs within a few minutes.
       </P>
 
       <H2 id="rules">What it watches</H2>

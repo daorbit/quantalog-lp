@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { Button } from "../ui";
 import { ProviderSignup } from "../provider-signup";
 import { site } from "@/lib/site";
@@ -10,7 +10,7 @@ export function Cta({
       <br className="hidden sm:block" /> two minutes away.
     </>
   ),
-  body = "The Free plan stays free forever. No credit card, no sales call, no onboarding webinar.",
+  body = "The Free plan covers one site and 10,000 events a month, and stays free. Sign up without a card.",
   secondary = { label: "Read the docs", href: site.docs },
   location = "footer_cta",
 }: {
@@ -33,7 +33,7 @@ export function Cta({
             trackProps={{ location }}
           >
             Start free
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Button>
           <Button
             href={secondary.href}

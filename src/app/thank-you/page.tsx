@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ArrowLeft, Clock, Mail } from "lucide-react";
+import { IconArrowLeft, IconClock, IconMail } from "@tabler/icons-react";
 import { Button } from "@/components/ui";
 import { site } from "@/lib/site";
 import { pageAlternates } from "@/lib/alternates";
@@ -13,12 +13,12 @@ export const metadata: Metadata = {
 
 const next = [
   {
-    icon: Mail,
+    icon: IconMail,
     title: "Check your inbox",
     body: "A receipt is already on its way, quoting what you sent so you have a copy.",
   },
   {
-    icon: Clock,
+    icon: IconClock,
     title: "We reply within a working day",
     body: "A person reads every message. No ticket queue, no chatbot triage in between.",
   },
@@ -90,7 +90,7 @@ export default function ThankYouPage() {
 
       <div className="settle settle-4 mt-10 flex justify-center">
         <Button href="/" variant="secondary" className="group">
-          <ArrowLeft className="h-4 w-4" />
+          <IconArrowLeft className="h-4 w-4" />
           Back to home
         </Button>
       </div>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo } from "react";
-import { Check } from "lucide-react";
+import { IconCheck } from "@tabler/icons-react";
 import { useInView } from "../use-in-view";
 import { useReducedMotion } from "../use-reduced-motion";
 import { ASSISTANT_CHATS, type AssistantChat as Chat } from "./assistant-chats";
@@ -37,7 +37,7 @@ export function AssistantChat({ chats = ASSISTANT_CHATS }: { chats?: readonly Ch
         {showTool && (
           <p key={`t${index}`} className="chat-in assistant-tool">
             <span className="assistant-tool-dot" data-done={showAnswer || undefined}>
-              {showAnswer && <Check className="h-3 w-3" strokeWidth={3} />}
+              {showAnswer && <IconCheck className="h-3 w-3" stroke={3} />}
             </span>
             {showAnswer ? "Read from Quantalog" : "Reading Quantalog"}
             <span className="font-mono text-fg-faint">{chat.tool}</span>

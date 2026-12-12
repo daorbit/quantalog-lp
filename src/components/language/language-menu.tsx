@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useRef, useState } from "react";
-import { ChevronDown, Languages } from "lucide-react";
+import { IconChevronDown, IconLanguage } from "@tabler/icons-react";
 import { languageCopy } from "@/lib/languages";
 import { useActiveLanguage } from "../use-active-language";
 import { useDismiss } from "../use-dismiss";
@@ -44,9 +44,9 @@ export function LanguageMenu() {
         aria-label={languageCopy.trigger}
         className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[13px] text-fg transition-colors duration-200 group-hover:text-fg-muted group-focus-within:text-fg-muted"
       >
-        <Languages className="h-3.5 w-3.5" aria-hidden="true" />
+        <IconLanguage className="h-3.5 w-3.5" aria-hidden="true" />
         <span className="uppercase">{active.split("-")[0]}</span>
-        <ChevronDown
+        <IconChevronDown
           className="h-3 w-3 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
           aria-hidden="true"
         />

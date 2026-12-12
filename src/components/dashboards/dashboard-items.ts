@@ -1,25 +1,25 @@
-import { LayoutDashboard, Target } from "lucide-react";
+import { IconLayoutDashboard, IconTarget } from "@tabler/icons-react";
 import type { ExploreItem } from "../explore/explore-items";
 import { DashboardVisual } from "./dashboard-visual";
 import { GoalsVisual } from "./goals-visual";
 
 export const dashboardItems: ExploreItem[] = [
   {
-    icon: LayoutDashboard,
+    icon: IconLayoutDashboard,
     tone: "indigo",
     label: "Dashboards",
-    title: "A dashboard for every job.",
-    body: "Start from a template, then make it yours.",
+    title: "Start from a template, change anything.",
+    body: "Pick one of 20 templates, then add, move or remove widgets.",
     primary: { label: "Learn more", href: "/analytics" },
     secondary: { label: "Docs", href: "/docs/dashboards" },
     Visual: DashboardVisual,
   },
   {
-    icon: Target,
+    icon: IconTarget,
     tone: "teal",
     label: "Goals",
-    title: "Set a target. Watch it fill.",
-    body: "Pace tracking that flags a miss early.",
+    title: "Know by the 10th if the month is slipping.",
+    body: "Set a monthly or quarterly target and Quantalog compares it with your pace so far.",
     primary: { label: "Learn more", href: "/analytics" },
     secondary: { label: "Docs", href: "/docs/goals" },
     Visual: GoalsVisual,

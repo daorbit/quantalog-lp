@@ -1,6 +1,6 @@
 import { BUILD_DATE } from "@/lib/build-date";
 import type { Metadata } from "next";
-import { CalendarClock, Eye, History, PauseCircle, PenLine, UserRound } from "lucide-react";
+import { IconCalendarTime, IconEye, IconHistory, IconPlayerPause, IconPencil, IconUser } from "@tabler/icons-react";
 import { FeatureHero } from "@/components/feature-hero";
 import { BigStats } from "@/components/big-stats";
 import { Cta } from "@/components/sections/cta";
@@ -37,32 +37,32 @@ const stats = [
 
 const features: ProductFeature[] = [
   {
-    icon: PenLine,
+    icon: IconPencil,
     title: "Write and preview",
     body: "Write the caption on the left and see it laid out exactly as it will render on the right.",
   },
   {
-    icon: CalendarClock,
+    icon: IconCalendarTime,
     title: "Once, or on a repeat",
     body: "Publish at a set date and time, or daily, weekly or monthly at an hour you pick in your own timezone.",
   },
   {
-    icon: PauseCircle,
+    icon: IconPlayerPause,
     title: "Pause and resume",
     body: "A paused schedule keeps its cadence and settings, and picks up again the moment you resume it.",
   },
   {
-    icon: History,
+    icon: IconHistory,
     title: "A record of every send",
     body: "Each post records whether it published, with a link to it, or exactly why it failed.",
   },
   {
-    icon: Eye,
+    icon: IconEye,
     title: "Engagement figures",
     body: "The Sent tab shows engagement for LinkedIn posts where the permission is available.",
   },
   {
-    icon: UserRound,
+    icon: IconUser,
     title: "Private to you",
     body: "Only you see the schedules you create. They publish through the LinkedIn account connected to your workspace.",
   },

@@ -1,37 +1,35 @@
 import Link from "next/link";
-import {
-  ArrowRight, Braces, FileSearch, Gauge, Link2Off, Layers, TrendingUp,
-} from "lucide-react";
+import { IconArrowRight, IconBraces, IconFileSearch, IconGauge, IconLinkOff, IconStack2, IconTrendingUp } from "@tabler/icons-react";
 import { SectionHeading, GlowCard } from "../ui";
 
 const checks = [
   {
-    icon: Gauge,
+    icon: IconGauge,
     title: "Lighthouse, scored and kept",
     body: "Performance, accessibility, best practices and SEO, measured on the mobile profile Google indexes with — stored per run so a fix is provable rather than assumed.",
   },
   {
-    icon: FileSearch,
+    icon: IconFileSearch,
     title: "Meta and content",
     body: "Titles and descriptions measured against what results actually display, heading structure, keyword density, readability and every image missing alt text.",
   },
   {
-    icon: Link2Off,
+    icon: IconLinkOff,
     title: "Broken links, found first",
     body: "Every link on the page is followed and checked, so dead ends and redirect chains surface in your dashboard instead of in a customer's tab.",
   },
   {
-    icon: Braces,
+    icon: IconBraces,
     title: "Structured data, validated",
     body: "Your JSON-LD checked against schema.org: what breaks a rich result outright, and the optional properties that would make one stronger.",
   },
   {
-    icon: Layers,
+    icon: IconStack2,
     title: "Beyond a single page",
     body: "A site crawl finds the problems one page can't show you — orphaned pages, broken internal links, and content buried too deep to get crawled.",
   },
   {
-    icon: TrendingUp,
+    icon: IconTrendingUp,
     title: "Progress you can hand over",
     body: "Scores tracked across runs, competitors side by side, and any report publishable at a link — or printed to PDF — for the person who asked.",
   },
@@ -84,7 +82,7 @@ export function Seo() {
           className="group mt-12 inline-flex items-center gap-2 text-sm font-medium text-accent"
         >
           Everything the SEO audit checks
-          <ArrowRight className="h-4 w-4" />
+          <IconArrowRight className="h-4 w-4" />
         </Link>
       </div>
     </section>

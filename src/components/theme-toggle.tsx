@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Moon, Sun } from "lucide-react";
+import { IconMoon, IconSun } from "@tabler/icons-react";
 import { useThemeSwitch, type ThemeChoice } from "./use-theme-switch";
 
-const OPTIONS: { key: ThemeChoice; Icon: typeof Sun; label: string }[] = [
-  { key: "light", Icon: Sun, label: "Light" },
-  { key: "dark", Icon: Moon, label: "Dark" },
+const OPTIONS: { key: ThemeChoice; Icon: typeof IconSun; label: string }[] = [
+  { key: "light", Icon: IconSun, label: "Light" },
+  { key: "dark", Icon: IconMoon, label: "Dark" },
 ];
 
 export function ThemeToggle() {

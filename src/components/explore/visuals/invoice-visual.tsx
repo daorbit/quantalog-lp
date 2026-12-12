@@ -1,6 +1,6 @@
 "use client";
 
-import { Receipt } from "lucide-react";
+import { IconReceipt } from "@tabler/icons-react";
 import { useCycle } from "../../use-cycle";
 import { useCountTo } from "../../use-count-to";
 import { VisualPill } from "./visual-pill";
@@ -30,7 +30,7 @@ export function InvoiceVisual() {
       <div className="w-full rounded-2xl bg-surface p-4 text-left shadow-soft ring-1 ring-border dark:bg-bg-subtle">
         <div className="flex items-center justify-between gap-2">
           <p className="flex min-w-0 items-center gap-2 text-[13px] font-semibold text-fg">
-            <Receipt className="h-4 w-4 shrink-0 text-accent" />
+            <IconReceipt className="h-4 w-4 shrink-0 text-accent" />
             <span className="truncate">{stage.number} · Acme Retail</span>
           </p>
           <span

@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Copy } from "lucide-react";
+import { IconCheck, IconCopy } from "@tabler/icons-react";
 import { track } from "@/lib/track";
 import { useCopyText } from "./use-copy-text";
 
@@ -20,9 +20,9 @@ export function CopyButton({ text }: { text: string }) {
       aria-label={copied ? "Copied" : "Copy code"}
     >
       {copied ? (
-        <Check className="h-3 w-3" aria-hidden="true" />
+        <IconCheck className="h-3 w-3" aria-hidden="true" />
       ) : (
-        <Copy className="h-3 w-3" aria-hidden="true" />
+        <IconCopy className="h-3 w-3" aria-hidden="true" />
       )}
       {copied ? "Copied" : "Copy"}
     </button>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Check, Copy } from "lucide-react";
+import { IconCheck, IconCopy } from "@tabler/icons-react";
 import { track } from "@/lib/track";
 
 export function CodeCard({
@@ -38,11 +38,11 @@ export function CodeCard({
         >
           {copied ? (
             <>
-              <Check className="h-3 w-3 text-accent" /> Copied
+              <IconCheck className="h-3 w-3 text-accent" /> Copied
             </>
           ) : (
             <>
-              <Copy className="h-3 w-3" /> Copy
+              <IconCopy className="h-3 w-3" /> Copy
             </>
           )}
         </button>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ChevronRight } from "lucide-react";
+import { IconChevronRight } from "@tabler/icons-react";
 import { COMPONENT_NAME, IMPACT_LABEL, type Incident } from "@/lib/status";
 import { IMPACT_BG, IMPACT_BORDER, IMPACT_TEXT } from "./state-style";
 import { IncidentTimeline } from "./incident-timeline";
@@ -21,7 +21,7 @@ export function IncidentCard({ incident }: { incident: Incident }) {
           className="mt-1 inline-flex shrink-0 items-center gap-0.5 text-[14px] font-medium text-accent hover:underline"
         >
           Details
-          <ChevronRight className="h-4 w-4" aria-hidden="true" />
+          <IconChevronRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </header>
       <div className="px-5 py-4 sm:px-6">

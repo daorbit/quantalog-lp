@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowUpRight } from "lucide-react";
+import { IconArrowUpRight } from "@tabler/icons-react";
 import { useCycle } from "../use-cycle";
 import { useCountTo } from "../use-count-to";
 import { GA4_LOGO, SEARCH_CONSOLE_LOGO } from "./google-logos";
@@ -31,7 +31,7 @@ export function GoogleHeroVisual() {
       <p key={`c${index}`} className="chat-in mt-4 flex items-center justify-center gap-2 text-[15px] text-fg-muted">
         {figure.label}
         <span className="inline-flex items-center gap-0.5 font-medium text-green">
-          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          <IconArrowUpRight className="h-4 w-4" aria-hidden="true" />
           {figure.change}%
         </span>
       </p>

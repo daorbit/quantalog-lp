@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { Logo } from "./logo";
 import { MegaMenu } from "./mega-menu";
 import { ProductMenu } from "./product-menu";
@@ -103,7 +103,7 @@ export function Header({ menus = {} }: { menus?: Partial<Record<string, ReactNod
               className="group hidden h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-cta px-3.5 text-[13px] font-semibold text-cta-fg transition-colors duration-200 hover:bg-cta-hover lg:inline-flex"
             >
               Start free
-              <ArrowRight className="h-3 w-3" />
+              <IconArrowRight className="h-3 w-3" />
             </a>
             {!open && (
               <a

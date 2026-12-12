@@ -1,4 +1,4 @@
-import { CalendarDays, ChartGantt, Columns3, ListTree, Lock, UserPlus } from "lucide-react";
+import { IconCalendarMonth, IconTimeline, IconLayoutColumns, IconListTree, IconLock, IconUserPlus } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const tasksApp: AppPage = {
@@ -18,9 +18,9 @@ export const tasksApp: AppPage = {
     "A team task board inside your analytics workspace. Buckets, subtasks, dependencies, start and due dates, calendar and timeline views, and a weekly recap.",
   keywords: ["team task board", "kanban board", "task management for marketing", "planner alternative", "project timeline"],
   chips: [
-    { icon: Columns3, label: "Board, Calendar, Timeline" },
-    { icon: ListTree, label: "Subtasks 2 / 5" },
-    { icon: Lock, label: "Blocked by T-4" },
+    { icon: IconLayoutColumns, label: "Board, Calendar, Timeline" },
+    { icon: IconListTree, label: "Subtasks 2 / 5" },
+    { icon: IconLock, label: "Blocked by T-4" },
   ],
   stats: [
     { value: "6", label: "Ways to see the work" },
@@ -29,32 +29,32 @@ export const tasksApp: AppPage = {
   ],
   features: [
     {
-      icon: Columns3,
+      icon: IconLayoutColumns,
       title: "A board that fits",
       body: "Six buckets to start, rename or add your own, and group by progress, person or priority. Drag a card to change it.",
     },
     {
-      icon: ListTree,
+      icon: IconListTree,
       title: "Subtasks",
       body: "Split a task into subtasks with their own owner and dates, or turn a checklist item into one. The card shows how many are done.",
     },
     {
-      icon: Lock,
+      icon: IconLock,
       title: "Dependencies",
       body: "Mark what must finish first. Blocked cards say so, and the timeline draws the arrow between them.",
     },
     {
-      icon: CalendarDays,
+      icon: IconCalendarMonth,
       title: "Calendar",
       body: "Every task on its due date. Drag it to another day and its start date moves with it.",
     },
     {
-      icon: ChartGantt,
+      icon: IconTimeline,
       title: "Timeline",
       body: "Bars from start to due date, grouped by bucket, with a today line and arrows between linked tasks.",
     },
     {
-      icon: UserPlus,
+      icon: IconUserPlus,
       title: "My work",
       body: "Your open tasks grouped into overdue, today, next 7 days and later, with your weekly streak on top.",
     },

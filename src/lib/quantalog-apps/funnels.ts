@@ -1,4 +1,4 @@
-import { ArrowDownRight, BarChart3, Clock, GitCompareArrows, Route, TrendingDown } from "lucide-react";
+import { IconArrowDownRight, IconChartBar, IconClock, IconGitCompare, IconRoute, IconTrendingDown } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const funnelsApp: AppPage = {
@@ -18,9 +18,9 @@ export const funnelsApp: AppPage = {
     "Conversion funnels for your website. Mix pages and events, see drop-off per step, the biggest leak, time between steps and conversion over time.",
   keywords: ["conversion funnel analytics", "funnel drop-off", "checkout funnel", "website funnel tool", "step conversion rate"],
   chips: [
-    { icon: Route, label: "Landing → Pricing → Signup" },
-    { icon: TrendingDown, label: "Biggest leak: Pricing, −412" },
-    { icon: GitCompareArrows, label: "vs previous period" },
+    { icon: IconRoute, label: "Landing → Pricing → Signup" },
+    { icon: IconTrendingDown, label: "Biggest leak: Pricing, −412" },
+    { icon: IconGitCompare, label: "vs previous period" },
   ],
   stats: [
     { value: "8", label: "Steps per funnel" },
@@ -29,32 +29,32 @@ export const funnelsApp: AppPage = {
   ],
   features: [
     {
-      icon: Route,
+      icon: IconRoute,
       title: "Pages and events, mixed",
       body: "Each step is a page someone visited or an event they fired, so /pricing → checkout_started → purchase is one funnel.",
     },
     {
-      icon: TrendingDown,
+      icon: IconTrendingDown,
       title: "The biggest leak",
       body: "Ranked by sessions lost, not percentage, so a busy step losing 30% ranks above a quiet one losing 60%.",
     },
     {
-      icon: BarChart3,
+      icon: IconChartBar,
       title: "Read it both ways",
       body: "Switch each step between share of the first step and share of the previous one, with the lost sessions shown above every bar.",
     },
     {
-      icon: Clock,
+      icon: IconClock,
       title: "Time between steps",
       body: "See how long people take to get from one step to the next, and spot the step where they stall.",
     },
     {
-      icon: GitCompareArrows,
+      icon: IconGitCompare,
       title: "Against last period",
       body: "Every number compared with the period before, with green and red arrows for what improved and what slipped.",
     },
     {
-      icon: ArrowDownRight,
+      icon: IconArrowDownRight,
       title: "Conversion over time",
       body: "Conversion by when visitors entered, from 5 minutes to weeks. A sudden dip usually means a release or an outage.",
     },

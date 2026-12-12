@@ -1,15 +1,6 @@
 import { BUILD_DATE } from "@/lib/build-date";
 import type { Metadata } from "next";
-import {
-  BarChart3,
-  BookOpenCheck,
-  CornerDownRight,
-  LifeBuoy,
-  Lock,
-  Mic,
-  Shuffle,
-  Wrench,
-} from "lucide-react";
+import { IconChartBar, IconBook2, IconCornerDownRight, IconLifebuoy, IconLock, IconMicrophone, IconArrowsShuffle, IconTool } from "@tabler/icons-react";
 import { FeatureHero } from "@/components/feature-hero";
 import { BigStats } from "@/components/big-stats";
 import { Cta } from "@/components/sections/cta";
@@ -47,42 +38,42 @@ const stats = [
 
 const features: ProductFeature[] = [
   {
-    icon: BookOpenCheck,
+    icon: IconBook2,
     title: "Grounded in the docs",
     body: "Orbit answers from a reference kept in step with the product, so it never describes a button that doesn't exist.",
   },
   {
-    icon: Wrench,
+    icon: IconTool,
     title: "Fixes SEO issues",
     body: "Paste an audit issue and get the steps to resolve it, including the tag to add and where it goes.",
   },
   {
-    icon: BarChart3,
+    icon: IconChartBar,
     title: "Reads your analytics",
     body: "On the Pro plan, a seven-day summary of your workspace goes with each question, so \"why is traffic down?\" gets an answer.",
   },
   {
-    icon: CornerDownRight,
+    icon: IconCornerDownRight,
     title: "Suggested follow-ups",
     body: "Every answer comes with up to three one-tap follow-ups, each one answerable, so none lead to a dead end.",
   },
   {
-    icon: Mic,
+    icon: IconMicrophone,
     title: "Ask by voice",
     body: "Dictate a question with your browser's speech recognition in Chrome, Edge and Safari, then edit it before sending.",
   },
   {
-    icon: Shuffle,
+    icon: IconArrowsShuffle,
     title: "Pick the model",
     body: "Every plan reaches every model. Choose one in the chat window, and if it is busy, Orbit hands the question to another.",
   },
   {
-    icon: Lock,
+    icon: IconLock,
     title: "Private by design",
     body: "Individual visitors and raw events are never sent to a model, and nothing you type is used for training.",
   },
   {
-    icon: LifeBuoy,
+    icon: IconLifebuoy,
     title: "A person behind it",
     body: "When a question is outside what Orbit knows, it says so and points you to Help & support, where a person replies.",
   },

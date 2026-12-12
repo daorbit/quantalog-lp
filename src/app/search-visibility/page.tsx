@@ -1,15 +1,6 @@
 import { BUILD_DATE } from "@/lib/build-date";
 import type { Metadata } from "next";
-import {
-  BarChart3,
-  FileSearch,
-  Globe2,
-  ListChecks,
-  Lock,
-  MousePointerClick,
-  Search,
-  ListTree,
-} from "lucide-react";
+import { IconChartBar, IconFileSearch, IconWorld, IconListCheck, IconLock, IconClick, IconSearch, IconListTree } from "@tabler/icons-react";
 import { FeatureHero } from "@/components/feature-hero";
 import { OrbitStrip } from "@/components/orbit-strip";
 import { BigStats } from "@/components/big-stats";
@@ -42,42 +33,42 @@ const DESCRIPTION =
 
 const features = [
   {
-    icon: BarChart3,
+    icon: IconChartBar,
     title: "Performance, up to 16 months",
     body: "Clicks, impressions, click-through rate and average position, compared with the previous period and charted day by day. Toggle metrics on the chart the way you would in Search Console.",
   },
   {
-    icon: Search,
+    icon: IconSearch,
     title: "Every query and every page",
     body: "Search, sort and page through up to 25,000 queries and pages per report, with the change in clicks against the previous period on every row.",
   },
   {
-    icon: ListChecks,
+    icon: IconListCheck,
     title: "A ranked list of what to fix",
     body: "Insights turns the raw data into actions: queries one push from page one, page-one results with weak click-through, and pages losing clicks — ordered by estimated impact.",
   },
   {
-    icon: FileSearch,
+    icon: IconFileSearch,
     title: "Index status for any page",
     body: "Check whether Google has indexed a page, when it last crawled it, whether it could fetch it — and Google's own reason when it is not on Google.",
   },
   {
-    icon: MousePointerClick,
+    icon: IconClick,
     title: "Google clicks beside real visits",
     body: "Each page shows its Google clicks next to the visits Quantalog tracked, so you can see how much of a page's traffic search actually brings.",
   },
   {
-    icon: Globe2,
+    icon: IconWorld,
     title: "Countries and devices",
     body: "Where the people searching are, and how mobile, desktop and tablet compare on clicks, click-through and position.",
   },
   {
-    icon: ListTree,
+    icon: IconListTree,
     title: "Sitemaps at a glance",
     body: "Every submitted sitemap with its status, errors and warnings, how many URLs it lists, and when Google last read it.",
   },
   {
-    icon: Lock,
+    icon: IconLock,
     title: "Read-only by design",
     body: "Quantalog asks Google for read-only access. It cannot submit sitemaps, remove URLs or change anything in your Search Console account.",
   },

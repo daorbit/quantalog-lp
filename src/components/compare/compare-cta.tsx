@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { Button } from "../ui";
 import { ProviderSignup } from "../provider-signup";
 import { comparisonCategory, type Comparison } from "@/lib/comparisons";
@@ -24,7 +24,7 @@ export function CompareCta({ comparison }: { comparison: Comparison }) {
             trackProps={{ location: "compare_cta", rival: comparison.rival }}
           >
             Start free
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Button>
           <Button href={`${site.app}/login`} variant="secondary" size="lg">
             See the live demo

@@ -1,10 +1,10 @@
-import { Clock3, Globe, Video } from "lucide-react";
+import { IconClock, IconWorld, IconVideo } from "@tabler/icons-react";
 import { BOOKING, HOST } from "./booking-data";
 
 const META = [
-  { icon: Clock3, label: BOOKING.duration },
-  { icon: Video, label: "Google Meet" },
-  { icon: Globe, label: BOOKING.zone },
+  { icon: IconClock, label: BOOKING.duration },
+  { icon: IconVideo, label: "Google Meet" },
+  { icon: IconWorld, label: BOOKING.zone },
 ];
 
 export function BookingHost() {

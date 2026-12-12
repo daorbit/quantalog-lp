@@ -1,20 +1,20 @@
-import { ArrowRight, BarChart3, Search, Share2, Lock } from "lucide-react";
+import { IconArrowRight, IconChartBar, IconSearch, IconShare, IconLock } from "@tabler/icons-react";
 import { Button, SectionHeading, GlowCard } from "../ui";
 import { site } from "@/lib/site";
 
 const explore = [
   {
-    icon: BarChart3,
+    icon: IconChartBar,
     title: "A populated dashboard",
     body: "A month of traffic across two sites — live visitors, top pages, referrers, countries, funnels and goals, all filled in.",
   },
   {
-    icon: Search,
+    icon: IconSearch,
     title: "A complete SEO audit",
     body: "Scores, issues, meta tags, structured data, broken links and Core Web Vitals, with history across previous runs.",
   },
   {
-    icon: Share2,
+    icon: IconShare,
     title: "The sharing flow",
     body: "See how a public dashboard and a shared audit look to the client on the other end of the link.",
   },
@@ -66,10 +66,10 @@ export function TryDemo() {
             trackProps={{ location: "demo_section" }}
           >
             Explore the live demo
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Button>
           <p className="flex items-center gap-1.5 text-xs text-fg-faint">
-            <Lock className="h-3 w-3" aria-hidden="true" />
+            <IconLock className="h-3 w-3" aria-hidden="true" />
             Read-only — the demo uses sample data and cannot be edited.
           </p>
         </div>

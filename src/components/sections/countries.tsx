@@ -15,8 +15,8 @@ export function Countries() {
   return (
     <DataShowcase
       eyebrow="Audience"
-      title="See where every visitor comes from."
-      body="The busiest countries light up in their flag colours. Hover any country for its numbers, all counted without cookies."
+      title="Your visitors, country by country."
+      body="Hover a country to see how many people came from there in the last 30 days. Quantalog counts them without cookies, so visitors who would have declined a banner show up too."
       pill="Visitors by country · last 30 days"
       stats={[
         { label: "Countries", value: String(ranked.length) },

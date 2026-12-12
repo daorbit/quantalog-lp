@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { getAllDocs, getDocNav, type DocMeta } from "@/lib/docs";
 
 const POPULAR = ["tracking", "custom-events", "funnels", "goals", "segments-markers"];
@@ -40,7 +40,7 @@ export function DocsMenu() {
           className="menu-reveal mt-6 inline-flex items-center gap-1.5 text-[13px] font-medium text-accent"
         >
           Browse all {docs.length} guides
-          <ArrowRight className="h-3 w-3" aria-hidden="true" />
+          <IconArrowRight className="h-3 w-3" aria-hidden="true" />
         </Link>
       </div>
 

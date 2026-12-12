@@ -1,7 +1,7 @@
 "use client";
 
 import type { CSSProperties } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { IconArrowUpRight } from "@tabler/icons-react";
 import { useInView } from "../use-in-view";
 import { useCountTo } from "../use-count-to";
 import { GA4_CHANNELS, GA4_METRICS, type Ga4Metric } from "./google-data-sample";
@@ -17,7 +17,7 @@ function MetricTile({ metric, shown }: { metric: Ga4Metric; shown: boolean }) {
         {metric.suffix}
       </p>
       <p className="mt-1.5 inline-flex items-center gap-0.5 text-[12px] font-medium text-green">
-        <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+        <IconArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
         {metric.change}%
       </p>
     </li>

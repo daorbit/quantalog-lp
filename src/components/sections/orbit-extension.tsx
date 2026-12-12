@@ -1,21 +1,21 @@
-import { ArrowRight, PanelRight, Globe, KeyRound } from "lucide-react";
+import { IconArrowRight, IconLayoutSidebarRight, IconWorld, IconKey } from "@tabler/icons-react";
 import { Button } from "../ui";
 import { OrbitMark } from "../orbit/orbit-mark";
 import { site } from "@/lib/site";
 
 const points = [
   {
-    icon: PanelRight,
+    icon: IconLayoutSidebarRight,
     title: "Lives in the side panel",
     body: "Orbit opens beside whatever tab you are on, so you never leave the page to ask about it.",
   },
   {
-    icon: Globe,
+    icon: IconWorld,
     title: "Follows the site you're on",
     body: "Suggestions change with the tab, and your saved conversations come with you.",
   },
   {
-    icon: KeyRound,
+    icon: IconKey,
     title: "Set up in a minute",
     body: "Paste your workspace ID and an API key from the Developers page, and ask away.",
   },
@@ -43,7 +43,7 @@ export function OrbitExtension({ location = "home" }: { location?: string }) {
         <div className="mt-9 flex flex-wrap justify-center gap-3">
           <Button href={site.orbitExtension} size="lg" track="cta_orbit_extension" trackProps={{ location }}>
             Add to Chrome
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Button>
           <Button href="/docs/orbit-ai" variant="secondary" size="lg">
             How Orbit works

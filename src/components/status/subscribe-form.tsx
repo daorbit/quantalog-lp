@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { Mail } from "lucide-react";
+import { IconMail } from "@tabler/icons-react";
 import { site } from "@/lib/site";
 
 type State = "idle" | "sending" | "sent" | "error";
@@ -45,7 +45,7 @@ export function SubscribeForm() {
         Email address
       </label>
       <div className="relative flex-1">
-        <Mail className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-fg-faint" aria-hidden="true" />
+        <IconMail className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-fg-faint" aria-hidden="true" />
         <input
           id="status-email"
           type="email"

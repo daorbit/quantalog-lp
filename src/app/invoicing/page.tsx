@@ -1,18 +1,6 @@
 import { BUILD_DATE } from "@/lib/build-date";
 import type { Metadata } from "next";
-import {
-  BarChart3,
-  Coins,
-  CreditCard,
-  FileText,
-  Inbox,
-  Palette,
-  QrCode,
-  Receipt,
-  Send,
-  ShieldCheck,
-  Users,
-} from "lucide-react";
+import { IconChartBar, IconCoins, IconCreditCard, IconFileText, IconInbox, IconPalette, IconQrcode, IconReceipt, IconSend, IconShieldCheck, IconUsers } from "@tabler/icons-react";
 import { FeatureHero } from "@/components/feature-hero";
 import { OrbitStrip } from "@/components/orbit-strip";
 import { BigStats } from "@/components/big-stats";
@@ -46,7 +34,7 @@ const DESCRIPTION =
   "Quantalog Invoicing sends quotations and invoices to the people your forms and campaigns bring in. An accepted quotation becomes an invoice in one click, GST is split into CGST and SGST or IGST for you, rupee invoices carry a UPI QR code for the amount due, and the Invoices page shows what has been paid and what is still owed.";
 
 const HERO_LEAD =
-  "Free quotations and GST invoices for the leads Quantalog brings in. CGST, SGST and IGST are worked out for you, rupee invoices carry a UPI QR, and you see what is still owed.";
+  "Send a quotation to the lead your form brought in, turn it into a GST invoice when they say yes, and let them pay by scanning the UPI QR. CGST, SGST and IGST are worked out for you. It's free in every workspace.";
 
 const steps = [
   {
@@ -65,42 +53,42 @@ const steps = [
 
 const capabilities = [
   {
-    icon: FileText,
+    icon: IconFileText,
     title: "Quotations that become invoices",
     body: "Send a price before the work is agreed. When the client says yes, convert it: every line, rate and tax is copied onto a new invoice with the next number in your series.",
   },
   {
-    icon: Receipt,
+    icon: IconReceipt,
     title: "GST done the way the law asks",
     body: "Tax invoice heading once your GSTIN is saved, HSN or SAC per line, place of supply from the client's GSTIN, and CGST and SGST or IGST worked out per line. Reverse charge and export under LUT are one switch each.",
   },
   {
-    icon: QrCode,
+    icon: IconQrcode,
     title: "A UPI QR for the amount due",
     body: "Add your UPI ID and every rupee invoice prints a scan-to-pay code for the exact balance, with the invoice number as the payment note so the money is easy to match.",
   },
   {
-    icon: Send,
+    icon: IconSend,
     title: "Email it, or send a link",
     body: "Email from your business name with the PDF attached, now or scheduled up to 90 days ahead. Or share a private link on WhatsApp or Telegram and see how often it was opened.",
   },
   {
-    icon: Users,
+    icon: IconUsers,
     title: "Customers and items, saved once",
     body: "Pick a customer and their address, GSTIN and state fill in. Pick an item and its rate, unit, code and GST rate follow. Each customer shows what they still owe.",
   },
   {
-    icon: BarChart3,
+    icon: IconChartBar,
     title: "Reports your accountant asks for",
     body: "Invoiced against collected by month, receivables by how late they are, sales by customer and item, days to pay, and a GST summary you can export for GSTR-1.",
   },
   {
-    icon: Coins,
+    icon: IconCoins,
     title: "Bill abroad in their currency",
     body: "Eight currencies, set per document. Your summary converts everything into the currency you pick at the day's exchange rate, and the documents themselves never change.",
   },
   {
-    icon: Palette,
+    icon: IconPalette,
     title: "Fifteen templates, your logo and colour",
     body: "From a quiet minimalist page to a bold banner header, each previewed with your own document on a laptop or a phone before you send it.",
   },
@@ -108,18 +96,18 @@ const capabilities = [
 
 const connected = [
   {
-    icon: CreditCard,
+    icon: IconCreditCard,
     title: "Paid forms invoice themselves",
     body: "Turn it on for a payment field and every paid response gets a paid invoice, numbered from your series, with the response linking straight to it.",
     href: "/forms",
   },
   {
-    icon: Inbox,
+    icon: IconInbox,
     title: "Leads, then customers",
     body: "The people your forms bring in are the people you quote. Respondents from paid forms are added to Customers for you.",
   },
   {
-    icon: ShieldCheck,
+    icon: IconShieldCheck,
     title: "One workspace, one set of roles",
     body: "Editors and above create and send. Viewers never see prices or client details. Everything is shared with the rest of your team.",
   },
@@ -246,9 +234,9 @@ export default function InvoicingPage() {
         eyebrow="GST invoicing software"
         title={
           <>
-            Quote it. Send a GST invoice.
+            GST invoices your clients pay
             <br className="hidden sm:block" />{" "}
-            <span className="text-accent">Get paid by UPI.</span>
+            <span className="text-accent">by scanning a QR code.</span>
           </>
         }
         description={HERO_LEAD}
@@ -266,7 +254,7 @@ export default function InvoicingPage() {
       <ProductSection
         eyebrow="The document"
         title="Everything your client needs to pay."
-        body="Your details, theirs, every line with its code and tax, the amount due in large type and a way to pay it. Nothing they have to write back and ask for."
+        body="Your details, theirs, every line with its code and tax, the amount due in large type and a way to pay it, so they don't have to write back and ask."
       >
         <InvoiceDocumentPreview />
       </ProductSection>
@@ -311,8 +299,8 @@ export default function InvoicingPage() {
         </p>
         <p>
           Payment is by UPI or bank transfer, and you mark an invoice Paid yourself; card payment links are
-          planned. There are no recurring invoices either, so a monthly retainer is one Duplicate away
-          rather than automatic.
+          planned. Recurring invoices aren't automatic yet, so for a monthly retainer you press Duplicate each
+          month.
         </p>
       </SplitStory>
 
@@ -330,14 +318,14 @@ export default function InvoicingPage() {
       <ProductComparisons
         category="invoicing"
         title="Weighing it against your billing app?"
-        body="Honest comparisons with the invoicing tools Indian businesses use most, including what they do that Quantalog Invoicing does not."
+        body="Side-by-side comparisons with the invoicing tools Indian businesses use most, including what they do that Quantalog Invoicing does not."
       />
 
       <RelatedProducts hrefs={["/forms", "/analytics", "/reports"]} />
 
       <Cta
         title="Send your first invoice today."
-        body="Invoicing is free in every workspace, alongside your analytics and forms. No card, and no separate billing tool."
+        body="Invoicing is free in every workspace, next to your analytics and forms. Sign up without a card."
         secondary={{ label: "Read the docs", href: "/docs/quantalog-invoicing" }}
         location="invoicing_cta"
       />

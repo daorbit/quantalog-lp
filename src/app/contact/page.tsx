@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookOpen, Clock, Mail, MessageSquare, ShieldCheck } from "lucide-react";
+import { IconBook, IconClock, IconMail, IconMessage2, IconShieldCheck } from "@tabler/icons-react";
 import { Eyebrow } from "@/components/ui";
 import { EmbeddedForm } from "@/components/embedded-form";
 import { JsonLd } from "@/components/json-ld";
@@ -12,14 +12,14 @@ const DESCRIPTION =
   "Get in touch with the Quantalog team about pricing, the Platform API, privacy and compliance, or help with your account. Messages reach a person, usually answered within a working day.";
 
 const promises = [
-  { icon: Clock, text: "A reply within one working day" },
-  { icon: Mail, text: "A receipt in your inbox straight away" },
-  { icon: ShieldCheck, text: "No mailing list, ever" },
+  { icon: IconClock, text: "A reply within one working day" },
+  { icon: IconMail, text: "A receipt in your inbox straight away" },
+  { icon: IconShieldCheck, text: "No mailing list, ever" },
 ];
 
 const elsewhere = [
   {
-    icon: MessageSquare,
+    icon: IconMessage2,
     title: "Try it before you ask",
     body: "The live demo opens a fully populated workspace in one click — no account, no card, every screen in the product.",
     href: `${site.app}/login`,
@@ -27,7 +27,7 @@ const elsewhere = [
     external: true,
   },
   {
-    icon: BookOpen,
+    icon: IconBook,
     title: "The answer may be written down",
     body: "Installation, custom events, the Platform API reference and how the privacy model works are all documented.",
     href: "/docs",

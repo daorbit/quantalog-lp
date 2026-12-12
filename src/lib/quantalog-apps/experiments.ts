@@ -1,4 +1,4 @@
-import { Code2, Eye, FlaskConical, Repeat, Split, Trophy } from "lucide-react";
+import { IconCode, IconEye, IconFlask, IconRepeat, IconArrowsSplit, IconTrophy } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const experimentsApp: AppPage = {
@@ -18,9 +18,9 @@ export const experimentsApp: AppPage = {
     "A/B testing for your website: page changes, split URL and code tests with no flicker, conversion and uplift per variant, and a winner called at 95% confidence.",
   keywords: ["ab testing tool", "split url test", "website ab test", "headline test", "conversion rate optimization"],
   chips: [
-    { icon: FlaskConical, label: "Page changes" },
-    { icon: Split, label: "Split URL" },
-    { icon: Code2, label: "Code tests" },
+    { icon: IconFlask, label: "Page changes" },
+    { icon: IconArrowsSplit, label: "Split URL" },
+    { icon: IconCode, label: "Code tests" },
   ],
   stats: [
     { value: "4", label: "Versions per test" },
@@ -29,32 +29,32 @@ export const experimentsApp: AppPage = {
   ],
   features: [
     {
-      icon: FlaskConical,
+      icon: IconFlask,
       title: "Change it without a developer",
       body: "Pick an element by its CSS selector and replace its text, hide it, change a link or image, or add a style.",
     },
     {
-      icon: Split,
+      icon: IconArrowsSplit,
       title: "Whole-page tests",
       body: "Send part of your visitors to a different page and compare it against the original, with the address query kept.",
     },
     {
-      icon: Code2,
+      icon: IconCode,
       title: "Or in your own code",
       body: "rta.variant() tells your code which group a visitor is in, for changes the page editor cannot make.",
     },
     {
-      icon: Eye,
+      icon: IconEye,
       title: "No flicker",
       body: "Variants apply before the page shows. Each visitor keeps the same version on every visit.",
     },
     {
-      icon: Trophy,
+      icon: IconTrophy,
       title: "A winner you can trust",
       body: "Conversion, uplift and the chance each variant beats the original. A winner is called at 95% once each group has 100 visitors.",
     },
     {
-      icon: Repeat,
+      icon: IconRepeat,
       title: "Keep what wins",
       body: "End the test and keep showing the winning page change or page to every visitor until you update your site.",
     },

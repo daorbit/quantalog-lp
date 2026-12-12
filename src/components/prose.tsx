@@ -1,4 +1,4 @@
-import { Info, Lightbulb, TriangleAlert } from "lucide-react";
+import { IconInfoCircle, IconBulb, IconAlertTriangle } from "@tabler/icons-react";
 import { CopyButton } from "./copy-button";
 
 export function H2({ id, children }: { id: string; children: React.ReactNode }) {
@@ -52,9 +52,9 @@ export function A({ href, children }: { href: string; children: React.ReactNode 
 }
 
 const CALLOUT_ICONS = {
-  note: Info,
-  tip: Lightbulb,
-  warn: TriangleAlert,
+  note: IconInfoCircle,
+  tip: IconBulb,
+  warn: IconAlertTriangle,
 } as const;
 
 export function Callout({

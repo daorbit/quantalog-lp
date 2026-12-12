@@ -27,11 +27,11 @@ export const analyticsGuides: Guide[] = [
       "privacy-friendly Google Analytics alternative",
     ],
     published: PUBLISHED,
-    promises: ["No cookies or localStorage", "No stored IP address", "Under 5 KB script"],
+    promises: ["No cookies or localStorage", "No stored IP address", "8 KB script"],
     steps: [
       {
         title: "Add the script",
-        body: "Paste one async script tag into your site's head. It is under 5 KB gzipped and sends events with sendBeacon, so it never blocks rendering.",
+        body: "Paste one async script tag into your site's head. It is about 8 KB gzipped and sends events with sendBeacon, so it never blocks rendering.",
       },
       {
         title: "Remove analytics from the banner",
@@ -182,7 +182,7 @@ export const analyticsGuides: Guide[] = [
       },
       {
         q: "Does checking traffic slow my site down?",
-        a: "No. The script is under 5 KB gzipped, loads asynchronously and sends data with sendBeacon, so it never blocks the page.",
+        a: "No. The script is about 8 KB gzipped, loads asynchronously and sends data with sendBeacon, so it never blocks the page.",
       },
     ],
     docs: { label: "Install the tracking script", href: "/docs/tracking" },

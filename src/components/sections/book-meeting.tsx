@@ -1,14 +1,14 @@
 import Link from "next/link";
-import { ArrowRight, CalendarCheck, CreditCard, Timer, Video } from "lucide-react";
+import { IconArrowRight, IconCalendarCheck, IconCreditCard, IconStopwatch, IconVideo } from "@tabler/icons-react";
 import { site } from "@/lib/site";
 import { Button, SectionHeading } from "../ui";
 import { BookingShowcase } from "../booking-showcase/booking-showcase";
 
 const FEATURES = [
-  { icon: CalendarCheck, title: "Google Calendar sync", body: "Busy times are hidden and every booking is added to your calendar." },
-  { icon: Video, title: "Meet link included", body: "Each booking can get its own Google Meet room." },
-  { icon: Timer, title: "Your rules", body: "Weekly hours, buffers, minimum notice and days off." },
-  { icon: CreditCard, title: "Paid bookings", body: "The time is held while they pay and released if they don't." },
+  { icon: IconCalendarCheck, title: "Google Calendar sync", body: "Busy times are hidden and every booking is added to your calendar." },
+  { icon: IconVideo, title: "Meet link included", body: "Each booking can get its own Google Meet room." },
+  { icon: IconStopwatch, title: "Your rules", body: "Weekly hours, buffers, minimum notice and days off." },
+  { icon: IconCreditCard, title: "Paid bookings", body: "The time is held while they pay and released if they don't." },
 ];
 
 export function BookMeeting() {
@@ -17,8 +17,8 @@ export function BookMeeting() {
       <div className="mx-auto max-w-360 px-4 sm:px-6">
         <SectionHeading
           eyebrow="Lead capture"
-          title="Turn a visit into a booked meeting."
-          body="Add a booking field to any Quantalog form. Visitors pick a time that suits you both, and the meeting is on your calendar before they close the tab."
+          title="Let them book the call while they’re still interested."
+          body="Add a booking field to any form. Visitors pick a free slot from your Google Calendar, and the meeting lands there with its own Meet link."
           centered
         />
         <div className="mt-8 flex justify-center gap-2 sm:gap-3">
@@ -30,7 +30,7 @@ export function BookMeeting() {
             trackProps={{ location: "book_meeting" }}
           >
             Create booking form
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Button>
           <Button href="/docs/forms-booking" variant="secondary" size="lg" className="max-sm:px-4">
             How it works

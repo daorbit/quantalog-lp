@@ -1,6 +1,6 @@
 "use client";
 
-import { Minus, Plus } from "lucide-react";
+import { IconMinus, IconPlus } from "@tabler/icons-react";
 
 export function Toggle({
   icon: Icon,
@@ -60,7 +60,7 @@ export function Stepper({
             disabled={value <= min}
             onClick={() => set(value - step)}
           >
-            <Minus className="h-3.5 w-3.5" aria-hidden={true} />
+            <IconMinus className="h-3.5 w-3.5" aria-hidden={true} />
           </StepButton>
           <span
             className="min-w-[3.25rem] text-center text-[12px] tabular-nums text-fg-muted"
@@ -73,7 +73,7 @@ export function Stepper({
             disabled={value >= max}
             onClick={() => set(value + step)}
           >
-            <Plus className="h-3.5 w-3.5" aria-hidden={true} />
+            <IconPlus className="h-3.5 w-3.5" aria-hidden={true} />
           </StepButton>
         </div>
       </div>

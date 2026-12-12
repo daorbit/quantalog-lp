@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Bot, LayoutGrid, ListChecks, ShieldCheck } from "lucide-react";
+import { IconArrowRight, IconRobot, IconLayoutGrid, IconListCheck, IconShieldCheck } from "@tabler/icons-react";
 import { site } from "@/lib/site";
 import { Button, SectionHeading } from "../ui";
 import { GoogleShowcase } from "../google-data/google-showcase";
@@ -7,10 +7,10 @@ import { GOOGLE_DATA_PATH } from "../google-data/google-data-path";
 import { SpecList } from "../spec-list";
 
 const FEATURES = [
-  { icon: LayoutGrid, title: "GA4 on your Home", body: "Users, sessions, channels, top pages and key events as widgets and boards." },
-  { icon: ListChecks, title: "Search Console, ranked", body: "Clicks, queries, pages and positions, with what to fix first." },
-  { icon: Bot, title: "Ask your AI", body: "Claude, ChatGPT and Cursor read the same GA4 and Search Console numbers." },
-  { icon: ShieldCheck, title: "Read-only access", body: "Add Quantalog's email as a Viewer. No Google sign-in, nothing changed." },
+  { icon: IconLayoutGrid, title: "GA4 on your Home", body: "Users, sessions, channels, top pages and key events as widgets and boards." },
+  { icon: IconListCheck, title: "Search Console, ranked", body: "Clicks, queries, pages and positions, with what to fix first." },
+  { icon: IconRobot, title: "Ask your AI", body: "Claude, ChatGPT and Cursor read the same GA4 and Search Console numbers." },
+  { icon: IconShieldCheck, title: "Read-only access", body: "Add Quantalog's email as a Viewer. No Google sign-in, nothing changed." },
 ];
 
 export function GoogleData() {
@@ -32,7 +32,7 @@ export function GoogleData() {
             trackProps={{ location: "google_data" }}
           >
             Connect Google
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Button>
           <Button href={GOOGLE_DATA_PATH} variant="secondary" size="lg" className="max-sm:px-4">
             How it works

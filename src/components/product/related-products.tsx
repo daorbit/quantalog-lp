@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { productNav } from "@/lib/site";
 import { PRODUCT_ICONS as ICONS } from "./product-icons";
 
@@ -30,7 +30,7 @@ export function RelatedProducts({ hrefs }: { hrefs: readonly string[] }) {
                   </span>
                   <span className="mt-auto inline-flex items-center gap-1 pt-5 text-[15px] font-medium text-accent group-hover:underline group-hover:underline-offset-4">
                     Learn more
-                    <ArrowRight className="h-4 w-4" />
+                    <IconArrowRight className="h-4 w-4" />
                   </span>
                 </Link>
               </li>

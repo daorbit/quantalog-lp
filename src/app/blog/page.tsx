@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getAllPosts } from "@/lib/blog";
 import { Eyebrow } from "@/components/ui";
-import { Rss } from "lucide-react";
+import { IconRss } from "@tabler/icons-react";
 import { PostIndex } from "@/components/blog/post-index";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, ORG_ID, SITE_ID } from "@/lib/schema";
@@ -71,7 +71,7 @@ export default async function BlogIndexPage() {
           href="/feed.xml"
           className="inline-flex items-center gap-1.5 text-[14px] font-medium text-fg-muted transition-colors hover:text-fg"
         >
-          <Rss className="h-4 w-4" aria-hidden="true" />
+          <IconRss className="h-4 w-4" aria-hidden="true" />
           RSS feed
         </a>
       </header>

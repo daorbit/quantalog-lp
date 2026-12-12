@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ArrowUp, Search } from "lucide-react";
+import { IconArrowUp, IconSearch } from "@tabler/icons-react";
 import { useCycle } from "../../use-cycle";
 import { RollingNumber } from "../../rolling-number";
 
@@ -29,7 +29,7 @@ export function RankVisual() {
         key={query.q}
         className="chat-in inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 text-[14px] text-fg shadow-soft ring-1 ring-border dark:bg-bg-subtle"
       >
-        <Search className="h-4 w-4 text-fg-muted" aria-hidden="true" />
+        <IconSearch className="h-4 w-4 text-fg-muted" aria-hidden="true" />
         {query.q}
       </p>
       <p className="mt-5 flex items-start justify-center gap-2">
@@ -41,7 +41,7 @@ export function RankVisual() {
           className="rank-arrow mt-4 flex h-10 w-10 items-center justify-center rounded-full bg-accent/10"
           data-active={inView || undefined}
         >
-          <ArrowUp className="h-5 w-5 text-accent" aria-hidden="true" />
+          <IconArrowUp className="h-5 w-5 text-accent" aria-hidden="true" />
         </span>
       </p>
       <p key={`c${index}`} className="chat-in mt-3 text-[15px] text-fg-muted">

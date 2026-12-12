@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { CalendarPlus, Check, Inbox } from "lucide-react";
+import { IconCalendarPlus, IconCheck, IconInbox } from "@tabler/icons-react";
 import { BOOKING, LEAD, shortDay, slotRange } from "./booking-data";
 import { BookingNote } from "./booking-note";
 import type { BookingDemo } from "./use-booking-demo";
@@ -24,7 +24,7 @@ function stepsFor({ day, slot, confirmed }: BookingDemo): Step[] {
       state: live ? "done" : slot ? "active" : "todo",
       note: slot && (
         <BookingNote
-          icon={CalendarPlus}
+          icon={IconCalendarPlus}
           tone="blue"
           app="Google Calendar"
           title="Added to your calendar"
@@ -38,7 +38,7 @@ function stepsFor({ day, slot, confirmed }: BookingDemo): Step[] {
       state: live ? "done" : "todo",
       note: (
         <BookingNote
-          icon={Inbox}
+          icon={IconInbox}
           tone="violet"
           app="Quantalog"
           title={`New lead · ${LEAD.name}`}
@@ -56,7 +56,7 @@ export function BookingSteps({ demo, announce }: { demo: BookingDemo; announce: 
     <ol aria-live={announce ? "polite" : "off"}>
       {stepsFor(demo).map(({ title, body, state, note }, i) => (
         <li key={title} className="bm-step" data-state={state}>
-          <span className="bm-step-mark">{state === "done" ? <Check className="h-3.5 w-3.5" strokeWidth={3} /> : i + 1}</span>
+          <span className="bm-step-mark">{state === "done" ? <IconCheck className="h-3.5 w-3.5" stroke={3} /> : i + 1}</span>
           <div className="min-w-0 flex-1 pb-8">
             <p className="text-[15px] font-semibold tracking-[-0.01em]">{title}</p>
             <p className="mt-1 text-[13.5px] leading-relaxed text-fg-muted">{body}</p>

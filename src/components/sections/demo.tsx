@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Volume2, VolumeX } from "lucide-react";
+import { IconVolume, IconVolumeOff } from "@tabler/icons-react";
 import { SectionHeading } from "../ui";
 import { site } from "@/lib/site";
 
@@ -52,7 +52,7 @@ export function Demo() {
                 aria-label={muted ? "Unmute video" : "Mute video"}
                 className="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-black/50 text-white transition-colors hover:bg-black/70"
               >
-                {muted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
+                {muted ? <IconVolumeOff className="h-4 w-4" /> : <IconVolume className="h-4 w-4" />}
               </button>
             </div>
           </div>

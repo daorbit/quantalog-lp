@@ -1,9 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import {
-  Contrast, ImageOff, Link2, RotateCcw, Settings2, Type, WavesLadder, X,
-} from "lucide-react";
+import { IconContrast, IconPhotoOff, IconLink, IconRotate, IconSettings, IconTypography, IconSwimming, IconX } from "@tabler/icons-react";
 import { Stepper, Toggle } from "./controls";
 import {
   DEFAULT_PREFS, applyPrefs, isModified, readPrefs, savePrefs, type DisplayPrefs,
@@ -69,7 +67,7 @@ export function DisplayMenu() {
         aria-label="Display preferences"
         className="fixed bottom-5 left-5 z-50 grid h-11 w-11 place-items-center rounded-full border border-border bg-surface text-fg-muted shadow-float transition-colors hover:text-fg"
       >
-        <Settings2 className="h-[18px] w-[18px]" aria-hidden={true} />
+        <IconSettings className="h-[18px] w-[18px]" aria-hidden={true} />
       </button>
 
       {open && (
@@ -94,7 +92,7 @@ export function DisplayMenu() {
               aria-label="Close display preferences"
               className="grid h-7 w-7 shrink-0 place-items-center rounded-lg text-fg-muted transition-colors hover:text-fg"
             >
-              <X className="h-4 w-4" aria-hidden={true} />
+              <IconX className="h-4 w-4" aria-hidden={true} />
             </button>
           </div>
 
@@ -131,31 +129,31 @@ export function DisplayMenu() {
 
             <div className="grid grid-cols-3 gap-2">
               <Toggle
-                icon={Contrast}
+                icon={IconContrast}
                 label="High contrast"
                 on={prefs.contrast}
                 onChange={(contrast) => update({ contrast })}
               />
               <Toggle
-                icon={Type}
+                icon={IconTypography}
                 label="Readable font"
                 on={prefs.readableFont}
                 onChange={(readableFont) => update({ readableFont })}
               />
               <Toggle
-                icon={Link2}
+                icon={IconLink}
                 label="Underline links"
                 on={prefs.underlineLinks}
                 onChange={(underlineLinks) => update({ underlineLinks })}
               />
               <Toggle
-                icon={WavesLadder}
+                icon={IconSwimming}
                 label="Reduce motion"
                 on={prefs.reduceMotion}
                 onChange={(reduceMotion) => update({ reduceMotion })}
               />
               <Toggle
-                icon={ImageOff}
+                icon={IconPhotoOff}
                 label="Hide images"
                 on={prefs.hideImages}
                 onChange={(hideImages) => update({ hideImages })}
@@ -168,7 +166,7 @@ export function DisplayMenu() {
                 onClick={reset}
                 className="flex w-full items-center justify-center gap-2 rounded-xl border border-border py-2.5 text-[12px] font-medium text-fg-muted transition-colors hover:text-fg"
               >
-                <RotateCcw className="h-3.5 w-3.5" aria-hidden={true} />
+                <IconRotate className="h-3.5 w-3.5" aria-hidden={true} />
                 Reset to defaults
               </button>
             )}

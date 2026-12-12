@@ -1,15 +1,15 @@
 import Link from "next/link";
-import { ArrowRight, BarChart3, FileText, QrCode, Receipt } from "lucide-react";
+import { IconArrowRight, IconChartBar, IconFileText, IconQrcode, IconReceipt } from "@tabler/icons-react";
 import { site } from "@/lib/site";
 import { Button, SectionHeading } from "../ui";
 import { InvoiceShowcase } from "../invoice-showcase/invoice-showcase";
 import { SpecList } from "../spec-list";
 
 const FEATURES = [
-  { icon: FileText, title: "Quote to invoice", body: "An accepted quotation becomes an invoice in one click." },
-  { icon: Receipt, title: "GST-ready", body: "HSN and SAC codes, CGST and SGST or IGST, worked out per line." },
-  { icon: QrCode, title: "UPI QR on every bill", body: "Rupee invoices carry a scan-to-pay code for the amount due." },
-  { icon: BarChart3, title: "Know who owes you", body: "Receivables by how late they are, and a GSTR-1 style export." },
+  { icon: IconFileText, title: "Quote to invoice", body: "An accepted quotation becomes an invoice in one click." },
+  { icon: IconReceipt, title: "GST-ready", body: "HSN and SAC codes, CGST and SGST or IGST, worked out per line." },
+  { icon: IconQrcode, title: "UPI QR on every bill", body: "Rupee invoices carry a scan-to-pay code for the amount due." },
+  { icon: IconChartBar, title: "Know who owes you", body: "Receivables by how late they are, and a GSTR-1 style export." },
 ];
 
 export function Invoicing() {
@@ -31,7 +31,7 @@ export function Invoicing() {
             trackProps={{ location: "invoicing" }}
           >
             Send an invoice
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Button>
           <Button href="/invoicing" variant="secondary" size="lg" className="max-sm:px-4">
             How it works

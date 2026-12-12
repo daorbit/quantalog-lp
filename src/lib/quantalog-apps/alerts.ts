@@ -1,4 +1,4 @@
-import { BellRing, Clock, MailWarning, Send, TrendingDown, TrendingUp } from "lucide-react";
+import { IconBellRinging, IconClock, IconMailExclamation, IconSend, IconTrendingDown, IconTrendingUp } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const alertsApp: AppPage = {
@@ -18,9 +18,9 @@ export const alertsApp: AppPage = {
     "Website alerts for traffic drops, spikes, stopped tracking, goals behind pace and quiet forms. Delivered to the bell, email, Telegram and WhatsApp.",
   keywords: ["website traffic alerts", "analytics anomaly alerts", "tracking stopped alert", "telegram website alerts", "whatsapp analytics alert"],
   chips: [
-    { icon: TrendingDown, label: "Traffic down 38% vs last Tuesday" },
-    { icon: Send, label: "Sent to Telegram" },
-    { icon: Clock, label: "Checked every hour" },
+    { icon: IconTrendingDown, label: "Traffic down 38% vs last Tuesday" },
+    { icon: IconSend, label: "Sent to Telegram" },
+    { icon: IconClock, label: "Checked every hour" },
   ],
   stats: [
     { value: "5", label: "Things it watches" },
@@ -29,32 +29,32 @@ export const alertsApp: AppPage = {
   ],
   features: [
     {
-      icon: TrendingDown,
+      icon: IconTrendingDown,
       title: "Traffic drop",
       body: "The last 24 hours against the same 24 hours a week earlier, so a normal weekend dip never fires.",
     },
     {
-      icon: MailWarning,
+      icon: IconMailExclamation,
       title: "Tracking stopped",
       body: "No events for the hours you choose. Usually a site update that removed the script, caught the same day.",
     },
     {
-      icon: TrendingUp,
+      icon: IconTrendingUp,
       title: "Traffic spike",
       body: "See what's working while it's happening, not in next month's report.",
     },
     {
-      icon: Clock,
+      icon: IconClock,
       title: "Goal behind pace",
       body: "Checked once a third of the period has passed, when a goal is on course to miss by your chosen margin.",
     },
     {
-      icon: BellRing,
+      icon: IconBellRinging,
       title: "Forms gone quiet",
       body: "Your lead capture forms receive nothing for the number of days you choose.",
     },
     {
-      icon: Send,
+      icon: IconSend,
       title: "Once per incident",
       body: "An alert fires when a problem starts and stays quiet until it clears, so a long outage is one message, not one an hour.",
     },

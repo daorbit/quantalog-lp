@@ -1,15 +1,6 @@
 import { BUILD_DATE } from "@/lib/build-date";
 import type { Metadata } from "next";
-import {
-  CalendarClock,
-  FileSpreadsheet,
-  MessageCircle,
-  MessageSquareText,
-  PauseCircle,
-  Send,
-  ShieldCheck,
-  Users,
-} from "lucide-react";
+import { IconCalendarTime, IconFileSpreadsheet, IconMessageCircle, IconMessage, IconPlayerPause, IconSend, IconShieldCheck, IconUsers } from "@tabler/icons-react";
 import { FeatureHero } from "@/components/feature-hero";
 import { BigStats } from "@/components/big-stats";
 import { SplitStory } from "@/components/split-story";
@@ -41,42 +32,42 @@ const DESCRIPTION =
 
 const capabilities = [
   {
-    icon: MessageSquareText,
+    icon: IconMessage,
     title: "It reads the numbers for them",
     body: "Every report opens with two or three sentences in plain language: what moved, the likely reason, and one thing worth doing about it. A client who would never interpret a bounce rate still learns their traffic spike came from Reddit and did not stick. Labelled as an AI summary, and switchable off per report.",
   },
   {
-    icon: Users,
+    icon: IconUsers,
     title: "For the people who never log in",
     body: "Send to a client, a manager, a stakeholder — no account, no seat, no licence. The recipient reads the numbers in their inbox and never touches the dashboard. Every email carries its own unsubscribe link.",
   },
   {
-    icon: FileSpreadsheet,
+    icon: IconFileSpreadsheet,
     title: "The full detail, attached",
     body: "A spreadsheet rides along with every send. Top pages, referrers, channels, countries, devices, goals and SEO scores, each on its own sheet — ready to pivot, chart or paste into a deck.",
   },
   {
-    icon: CalendarClock,
+    icon: IconCalendarTime,
     title: "Daily, weekly or monthly",
     body: "Pick the rhythm the work is actually reviewed on. A daily pulse during a launch, a monthly summary for a retainer client — each report keeps its own schedule and recipient list.",
   },
   {
-    icon: MessageCircle,
+    icon: IconMessageCircle,
     title: "Email and WhatsApp",
     body: "The full report and its spreadsheet go by email. A short version lands on your own WhatsApp the moment it sends, so you know what your client just read before they reply.",
   },
   {
-    icon: PauseCircle,
+    icon: IconPlayerPause,
     title: "Pause without losing setup",
     body: "A project goes quiet, the report pauses and keeps every setting — recipients, sections, schedule. Resume it months later and nothing needs rebuilding.",
   },
   {
-    icon: Send,
+    icon: IconSend,
     title: "Send yourself a test first",
     body: "Fire a one-off copy to your own address and read exactly what the client will get, before a schedule ever runs.",
   },
   {
-    icon: ShieldCheck,
+    icon: IconShieldCheck,
     title: "Sharing without oversharing",
     body: "A report holds only what you put in it. Site keys, settings, team members and raw events are never sent, and removing a recipient stops the next report immediately.",
   },

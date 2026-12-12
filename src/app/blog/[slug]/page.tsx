@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ChevronRight } from "lucide-react";
+import { IconChevronRight } from "@tabler/icons-react";
 import { getPost, getRelatedPosts, getSlugs } from "@/lib/blog";
 import { site } from "@/lib/site";
 import { JsonLd } from "@/components/json-ld";
@@ -146,7 +146,7 @@ export default async function BlogPostPage({
             </h2>
             <Link href="/blog" className="blog-back group">
               All articles
-              <ChevronRight className="h-4 w-4" />
+              <IconChevronRight className="h-4 w-4" />
             </Link>
           </div>
           <div className="mt-8 grid gap-y-6 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-12 lg:grid-cols-3">

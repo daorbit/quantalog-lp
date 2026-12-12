@@ -1,4 +1,4 @@
-import { Mail } from "lucide-react";
+import { IconMail } from "@tabler/icons-react";
 import { site } from "@/lib/site";
 
 export function LegalContact() {
@@ -13,7 +13,7 @@ export function LegalContact() {
           href={`mailto:${site.email}`}
           className="inline-flex items-center gap-2 font-medium text-fg transition-colors hover:text-accent"
         >
-          <Mail className="h-4 w-4 text-accent" aria-hidden="true" />
+          <IconMail className="h-4 w-4 text-accent" aria-hidden="true" />
           {site.email}
         </a>
       </div>

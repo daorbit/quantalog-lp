@@ -1,6 +1,6 @@
 "use client";
 
-import { X } from "lucide-react";
+import { IconX } from "@tabler/icons-react";
 import { languageCopy, languages } from "@/lib/languages";
 import { Flag } from "./flag";
 import { LanguageOption } from "./language-option";
@@ -24,7 +24,7 @@ export function LanguagePanel({ active, onClose }: LanguagePanelProps) {
         aria-label={languageCopy.close}
         className="absolute right-4 top-6 grid h-9 w-9 place-items-center rounded-full border border-border bg-surface text-fg-muted transition-colors hover:border-border-strong hover:text-fg sm:right-8 lg:right-12"
       >
-        <X className="h-4 w-4" aria-hidden="true" />
+        <IconX className="h-4 w-4" aria-hidden="true" />
       </button>
       <div>
         <p className="menu-reveal text-[12px] text-fg-faint">{languageCopy.eyebrow}</p>

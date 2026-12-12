@@ -1,4 +1,4 @@
-import { BarChart3, Bot, History, ListOrdered, ScanSearch, Swords } from "lucide-react";
+import { IconChartBar, IconRobot, IconHistory, IconListNumbers, IconScan, IconSwords } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const compareApp: AppPage = {
@@ -18,9 +18,9 @@ export const compareApp: AppPage = {
     "Compare your pages with up to 10 competitors per site. Same scoring for everyone, score history over time, and a ranked list of what to fix first.",
   keywords: ["competitor page comparison", "SEO competitor analysis", "content gap tool", "competitor scoring", "page benchmark"],
   chips: [
-    { icon: Swords, label: "Up to 10 competitors per site" },
-    { icon: ListOrdered, label: "Ranked fixes, biggest gap first" },
-    { icon: History, label: "Every refresh kept" },
+    { icon: IconSwords, label: "Up to 10 competitors per site" },
+    { icon: IconListNumbers, label: "Ranked fixes, biggest gap first" },
+    { icon: IconHistory, label: "Every refresh kept" },
   ],
   stats: [
     { value: "10", label: "Competitors per site" },
@@ -29,32 +29,32 @@ export const compareApp: AppPage = {
   ],
   features: [
     {
-      icon: ScanSearch,
+      icon: IconScan,
       title: "Measured side by side",
       body: "Quantalog fetches their page and yours together, so both scores come from the same run and the same rules. No guessing whether a tool scored them differently.",
     },
     {
-      icon: ListOrdered,
+      icon: IconListNumbers,
       title: "Standings at a glance",
       body: "See where your page ranks in the set today, and how far ahead or behind each competitor sits.",
     },
     {
-      icon: BarChart3,
+      icon: IconChartBar,
       title: "What closes the gap",
       body: "Pick a competitor and get a ranked list of what they have that you don't: missing sections, structured data and the terms they make prominent.",
     },
     {
-      icon: History,
+      icon: IconHistory,
       title: "Score over time",
       body: "Every refresh is kept, so you can follow each competitor's score as they change their page, and see your own fixes land.",
     },
     {
-      icon: Bot,
+      icon: IconRobot,
       title: "Ask Orbit what to fix",
       body: "Ask in plain language what to work on first across every competitor, and get an answer grounded in the comparison.",
     },
     {
-      icon: Swords,
+      icon: IconSwords,
       title: "Per site, for the whole team",
       body: "Each site keeps its own competitor set. Editors and above add and remove them; everyone in the workspace can read the results.",
     },

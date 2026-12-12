@@ -1,16 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import {
-  BarChart3,
-  FileSearch,
-  Globe,
-  LayoutGrid,
-  Mail,
-  Search,
-  SlidersHorizontal,
-  Users,
-} from "lucide-react";
+import { IconChartBar, IconFileSearch, IconWorld, IconLayoutGrid, IconMail, IconSearch, IconAdjustmentsHorizontal, IconUsers } from "@tabler/icons-react";
 import { useLiveNumber } from "./use-live-number";
 import { linePath } from "@/lib/chart-path";
 
@@ -153,15 +144,15 @@ type ViewKey = "overview" | "audience" | "sources";
  */
 const NAV: {
   key: ViewKey | string;
-  icon: typeof LayoutGrid;
+  icon: typeof IconLayoutGrid;
   label: string;
   soon?: boolean;
 }[] = [
-  { key: "overview", icon: LayoutGrid, label: "Overview" },
-  { key: "audience", icon: Users, label: "Audience" },
-  { key: "sources", icon: Globe, label: "Sources" },
-  { key: "seo", icon: FileSearch, label: "SEO", soon: true },
-  { key: "reports", icon: Mail, label: "Reports", soon: true },
+  { key: "overview", icon: IconLayoutGrid, label: "Overview" },
+  { key: "audience", icon: IconUsers, label: "Audience" },
+  { key: "sources", icon: IconWorld, label: "Sources" },
+  { key: "seo", icon: IconFileSearch, label: "SEO", soon: true },
+  { key: "reports", icon: IconMail, label: "Reports", soon: true },
 ];
 
 /** Which tables each view shows, and what the chart is plotting. */
@@ -421,7 +412,7 @@ export function DashboardPreview() {
         >
           <div className="mb-2 flex items-center gap-2 px-1.5 pt-1">
             <span className="flex h-5 w-5 items-center justify-center rounded bg-accent/15">
-              <BarChart3 className="h-3 w-3 text-accent" />
+              <IconChartBar className="h-3 w-3 text-accent" />
             </span>
             <span className="hidden text-[12px] font-semibold tracking-tight lg:inline">
               Quantalog
@@ -469,12 +460,12 @@ export function DashboardPreview() {
               className="flex min-w-0 items-center gap-1.5 rounded-md border border-border bg-bg-subtle px-2 py-1 text-fg-muted transition-colors hover:border-border-strong hover:text-fg"
               title="Switch site"
             >
-              <SlidersHorizontal className="h-3 w-3 shrink-0" />
+              <IconAdjustmentsHorizontal className="h-3 w-3 shrink-0" />
               <span className="max-w-[9rem] truncate text-[11px]">{site.label}</span>
             </button>
 
             <span className="hidden min-w-0 items-center gap-1.5 rounded-md border border-border px-2 py-1 text-fg-faint md:inline-flex">
-              <Search className="h-3 w-3 shrink-0" />
+              <IconSearch className="h-3 w-3 shrink-0" />
               <span className="truncate text-[11px]">Filter…</span>
             </span>
 

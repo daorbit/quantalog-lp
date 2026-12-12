@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ChevronRight } from "lucide-react";
+import { IconChevronRight } from "@tabler/icons-react";
 import { dayOf, recentDays, utcDay, utcTime, type Incident } from "@/lib/status";
 import { IMPACT_BG } from "./state-style";
 
@@ -33,7 +33,7 @@ export function PastIncidents({ incidents, updatedAt, days }: { incidents: Incid
                 {utcDay(incident.startedAt)} · {utcTime(incident.startedAt)}
               </span>
             </span>
-            <ChevronRight className="mt-1 h-4 w-4 shrink-0 text-fg-faint" aria-hidden="true" />
+            <IconChevronRight className="mt-1 h-4 w-4 shrink-0 text-fg-faint" aria-hidden="true" />
           </Link>
         );
       })}

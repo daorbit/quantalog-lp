@@ -44,10 +44,11 @@ export function Logos() {
       <FrameworkSprite frameworks={rows.flatMap((row) => row.items)} />
       <div className="mx-auto max-w-2xl px-4 text-center">
         <h2 className="text-balance text-[1.5rem] font-medium leading-[1.1] tracking-display text-fg sm:text-[2rem]">
-          Works with every stack.
+          One script tag installs it anywhere.
         </h2>
         <p className="mt-3 text-pretty text-[15px] leading-relaxed text-fg-muted sm:text-[17px]">
-          A framework, a CMS or plain HTML — one script tag is the whole install.
+          Next.js, WordPress, Shopify, Webflow or a hand-written HTML page. If you can edit the page head,
+          you can add Quantalog.
         </p>
       </div>
 

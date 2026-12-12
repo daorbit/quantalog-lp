@@ -1,7 +1,7 @@
-import type { LucideIcon } from "lucide-react";
+import { type TablerIcon } from "@tabler/icons-react";
 
 type Props = {
-  icon: LucideIcon;
+  icon: TablerIcon;
   tone: "green" | "blue" | "violet";
   app: string;
   title: string;
@@ -12,7 +12,7 @@ export function BookingNote({ icon: Icon, tone, app, title, body }: Props) {
   return (
     <div className="bm-note">
       <span className={`bm-note-icon bm-note-icon--${tone}`}>
-        <Icon className="h-4 w-4" strokeWidth={2.4} />
+        <Icon className="h-4 w-4" stroke={2.4} />
       </span>
       <div className="min-w-0 flex-1">
         <div className="flex items-baseline justify-between gap-3">

@@ -2,7 +2,7 @@
 
 import { Suspense, useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { ChevronRight, Menu } from "lucide-react";
+import { IconChevronRight, IconMenu2 } from "@tabler/icons-react";
 import type { DocNavGroup } from "@/lib/docs";
 import { DocsCommand } from "./docs-command";
 import { DocsNav } from "./docs-nav";
@@ -42,12 +42,12 @@ export function DocsSidebar({ groups }: { groups: DocNavGroup[] }) {
           aria-expanded={open}
           aria-controls="docs-sidebar"
         >
-          <Menu aria-hidden="true" />
+          <IconMenu2 aria-hidden="true" />
           <span className="docs-mobilebar__crumb">
             {current ? (
               <>
                 {current.category}
-                <ChevronRight aria-hidden="true" />
+                <IconChevronRight aria-hidden="true" />
                 <strong>{current.title}</strong>
               </>
             ) : (

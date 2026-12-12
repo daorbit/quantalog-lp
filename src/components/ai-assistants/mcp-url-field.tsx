@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Copy } from "lucide-react";
+import { IconCheck, IconCopy } from "@tabler/icons-react";
 import { useCopyText } from "../use-copy-text";
 import { track } from "@/lib/track";
 
@@ -21,7 +21,7 @@ export function McpUrlField({ url }: { url: string }) {
         onClick={onCopy}
         className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-lg bg-cta px-3 text-[13px] font-medium text-cta-fg transition-colors hover:bg-cta-hover"
       >
-        {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
+        {copied ? <IconCheck className="h-3.5 w-3.5" /> : <IconCopy className="h-3.5 w-3.5" />}
         {copied ? "Copied" : "Copy URL"}
       </button>
     </div>

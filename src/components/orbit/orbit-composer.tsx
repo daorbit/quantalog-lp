@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { ArrowUp } from "lucide-react";
+import { IconArrowUp } from "@tabler/icons-react";
 import { useAutoResize } from "./use-auto-resize";
 
 export function OrbitComposer({
@@ -53,7 +53,7 @@ export function OrbitComposer({
           aria-label="Send"
           className="orbit-composer__send"
         >
-          <ArrowUp className="h-4 w-4" aria-hidden="true" />
+          <IconArrowUp className="h-4 w-4" aria-hidden="true" />
         </button>
       </form>
 

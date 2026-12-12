@@ -1,6 +1,6 @@
 import { BUILD_DATE } from "@/lib/build-date";
 import type { Metadata } from "next";
-import { Boxes, Gauge, KeyRound, Palette, Plug, Webhook } from "lucide-react";
+import { IconBoxMultiple, IconGauge, IconKey, IconPalette, IconPlug, IconWebhook } from "@tabler/icons-react";
 import { FeatureHero } from "@/components/feature-hero";
 import { OrbitStrip } from "@/components/orbit-strip";
 import { BigStats } from "@/components/big-stats";
@@ -66,17 +66,17 @@ const stats = [
 
 const whoFor = [
   {
-    icon: Boxes,
+    icon: IconBoxMultiple,
     title: "Site and app builders",
     body: "Every site your users publish gets analytics automatically. The tracker goes into the template you generate, so the customer never installs anything and never sees a setup step.",
   },
   {
-    icon: Palette,
+    icon: IconPalette,
     title: "White label agencies",
     body: "Client dashboards under your own brand. Read the stats through the API and render them in your UI — your customers never encounter the Quantalog name unless you want them to.",
   },
   {
-    icon: Plug,
+    icon: IconPlug,
     title: "SaaS products with a dashboard",
     body: "If your product already shows customers a dashboard, traffic and SEO data is a feature you can ship without building a pipeline, a store or a query layer for it.",
   },
@@ -84,17 +84,17 @@ const whoFor = [
 
 const properties = [
   {
-    icon: KeyRound,
+    icon: IconKey,
     title: "One key, many tenants",
     body: "A single secret key manages every project. Each project is isolated: a customer's events, sites and stats are never reachable from another project's context.",
   },
   {
-    icon: Gauge,
+    icon: IconGauge,
     title: "The same real-time data",
     body: "The stats endpoint returns what the dashboard shows, including the live visitor count. No batch job sits between an event and your API response.",
   },
   {
-    icon: Webhook,
+    icon: IconWebhook,
     title: "Delete means delete",
     body: "Removing a site removes its data. When your customer leaves your platform, you can honour their deletion request with one call rather than a support ticket.",
   },

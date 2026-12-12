@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ChevronRight } from "lucide-react";
+import { IconArrowRight, IconChevronRight } from "@tabler/icons-react";
 import { nav, productNav, site } from "@/lib/site";
 import { track } from "@/lib/track";
 import { ProviderSignup } from "../provider-signup";
@@ -26,7 +26,7 @@ export function MobileMenu({ onClose }: { onClose: () => void }) {
               <li key={item.href}>
                 <Link href={item.href} onClick={onClose} className="mobile-menu__product">
                   <span className="min-w-0 truncate">{item.label}</span>
-                  <ChevronRight className="h-4 w-4 shrink-0 text-fg-faint" aria-hidden="true" />
+                  <IconChevronRight className="h-4 w-4 shrink-0 text-fg-faint" aria-hidden="true" />
                 </Link>
               </li>
             ))}
@@ -55,7 +55,7 @@ export function MobileMenu({ onClose }: { onClose: () => void }) {
           className="mobile-menu__btn mobile-menu__btn--solid"
         >
           Start free
-          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          <IconArrowRight className="h-4 w-4" aria-hidden="true" />
         </a>
       </div>
     </div>

@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { createPortal } from "react-dom";
-import { X } from "lucide-react";
+import { IconX } from "@tabler/icons-react";
 import { EmbeddedForm } from "./embedded-form";
 
 export function DemoBookingDialog({
@@ -43,7 +43,7 @@ export function DemoBookingDialog({
           aria-label="Close"
           className="absolute right-4 top-4 z-10 grid h-9 w-9 place-items-center rounded-full border border-border bg-surface text-fg-muted transition-colors hover:text-fg"
         >
-          <X className="h-4 w-4" aria-hidden="true" />
+          <IconX className="h-4 w-4" aria-hidden="true" />
         </button>
         <div className="overflow-y-auto overscroll-contain">
           <EmbeddedForm src={src} title="Book a demo" eager className="block min-h-full" />

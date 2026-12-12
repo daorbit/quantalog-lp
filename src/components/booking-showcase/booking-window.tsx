@@ -1,4 +1,4 @@
-import { Lock } from "lucide-react";
+import { IconLock } from "@tabler/icons-react";
 import { HOST } from "./booking-data";
 import { BookingHost } from "./booking-host";
 import { BookingCalendar } from "./booking-calendar";
@@ -14,7 +14,7 @@ export function BookingWindow({ demo, cue }: { demo: BookingDemo; cue: BookingCu
     <div className="bm-window">
       <div className="bm-window-bar">
         <span className="bm-url">
-          <Lock className="h-3 w-3" />
+          <IconLock className="h-3 w-3" />
           {HOST.url}
         </span>
       </div>

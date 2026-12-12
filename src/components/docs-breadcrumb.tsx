@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ChevronRight } from "lucide-react";
+import { IconChevronRight } from "@tabler/icons-react";
 
 type Crumb = { label: string; href: string };
 
@@ -21,7 +21,7 @@ export function DocsBreadcrumb({
       )}
       {trail.map((item, i) => (
         <span key={item} className="docs-breadcrumb__item">
-          <ChevronRight aria-hidden="true" />
+          <IconChevronRight aria-hidden="true" />
           <span aria-current={i === trail.length - 1 ? "page" : undefined}>
             {item}
           </span>

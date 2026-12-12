@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, Scale } from "lucide-react";
+import { IconArrowRight, IconScale } from "@tabler/icons-react";
 import {
   comparisonCategory,
   getComparison,
@@ -143,7 +143,7 @@ export default async function ComparisonPage({
               trackProps={{ location: "compare_hero", rival: c.rival }}
             >
               Start free
-              <ArrowRight className="h-4 w-4" />
+              <IconArrowRight className="h-4 w-4" />
             </Button>
             <Button href={`${site.app}/login`} variant="secondary" size="lg">
               See the live demo
@@ -215,7 +215,7 @@ export default async function ComparisonPage({
         <div className="tile tile--static mt-3 p-6 sm:mt-4 sm:p-10">
           <div className="grid gap-6 lg:grid-cols-[minmax(0,20rem)_minmax(0,1fr)] lg:gap-12">
             <div>
-              <Scale className="h-7 w-7 text-accent" strokeWidth={1.6} aria-hidden="true" />
+              <IconScale className="h-7 w-7 text-accent" stroke={1.6} aria-hidden="true" />
               <p className="mt-5 text-[14px] font-semibold text-accent">In fairness</p>
               <h2 className="mt-2 text-balance text-[1.375rem] font-semibold leading-[1.18] tracking-tight text-fg sm:text-[1.75rem]">
                 When {c.rival} is the better choice.
@@ -253,7 +253,7 @@ export default async function ComparisonPage({
               className="group inline-flex shrink-0 items-center gap-1 text-[15px] font-medium text-accent hover:underline hover:underline-offset-4"
             >
               View all
-              <ArrowRight className="h-4 w-4" />
+              <IconArrowRight className="h-4 w-4" />
             </Link>
           </div>
           <ul className="mt-6 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">

@@ -1,19 +1,6 @@
 import { BUILD_DATE } from "@/lib/build-date";
 import type { Metadata } from "next";
-import {
-  Code2,
-  CreditCard,
-  Eye,
-  GitBranch,
-  LayoutGrid,
-  Link2,
-  Palette,
-  ShieldCheck,
-  Table2,
-  TrendingDown,
-  UserPlus,
-  Workflow,
-} from "lucide-react";
+import { IconCode, IconCreditCard, IconEye, IconGitBranch, IconLayoutGrid, IconLink, IconPalette, IconShieldCheck, IconTable, IconTrendingDown, IconUserPlus, IconSitemap } from "@tabler/icons-react";
 import { FeatureHero } from "@/components/feature-hero";
 import { OrbitStrip } from "@/components/orbit-strip";
 import { BigStats } from "@/components/big-stats";
@@ -46,74 +33,74 @@ const META_DESCRIPTION =
   "Build forms that take Razorpay, Cashfree or PayU payments, book Google Meet calls and sync to Google Sheets, then see which field people drop off at.";
 
 const DESCRIPTION =
-  "A drag-and-drop form builder with the analytics already attached. Build multi-step forms with conditional logic, take payments through your own Razorpay, Cashfree or PayU account, embed them anywhere, and see exactly which field people abandon — because a form you cannot measure is a funnel you are guessing at.";
+  "A drag-and-drop form builder with the analytics already attached. Build multi-step forms with conditional logic, take payments through your own Razorpay, Cashfree or PayU account, embed them anywhere, and see which field people abandon.";
 
 const HERO_LEAD =
-  "Multi-step forms with conditional logic, Razorpay, Cashfree and PayU payments, Google Calendar bookings and Google Sheets sync, plus the field-by-field drop-off other builders hide.";
+  "Build a multi-step form, take the payment through your own Razorpay, Cashfree or PayU account, book the call into Google Calendar and send every answer to Google Sheets. Then see the exact question where people gave up.";
 
 const capabilities = [
   {
-    icon: LayoutGrid,
+    icon: IconLayoutGrid,
     title: "Forty-odd field types, dragged into place",
-    body: "Names, addresses, phones and emails with their own validation. Ratings, sliders, file uploads, date and time pickers, consent boxes, signature pads and generated identifiers. Multi-column layouts, so a first and last name sit side by side instead of stacked down the page.",
+    body: "Names, addresses, phones and emails with their own validation. Ratings, sliders, file uploads, date and time pickers, consent boxes, signature pads and generated identifiers. Multi-column layouts put a first and last name side by side.",
   },
   {
-    icon: CreditCard,
+    icon: IconCreditCard,
     title: "Take payments, into your own account",
-    body: "A payment field turns a form into a checkout: registration fees, deposits, paid applications, donations. Charge a fixed amount, a price that follows an earlier answer, or whatever the respondent chooses to pay. Money moves through your own Razorpay, Cashfree or PayU account and lands with you, not with us — and a response is only recorded once the payment actually clears.",
+    body: "A payment field turns a form into a checkout: registration fees, deposits, paid applications, donations. Charge a fixed amount, a price that follows an earlier answer, or whatever the respondent chooses to pay. Money moves through your own Razorpay, Cashfree or PayU account straight to you, and a response is recorded only once the payment clears.",
   },
   {
-    icon: UserPlus,
+    icon: IconUserPlus,
     title: "Every response, straight into your CRM",
-    body: "Connect Zoho CRM, HubSpot, Pipedrive or Freshsales once in Apps, and each new response is added as a lead or contact in every CRM you turn on, with the answers attached. No Zapier step in between.",
+    body: "Connect Zoho CRM, HubSpot, Pipedrive or Freshsales once in Apps, and each new response is added as a lead or contact in every CRM you turn on, with the answers attached, without a Zapier step in between.",
   },
   {
-    icon: GitBranch,
+    icon: IconGitBranch,
     title: "Conditional logic",
-    body: "Show a field only when an earlier answer calls for it. A support form that asks for an order number only from people who picked \"problem with an order\" is shorter for everyone else — and length is the single largest cause of abandonment.",
+    body: "Show a field only when an earlier answer calls for it. A support form that asks for an order number only from people who picked \"problem with an order\" stays short for everyone else.",
   },
   {
-    icon: Workflow,
+    icon: IconSitemap,
     title: "Multi-step, with a progress bar",
-    body: "Split a long form into pages that validate as people advance. Twelve fields behind three steps convert better than twelve fields on one screen, and the step indicator is what tells someone the end is in sight.",
+    body: "Split a long form into pages that validate as people move on. The progress bar shows how much is left, so twelve questions feel like three short pages.",
   },
   {
-    icon: Palette,
+    icon: IconPalette,
     title: "Themed to look like your site",
-    body: "Colours, backgrounds, fonts, button size and alignment, label placement — set per form. An embedded form that looks like a third-party widget gets treated like one.",
+    body: "Set colours, backgrounds, fonts, button size and label placement for each form, so an embedded form looks like part of your page.",
   },
   {
-    icon: Code2,
+    icon: IconCode,
     title: "Embed anywhere, or share a link",
-    body: "One iframe snippet drops the form into any page on any stack. Or send the hosted link — the form works standalone, with no site required.",
+    body: "One iframe snippet drops the form into any page on any stack. Or send the hosted link, which works on its own without a website.",
   },
   {
-    icon: Table2,
+    icon: IconTable,
     title: "Entries as a board or a spreadsheet",
     body: "Responses land in a kanban board you can move through review stages, export as CSV, or open individually and save as PDF for the person who needs a copy.",
   },
   {
-    icon: ShieldCheck,
+    icon: IconShieldCheck,
     title: "Spam handled without a CAPTCHA",
-    body: "A honeypot field bots fill and people never see, plus per-IP rate limiting — both on by default, because a CAPTCHA is itself a field people abandon at.",
+    body: "A hidden honeypot field catches bots, and per-IP rate limiting slows floods. Both are on by default, so real people never solve a puzzle to send you a message.",
   },
 ];
 
 const whyMeasured = [
   {
-    icon: Eye,
-    title: "Views, not just submissions",
-    body: "Every form load is recorded, so a completion rate is a real ratio rather than a number divided by a guess. A form with 40 submissions means nothing until you know whether 60 people saw it or 6,000.",
+    icon: IconEye,
+    title: "Views and submissions",
+    body: "Every form load is recorded, so your completion rate is real. Forty submissions is great if 60 people saw the form, and a problem if 6,000 did.",
   },
   {
-    icon: TrendingDown,
+    icon: IconTrendingDown,
     title: "Where people stop",
-    body: "Per-field drop-off shows which question ends the session. It is almost never the one you would guess — phone numbers, salary ranges and anything asking for an ID are the usual culprits.",
+    body: "Per-field drop-off shows the question where people stop. Phone numbers, salary ranges and ID numbers are common places to look first.",
   },
   {
-    icon: Link2,
+    icon: IconLink,
     title: "Where they came from",
-    body: "Every submission records the page it came from, so you can tell which landing page, campaign or blog post actually produces responses rather than traffic.",
+    body: "Every submission records the page it came from, so you can see which landing page, campaign or blog post brings in responses.",
   },
 ];
 
@@ -128,38 +115,38 @@ const included = [
   "Per-form views, submissions and completion rate",
   "Per-field drop-off, so you can see which question loses people",
   "Source URL on every submission",
-  "Payments through your own Razorpay, Cashfree or PayU account — fixed, priced by answer, or respondent-chosen",
+  "Payments through your own Razorpay, Cashfree or PayU account: a fixed price, a price set by an answer, or an amount the respondent picks",
   "Notification email through Brevo, Resend or your own SMTP server, plus submission webhooks",
   "New responses sent to Zoho CRM, HubSpot, Pipedrive or Freshsales as leads",
-  "Conditional logic — show or hide a field on an earlier answer",
+  "Conditional logic that shows or hides a field based on an earlier answer",
   "Multi-step forms with per-step validation and a progress indicator",
   "Honeypot spam trap and per-IP rate limiting on every public form",
   "CSV export of all entries, PDF export of any single submission",
   "Kanban review board for moving entries through stages",
-  "Full theming — colours, fonts, backgrounds, layout and button styling",
+  "Theming for colours, fonts, backgrounds, layout and buttons",
   "Embed by iframe, or share the hosted link",
 ];
 
 const faqs = [
   {
     q: "How is this different from Google Forms or Typeform?",
-    a: "The analytics. Standalone form builders report how many people submitted; they cannot tell you how many arrived and left, or which field they left on, because they do not measure the page the form sits in. Quantalog records views and per-field drop-off alongside the rest of your site traffic, so a form is a funnel you can actually see rather than a submission counter.",
+    a: "Mostly the analytics. Google Forms and Typeform tell you how many people submitted. Quantalog also records how many opened the form, the field where each person stopped, and the page they came from, next to the rest of your site traffic.",
   },
   {
     q: "Do forms need a cookie consent banner?",
-    a: "No. Forms follow the same cookieless model as the rest of Quantalog — nothing is stored in the visitor's browser to measure a view or a submission. The data a respondent types is of course stored, because that is what they filled the form in for, and IP collection for submissions is off by default and switchable per form.",
+    a: "Not for measuring the form. Forms use the same cookieless model as the rest of Quantalog, so nothing is stored in the visitor's browser to count a view or a submission. The answers people type are stored, since that is the point of the form, and collecting IP addresses is off by default and set per form.",
   },
   {
     q: "Can I embed a form on a site that Quantalog does not track?",
-    a: "Yes. The embed is a plain iframe and works on any stack, tracked or not. Form views and submissions are recorded either way; the form's own analytics do not depend on the page around it running the tracker.",
+    a: "Yes. The embed is a plain iframe that works on any site, tracked or not. The form records its own views and submissions, so it doesn't need the page around it to run the tracker.",
   },
   {
     q: "What stops spam submissions?",
-    a: "Two things, both on by default: a honeypot field that is invisible to people and irresistible to bots, and per-IP rate limiting on the public submission endpoint. Neither shows a CAPTCHA to a real respondent, because a CAPTCHA is itself a drop-off point.",
+    a: "Two things, both on by default. A honeypot field that people never see catches bots, and per-IP rate limiting stops floods of submissions. Real respondents never see a CAPTCHA.",
   },
   {
     q: "How do payments work, and do you take a cut?",
-    a: "You connect your own gateway account once per workspace — Razorpay, Cashfree or PayU — and every paid form in it charges through those keys. The money goes directly to you: it never passes through Quantalog, and we take nothing beyond your normal plan. The gateway's fees are between you and them.",
+    a: "You connect your own Razorpay, Cashfree or PayU account once per workspace, and every paid form charges through it. The money goes straight to you and never passes through Quantalog. We take no commission, and the gateway charges its usual fees.",
   },
   {
     q: "Can people book a meeting through a form?",
@@ -175,15 +162,15 @@ const faqs = [
   },
   {
     q: "What happens if someone abandons the payment?",
-    a: "Nothing is charged and no response is recorded. Their answers stay on screen so they can try again without retyping, and the abandoned attempt is cleared automatically rather than sitting in your entries as a lead that never paid. A response is only confirmed once the gateway tells us the money arrived — not when the browser says so.",
+    a: "Nothing is charged and no response is recorded. Their answers stay on screen so they can try again without retyping, and the unpaid attempt is cleared automatically. A response is confirmed only when the payment gateway reports that the money arrived.",
   },
   {
     q: "Can respondents upload files?",
-    a: "Yes — file, image and media upload fields are available, and uploads arrive attached to the submission alongside the rest of the answers.",
+    a: "Yes. File, image and media upload fields attach the uploads to the submission with the rest of the answers.",
   },
   {
     q: "Can I see an individual response rather than a table?",
-    a: "Yes. Any entry opens on its own, and exports to PDF from there — which is what you want when someone asks for a copy of what a particular person submitted. The full set exports as CSV.",
+    a: "Yes. Open any entry on its own and export it as a PDF, which helps when someone asks for a copy of one person's answers. The full set exports as CSV.",
   },
 ];
 
@@ -279,15 +266,15 @@ export default function FormsPage() {
       <ProductSection
         eyebrow="The builder"
         title="Drag it together in minutes."
-        body="A palette of field types on the left, your form taking shape on the right — with validation, layout and logic set as you go."
+        body="Field types on the left, your form on the right. Set validation, layout and logic as you build."
       >
         <FormBuilderPreview />
       </ProductSection>
 
       <ProductSection
         eyebrow="Start anywhere"
-        title="However you start it, however it lives."
-        body="Describe it to Orbit, pick a template, or paste a config copied from another form. Then decide where it lives — a page of its own, or a card embedded in one you already have."
+        title="Start from a sentence, a template or a copy."
+        body="Describe the form to Orbit, pick a template, or paste a config from another form. Then give it a page of its own or embed it in a page you already have."
         bordered
       >
         <BuildFlowShowcase />
@@ -295,8 +282,8 @@ export default function FormsPage() {
 
       <ProductSection
         eyebrow="Why measure"
-        title="A submission count is half a number."
-        body="A form builder tells you how many people submitted. That cannot tell you whether the form is working, because it is missing the denominator and everything in between."
+        title="Forty submissions out of how many?"
+        body="Most form builders show only how many people submitted. Quantalog also counts who opened the form and where each person stopped, so you can tell whether the form is working."
         bordered
       >
         <ProductFeatureGrid features={whyMeasured} columns={3} />
@@ -307,8 +294,8 @@ export default function FormsPage() {
 
       <ProductSection
         eyebrow="What you can build"
-        title="Everything a form needs."
-        body="From a two-field contact form to a paid, multi-step application — themed to your site and embedded anywhere."
+        title="From a contact form to a paid application."
+        body="Build a two-field contact form or a paid, multi-step application, style it to match your site and embed it anywhere."
         link={{ label: "Read the forms docs", href: "/docs/lead-capture" }}
         bordered
       >
@@ -318,7 +305,7 @@ export default function FormsPage() {
       <ProductSection
         eyebrow="Integrations"
         title="Connects to what you already pay for."
-        body="Keys live in your workspace. We hold no merchant account and send no mail on your behalf — a form charges through your gateway and notifies through your mailer."
+        body="Your keys stay in your workspace. Each form charges through your payment gateway and sends email through your own mail provider."
         bordered
       >
         <FormIntegrations />
@@ -330,19 +317,18 @@ export default function FormsPage() {
 
       <SplitStory eyebrow="In fairness" title="What forms don't do.">
         <p>
-          There is no approval workflow with assignees and due dates, no recurring billing, and no legally
-          binding e-signature — the signature field captures a drawn signature, which is not the same as a
-          document routed for signing and audited.
+          Forms have no approval workflow with assignees and due dates, and no recurring billing. The
+          signature field captures a drawn signature, which is different from a legally binding e-signature
+          on a document routed for signing.
         </p>
         <p>
-          Payments are one-off, and refunds are issued from your payment gateway&apos;s dashboard rather
-          than here. If you need subscriptions or a document sent for countersigning, a dedicated tool will
+          Payments are one-off, and you issue refunds from your payment gateway&apos;s dashboard. If you need subscriptions or a document sent for countersigning, a dedicated tool will
           serve you better.
         </p>
       </SplitStory>
 
       <OrbitStrip
-        body="Describe the form and Orbit drafts it — fields, validation and the multi-step split. Once responses arrive it reads the free-text answers back to you as themes rather than a spreadsheet you have to sit and skim."
+        body="Describe the form and Orbit drafts the fields, validation and steps. Once responses arrive, it groups the free-text answers into themes so you can skip reading every row."
         examples={[
           "Build a three-step onboarding form",
           "What are people complaining about?",
@@ -361,8 +347,8 @@ export default function FormsPage() {
       <RelatedProducts hrefs={["/analytics", "/invoicing", "/reports"]} />
 
       <Cta
-        title="Build one and watch what happens."
-        body="The free tier includes forms, their analytics and everything on this page. No card, and no separate subscription from your analytics."
+        title="Build one and watch who fills it in."
+        body="The Free plan includes one form with its analytics, in the same account as your website analytics. Starter and Pro add more forms. Sign up without a card."
         secondary={{ label: "Read the docs", href: "/docs/lead-capture" }}
         location="forms_cta"
       />

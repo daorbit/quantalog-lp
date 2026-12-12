@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Check, Inbox, Mail, Wallet } from "lucide-react";
+import { IconCheck, IconInbox, IconMail, IconWallet } from "@tabler/icons-react";
 import { BookingNote } from "../booking-showcase/booking-note";
 import { CLIENT, INVOICE_NUMBER, QUOTE_NUMBER, TOTAL } from "./invoice-data";
 import type { InvoiceStage } from "./use-invoice-demo";
@@ -21,7 +21,7 @@ function stepsFor(stage: InvoiceStage): Step[] {
       state: stateAt(stage, 0),
       note: (
         <BookingNote
-          icon={Inbox}
+          icon={IconInbox}
           tone="violet"
           app="Quantalog"
           title={`${QUOTE_NUMBER} accepted`}
@@ -35,7 +35,7 @@ function stepsFor(stage: InvoiceStage): Step[] {
       state: stateAt(stage, 1),
       note: (
         <BookingNote
-          icon={Mail}
+          icon={IconMail}
           tone="blue"
           app="Email"
           title={`${INVOICE_NUMBER} sent to ${CLIENT.name}`}
@@ -49,7 +49,7 @@ function stepsFor(stage: InvoiceStage): Step[] {
       state: stateAt(stage, 2),
       note: (
         <BookingNote
-          icon={Wallet}
+          icon={IconWallet}
           tone="green"
           app="Invoices"
           title={`${TOTAL} collected`}
@@ -65,7 +65,7 @@ export function InvoiceSteps({ stage, announce }: { stage: InvoiceStage; announc
     <ol aria-live={announce ? "polite" : "off"}>
       {stepsFor(stage).map(({ title, body, state, note }, i) => (
         <li key={title} className="bm-step" data-state={state}>
-          <span className="bm-step-mark">{state === "done" ? <Check className="h-3.5 w-3.5" strokeWidth={3} /> : i + 1}</span>
+          <span className="bm-step-mark">{state === "done" ? <IconCheck className="h-3.5 w-3.5" stroke={3} /> : i + 1}</span>
           <div className="min-w-0 flex-1 pb-8">
             <p className="text-[15px] font-semibold tracking-[-0.01em]">{title}</p>
             <p className="mt-1 text-[13.5px] leading-relaxed text-fg-muted">{body}</p>

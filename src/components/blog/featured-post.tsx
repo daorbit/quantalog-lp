@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { formatDate, type PostMeta } from "@/lib/blog";
 import { PostImage } from "@/components/post-image";
 
@@ -32,7 +32,7 @@ export function FeaturedPost({ post }: { post: PostMeta }) {
         </p>
         <span className="mt-6 inline-flex items-center gap-1 text-[15px] font-medium text-accent group-hover:underline group-hover:underline-offset-4">
           Read article
-          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          <IconArrowRight className="h-4 w-4" aria-hidden="true" />
         </span>
       </div>
     </Link>

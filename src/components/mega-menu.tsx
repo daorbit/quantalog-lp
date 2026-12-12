@@ -2,7 +2,7 @@
 
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
-import { ChevronDown } from "lucide-react";
+import { IconChevronDown } from "@tabler/icons-react";
 
 const TRIGGER =
   "inline-flex items-center gap-1 whitespace-nowrap px-3.5 py-1.5 text-[13px] text-fg transition-colors duration-200 group-hover:text-fg-muted group-focus-within:text-fg-muted";
@@ -19,7 +19,7 @@ export function MegaMenu({ label, href, children }: { label: string; href?: stri
   };
 
   const chevron = (
-    <ChevronDown
+    <IconChevronDown
       className="h-3 w-3 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
       aria-hidden="true"
     />

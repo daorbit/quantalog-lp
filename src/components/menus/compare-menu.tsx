@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
+import { IconArrowRight, IconCheck } from "@tabler/icons-react";
 import { getComparisonsByCategory } from "@/lib/comparisons";
 import { site } from "@/lib/site";
 import { RivalGlyph } from "../compare/brand-badge";
@@ -49,7 +49,7 @@ export function CompareMenu() {
         <ul className="mt-4 space-y-3">
           {REASONS.map((reason) => (
             <li key={reason} className="menu-reveal flex items-start gap-2 text-[14px] text-fg-muted">
-              <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
+              <IconCheck className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
               {reason}
             </li>
           ))}
@@ -66,7 +66,7 @@ export function CompareMenu() {
                 className="group/item inline-flex items-center gap-1.5 text-[14px] font-medium text-fg transition-colors hover:text-accent"
               >
                 {link.label}
-                <ArrowRight className="h-3 w-3 opacity-0 transition-opacity group-hover/item:opacity-100" aria-hidden="true" />
+                <IconArrowRight className="h-3 w-3 opacity-0 transition-opacity group-hover/item:opacity-100" aria-hidden="true" />
               </a>
             </li>
           ))}

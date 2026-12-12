@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { IconArrowUpRight } from "@tabler/icons-react";
 
 export type MarkRowItem = { key: string; name: string; href?: string; mark: ReactNode; body: string };
 
@@ -12,7 +12,7 @@ export function MarkRow({ item }: { item: MarkRowItem }) {
         <span className="flex items-center gap-1.5 text-[16px] font-semibold tracking-tight text-fg">
           {item.name}
           {item.href && (
-            <ArrowUpRight
+            <IconArrowUpRight
               className="h-3.5 w-3.5 text-fg-faint transition-colors duration-200 group-hover:text-accent"
               aria-hidden="true"
             />

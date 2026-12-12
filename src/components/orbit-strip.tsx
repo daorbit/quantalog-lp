@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, MessageSquareText } from "lucide-react";
+import { IconArrowRight, IconMessage } from "@tabler/icons-react";
 import { OrbitMark } from "./orbit/orbit-mark";
 
 export function OrbitStrip({
@@ -28,7 +28,7 @@ export function OrbitStrip({
             className="group mt-6 inline-flex items-center gap-1.5 text-[15px] font-medium text-fg hover:text-fg-muted"
           >
             How Orbit works
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Link>
         </div>
 
@@ -38,7 +38,7 @@ export function OrbitStrip({
               key={q}
               className="flex items-center gap-3 rounded-2xl bg-surface px-4 py-3 text-[14px] leading-snug text-fg shadow-soft ring-1 ring-border dark:bg-bg-subtle"
             >
-              <MessageSquareText className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+              <IconMessage className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
               {q}
             </li>
           ))}

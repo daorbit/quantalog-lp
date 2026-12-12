@@ -1,4 +1,4 @@
-import { CalendarCheck, ClipboardList, FileText, ListChecks, Scale, Search, Users } from "lucide-react";
+import { IconCalendarCheck, IconClipboardList, IconFileText, IconListCheck, IconScale, IconSearch, IconUsers } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const growthRadarApp: AppPage = {
@@ -24,9 +24,9 @@ export const growthRadarApp: AppPage = {
     "marketing opportunity finder",
   ],
   chips: [
-    { icon: Users, label: "Sessions up 38%, leads down 7%" },
-    { icon: Scale, label: "High priority, high confidence" },
-    { icon: ListChecks, label: "4 next steps" },
+    { icon: IconUsers, label: "Sessions up 38%, leads down 7%" },
+    { icon: IconScale, label: "High priority, high confidence" },
+    { icon: IconListCheck, label: "4 next steps" },
   ],
   stats: [
     { value: "5", label: "Checks across your data" },
@@ -35,32 +35,32 @@ export const growthRadarApp: AppPage = {
   ],
   features: [
     {
-      icon: Users,
+      icon: IconUsers,
       title: "Traffic without enquiries",
       body: "Sessions rose, but leads did not keep up. Compared over two complete weeks, never a half-finished one.",
     },
     {
-      icon: FileText,
+      icon: IconFileText,
       title: "Pages with weak conversion",
       body: "A busy landing page that brings far fewer leads than your site average, matched by the page each lead landed on.",
     },
     {
-      icon: ClipboardList,
+      icon: IconClipboardList,
       title: "Forms people stop finishing",
       body: "A form turns fewer views into responses than it used to, which usually points to the form rather than the traffic.",
     },
     {
-      icon: Search,
+      icon: IconSearch,
       title: "Impressions without clicks",
       body: "You show up in more Google searches, but a smaller share of searchers click through.",
     },
     {
-      icon: CalendarCheck,
+      icon: IconCalendarCheck,
       title: "Booking drops",
       body: "Fewer bookings while just as many people open the booking form.",
     },
     {
-      icon: Scale,
+      icon: IconScale,
       title: "Honest about uncertainty",
       body: "Every finding shows its sample size, the periods compared and what the data cannot tell you.",
     },

@@ -1,28 +1,25 @@
-import {
-  BookOpen, Clock, MessageSquare, ShieldCheck,
-  BarChart3, ImageIcon, Swords,
-} from "lucide-react";
+import { IconBook, IconClock, IconMessage2, IconShieldCheck, IconChartBar, IconPhoto, IconSwords } from "@tabler/icons-react";
 import { SectionHeading } from "../ui";
 import { OrbitMark } from "../orbit/orbit-mark";
 
 const points = [
   {
-    icon: Clock,
+    icon: IconClock,
     title: "Answers at 2am",
     body: "Installing the tracker, what a metric means, how to fix something an audit flagged — the questions that would otherwise wait for a support reply are answered while you are still on the page.",
   },
   {
-    icon: BookOpen,
+    icon: IconBook,
     title: "Grounded in the product",
     body: "Orbit answers from Quantalog's own reference and links to the exact documentation page. If something falls outside it, it says so rather than inventing a feature you would then go looking for.",
   },
   {
-    icon: ShieldCheck,
+    icon: IconShieldCheck,
     title: "It cannot read your data",
     body: "Orbit knows how the product works, not what is in your account. Your analytics are never sent to a model to answer a support question. Conversations are saved to your workspace so you can come back to them, and you can delete any of them.",
   },
   {
-    icon: MessageSquare,
+    icon: IconMessage2,
     title: "A person is still there",
     body: "Every plan keeps human support. Orbit handles the questions that have an answer already and hands over the ones that don't.",
   },
@@ -37,17 +34,17 @@ const points = [
  */
 const dataPoints = [
   {
-    icon: BarChart3,
+    icon: IconChartBar,
     title: "Ask it about your traffic",
     body: "“How many visitors did I get last month?” gets real numbers for that exact range — not a fixed weekly snapshot. Ask about yesterday, this quarter, or the last 30 days and Orbit pulls the matching figures.",
   },
   {
-    icon: ImageIcon,
+    icon: IconPhoto,
     title: "Reads and draws images",
     body: "Attach a screenshot and ask what's wrong with it, or ask Orbit to draw something for a post. Same chat window, no separate tool.",
   },
   {
-    icon: Swords,
+    icon: IconSwords,
     title: "Knows your competitors",
     body: "Track a competitor's site and Orbit can tell you where you're actually behind — missing schema, thinner content, keywords they rank for that you don't — not generic SEO advice.",
   },

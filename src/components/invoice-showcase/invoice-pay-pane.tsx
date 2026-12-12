@@ -1,4 +1,4 @@
-import { Check, Download, FileCheck2, QrCode, RotateCcw } from "lucide-react";
+import { IconCheck, IconDownload, IconFileCheck, IconQrcode, IconRotate } from "@tabler/icons-react";
 import { CLIENT, INVOICE_NUMBER, SELLER, TOTAL } from "./invoice-data";
 import type { InvoiceCue, InvoiceStage } from "./use-invoice-demo";
 
@@ -37,7 +37,7 @@ function AcceptedPane() {
   return (
     <div className="inv-swap">
       <span className="inv-check">
-        <Check className="h-5 w-5" strokeWidth={2.8} />
+        <IconCheck className="h-5 w-5" stroke={2.8} />
       </span>
       <p className="mt-4 text-[17px] font-semibold tracking-[-0.01em]">Accepted</p>
       <p className="mt-1 text-[13px] text-fg-muted">by {CLIENT.name}</p>
@@ -56,12 +56,12 @@ function PayPane({ cue, onPay }: { cue: InvoiceCue; onPay: () => void }) {
       </p>
       <p className="mt-2 text-[13px] text-fg-muted">Due in 15 days</p>
       <button type="button" className="inv-qr mt-6" data-cue={cue === "pay" || undefined} onClick={onPay}>
-        <QrCode className="h-20 w-20 text-fg" strokeWidth={1.1} aria-hidden="true" />
+        <IconQrcode className="h-20 w-20 text-fg" stroke={1.1} aria-hidden="true" />
         <span className="text-[12.5px] font-medium text-fg">Scan to pay with any UPI app</span>
         <span className="text-[11.5px] text-fg-faint">Note: {INVOICE_NUMBER}</span>
       </button>
       <p className="mt-3 flex items-center justify-center gap-1.5 text-[12px] text-fg-faint">
-        <Download className="h-3.5 w-3.5" aria-hidden="true" />
+        <IconDownload className="h-3.5 w-3.5" aria-hidden="true" />
         Download PDF
       </p>
     </div>
@@ -72,14 +72,14 @@ function PaidPane({ onReset }: { onReset: () => void }) {
   return (
     <div className="inv-swap flex flex-col items-center text-center">
       <span className="bm-confirmed-check">
-        <FileCheck2 className="h-7 w-7" strokeWidth={2.2} />
+        <IconFileCheck className="h-7 w-7" stroke={2.2} />
       </span>
       <p className="mt-5 text-[20px] font-semibold tracking-[-0.02em]">Paid in full</p>
       <p className="mt-1 text-[13px] text-fg-muted">
         {TOTAL} received for {INVOICE_NUMBER}.
       </p>
       <button type="button" className="bm-reset" onClick={onReset}>
-        <RotateCcw className="h-3.5 w-3.5" />
+        <IconRotate className="h-3.5 w-3.5" />
         Play it again
       </button>
     </div>

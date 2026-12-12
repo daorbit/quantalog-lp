@@ -1,4 +1,4 @@
-import { Lock, PanelRight } from "lucide-react";
+import { IconLock, IconLayoutSidebarRight } from "@tabler/icons-react";
 import { OrbitMark } from "../../orbit/orbit-mark";
 
 const PAGE_LINES = ["w-3/4", "w-full", "w-5/6", "w-2/3", "w-full", "w-1/2"];
@@ -8,10 +8,10 @@ export function ExtensionVisual() {
     <div className="w-full max-w-xl overflow-hidden rounded-2xl bg-surface text-left shadow-soft ring-1 ring-border dark:bg-bg-subtle" aria-hidden="true">
       <div className="flex items-center gap-3 border-b border-border px-4 py-3">
         <span className="flex min-w-0 flex-1 items-center gap-1.5 rounded-full bg-bg-subtle px-3 py-1.5 text-[12px] text-fg-faint dark:bg-surface-raised">
-          <Lock className="h-3 w-3 shrink-0" />
+          <IconLock className="h-3 w-3 shrink-0" />
           <span className="truncate">yoursite.com/pricing</span>
         </span>
-        <PanelRight className="h-4 w-4 shrink-0 text-accent" />
+        <IconLayoutSidebarRight className="h-4 w-4 shrink-0 text-accent" />
       </div>
 
       <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">

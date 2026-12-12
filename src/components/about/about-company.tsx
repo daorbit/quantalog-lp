@@ -1,4 +1,4 @@
-import { Mail } from "lucide-react";
+import { IconMail } from "@tabler/icons-react";
 import { site } from "@/lib/site";
 import { aboutFaqs, companyFacts } from "./about-data";
 
@@ -26,7 +26,7 @@ export function AboutCompany() {
               href={`mailto:${site.email}`}
               className="flex items-center gap-2.5 text-fg transition-colors hover:text-accent"
             >
-              <Mail className="h-4 w-4 text-accent" aria-hidden="true" />
+              <IconMail className="h-4 w-4 text-accent" aria-hidden="true" />
               {site.email}
             </a>
           </div>

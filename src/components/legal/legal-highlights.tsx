@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { IconCheck } from "@tabler/icons-react";
 import type { LegalHighlight } from "./legal-data";
 
 export function LegalHighlights({ items }: { items: readonly LegalHighlight[] }) {
@@ -11,7 +11,7 @@ export function LegalHighlights({ items }: { items: readonly LegalHighlight[] })
         {items.map((item) => (
           <li key={item.title} className="flex gap-3">
             <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent/12 text-accent">
-              <Check className="h-3 w-3" strokeWidth={2.5} aria-hidden="true" />
+              <IconCheck className="h-3 w-3" stroke={2.5} aria-hidden="true" />
             </span>
             <span>
               <span className="block text-[15px] font-semibold text-fg">{item.title}</span>

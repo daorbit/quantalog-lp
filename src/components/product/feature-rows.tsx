@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 
 export type FeatureRow = {
   eyebrow: string;
@@ -30,7 +30,7 @@ export function FeatureRows({ rows }: { rows: readonly FeatureRow[] }) {
                 className="mt-6 inline-flex items-center gap-1 text-[15px] font-medium text-accent hover:underline hover:underline-offset-4"
               >
                 {row.link.label}
-                <ArrowRight className="h-4 w-4" />
+                <IconArrowRight className="h-4 w-4" />
               </Link>
             )}
           </div>

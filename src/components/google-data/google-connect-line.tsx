@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { GA4_LOGO, SEARCH_CONSOLE_LOGO } from "./google-logos";
 import { GOOGLE_DATA_PATH } from "./google-data-path";
 
@@ -17,7 +17,7 @@ export function GoogleConnectLine({ className = "" }: { className?: string }) {
         Works with <span className="font-medium text-fg">Google Analytics 4</span> and{" "}
         <span className="font-medium text-fg">Search Console</span>, read-only
       </span>
-      <ArrowRight className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
+      <IconArrowRight className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
     </Link>
   );
 }

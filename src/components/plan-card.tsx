@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Check } from "lucide-react";
+import { IconArrowRight, IconCheck } from "@tabler/icons-react";
 import { PlanIcon } from "./plan-icons";
 import { site } from "@/lib/site";
 import { track } from "@/lib/track";
@@ -102,7 +102,7 @@ export function PlanCard({
           }`}
           aria-hidden="true"
         >
-          <ArrowRight className="h-3 w-3" />
+          <IconArrowRight className="h-3 w-3" />
         </span>
       </a>
 
@@ -123,9 +123,9 @@ export function PlanCard({
       <ul className="relative mt-5 grow space-y-2.5 border-t border-border pt-5">
         {quotas.map((f) => (
           <li key={f} className="flex items-start gap-2.5 text-[14px]">
-            <Check
+            <IconCheck
               className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent"
-              strokeWidth={3}
+              stroke={3}
               aria-hidden="true"
             />
             <span className="text-fg-muted">{f}</span>
@@ -133,9 +133,9 @@ export function PlanCard({
         ))}
         {shown.map((f) => (
           <li key={f} className="flex items-start gap-2.5 text-[14px]">
-            <Check
+            <IconCheck
               className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent"
-              strokeWidth={3}
+              stroke={3}
               aria-hidden="true"
             />
             <span className="text-fg-muted">{f}</span>

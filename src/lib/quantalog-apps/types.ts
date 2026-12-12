@@ -3,7 +3,7 @@ import type { BigStat } from "@/components/big-stats";
 import type { PlanRow } from "@/components/product/product-plan-table";
 import type { Faq } from "@/lib/faqs";
 
-type Icon = ComponentType<{ className?: string; strokeWidth?: number }>;
+type Icon = ComponentType<{ className?: string; stroke?: number }>;
 
 export type AppGroup = "Analyze" | "Grow" | "Work" | "Share";
 

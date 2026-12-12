@@ -1,25 +1,25 @@
 import Link from "next/link";
-import { ArrowDownRight, ArrowRight, ArrowUpRight, CalendarClock, FileSpreadsheet, MessageCircle, Users } from "lucide-react";
+import { IconArrowDownRight, IconArrowRight, IconArrowUpRight, IconCalendarTime, IconFileSpreadsheet, IconMessageCircle, IconUsers } from "@tabler/icons-react";
 import { SectionHeading, GlowCard } from "../ui";
 
 const points = [
   {
-    icon: Users,
+    icon: IconUsers,
     title: "For the people who never log in",
     body: "Send to a client, a manager, anyone — no account needed, no seat to pay for. Every email carries its own unsubscribe, so nobody is stuck on a list.",
   },
   {
-    icon: FileSpreadsheet,
+    icon: IconFileSpreadsheet,
     title: "The detail, attached",
     body: "A spreadsheet rides along with every send: top pages, referrers, channels, countries, devices, goals and SEO scores, each on its own sheet.",
   },
   {
-    icon: CalendarClock,
+    icon: IconCalendarTime,
     title: "Daily, weekly or monthly",
     body: "Pick the rhythm that matches how the work is reviewed. Pause a report when a project goes quiet and it keeps every setting for when it comes back.",
   },
   {
-    icon: MessageCircle,
+    icon: IconMessageCircle,
     title: "Email or WhatsApp",
     body: "Share the full report and its spreadsheet by email, and get a short version on your own WhatsApp the moment it goes out. Send yourself a copy first to check it.",
   },
@@ -59,9 +59,9 @@ function EmailPreview() {
                 }`}
               >
                 {m.up ? (
-                  <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  <IconArrowUpRight className="h-3 w-3" aria-hidden="true" />
                 ) : (
-                  <ArrowDownRight className="h-3 w-3" aria-hidden="true" />
+                  <IconArrowDownRight className="h-3 w-3" aria-hidden="true" />
                 )}
                 {m.change}
               </div>
@@ -70,7 +70,7 @@ function EmailPreview() {
         </div>
 
         <div className="mt-3 flex items-center gap-2 rounded-lg border border-border bg-bg-subtle px-3 py-2.5">
-          <FileSpreadsheet className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+          <IconFileSpreadsheet className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
           <span className="truncate text-xs text-fg-muted">acme-store-report.xlsx</span>
         </div>
 
@@ -131,7 +131,7 @@ export function Reports() {
           className="group mt-12 inline-flex items-center gap-2 text-sm font-medium text-accent"
         >
           Everything scheduled reports can do
-          <ArrowRight className="h-4 w-4" />
+          <IconArrowRight className="h-4 w-4" />
         </Link>
       </div>
     </section>

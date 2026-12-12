@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { getAllComparisons, type ComparisonCategory } from "@/lib/comparisons";
 import { site } from "@/lib/site";
 import { RivalGlyph } from "../compare/brand-badge";
@@ -32,7 +32,7 @@ export function ProductComparisons({
             className="inline-flex shrink-0 items-center gap-1 text-[15px] font-medium text-accent hover:underline hover:underline-offset-4"
           >
             All comparisons
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Link>
         </div>
         <ul className="mt-8 grid gap-x-10 sm:mt-10 sm:grid-cols-2 lg:grid-cols-4">
@@ -46,7 +46,7 @@ export function ProductComparisons({
                     {c.rival}
                   </span>
                 </span>
-                <ArrowRight className="h-4 w-4 shrink-0 text-fg-faint transition-colors group-hover:text-accent" />
+                <IconArrowRight className="h-4 w-4 shrink-0 text-fg-faint transition-colors group-hover:text-accent" />
               </Link>
             </li>
           ))}

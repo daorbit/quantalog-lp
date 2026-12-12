@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Search } from "lucide-react";
+import { IconSearch } from "@tabler/icons-react";
 import type { DocNavGroup } from "@/lib/docs";
 import { track } from "@/lib/track";
 
@@ -123,7 +123,7 @@ export function DocsCommand({ groups }: { groups: DocNavGroup[] }) {
         }}
         aria-label="Search the documentation"
       >
-        <Search className="h-4 w-4" aria-hidden="true" />
+        <IconSearch className="h-4 w-4" aria-hidden="true" />
         Search docs…
         <kbd aria-hidden="true">{isMac ? "⌘ K" : "Ctrl K"}</kbd>
       </button>

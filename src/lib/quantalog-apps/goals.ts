@@ -1,4 +1,4 @@
-import { CalendarRange, Gauge, LayoutDashboard, Search, Target, TrendingUp } from "lucide-react";
+import { IconCalendarEvent, IconGauge, IconLayoutDashboard, IconSearch, IconTarget, IconTrendingUp } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const goalsApp: AppPage = {
@@ -18,9 +18,9 @@ export const goalsApp: AppPage = {
     "Monthly and quarterly targets for visitors, signups, form submissions or Google position. Live progress, pace projection and early warnings.",
   keywords: ["website goals tracking", "monthly traffic targets", "KPI tracker", "conversion targets", "OKR analytics"],
   chips: [
-    { icon: Target, label: "50,000 visitors this month" },
-    { icon: TrendingUp, label: "On track, 6 days to spare" },
-    { icon: CalendarRange, label: "Monthly or quarterly" },
+    { icon: IconTarget, label: "50,000 visitors this month" },
+    { icon: IconTrendingUp, label: "On track, 6 days to spare" },
+    { icon: IconCalendarEvent, label: "Monthly or quarterly" },
   ],
   stats: [
     { value: "6", label: "Things you can target" },
@@ -29,32 +29,32 @@ export const goalsApp: AppPage = {
   ],
   features: [
     {
-      icon: Target,
+      icon: IconTarget,
       title: "Six kinds of target",
       body: "Visitors, pageviews, sessions, conversions, form submissions, or your average Google position, across one site or all of them.",
     },
     {
-      icon: Gauge,
+      icon: IconGauge,
       title: "Pace, not just progress",
       body: "A pace line compares where you are with where you would be on a straight line to the target, so you know mid-month, not on the 31st.",
     },
     {
-      icon: TrendingUp,
+      icon: IconTrendingUp,
       title: "Clear status",
       body: "Achieved, on track, behind pace by how much, or needs setup with what's missing. Every card says it plainly.",
     },
     {
-      icon: CalendarRange,
+      icon: IconCalendarEvent,
       title: "Resets itself",
       body: "When a month or quarter ends, every goal starts fresh on the next one. There is nothing to reset or copy over.",
     },
     {
-      icon: Search,
+      icon: IconSearch,
       title: "Google position goals",
       body: "Aim for an average position under 5. Read from Search Console over the last 28 days, so it counts real rankings.",
     },
     {
-      icon: LayoutDashboard,
+      icon: IconLayoutDashboard,
       title: "On any dashboard",
       body: "Drop the Goal progress widget on a custom dashboard to see every target beside the traffic that drives it.",
     },

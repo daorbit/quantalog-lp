@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Copy } from "lucide-react";
+import { IconCheck, IconCopy } from "@tabler/icons-react";
 import { christmas } from "@/lib/christmas";
 import { track } from "@/lib/track";
 import { useCopyText } from "../use-copy-text";
@@ -8,7 +8,7 @@ import styles from "./christmas-banner.module.css";
 
 export function ChristmasCode() {
   const { copied, copy } = useCopyText();
-  const Icon = copied ? Check : Copy;
+  const Icon = copied ? IconCheck : IconCopy;
 
   const onCopy = async () => {
     if (await copy(christmas.code)) track("christmas_code_copied", { code: christmas.code });

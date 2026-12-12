@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { IconArrowUpRight } from "@tabler/icons-react";
 
 export type ProductFeature = {
-  icon: React.ComponentType<{ className?: string; strokeWidth?: number }>;
+  icon: React.ComponentType<{ className?: string; stroke?: number }>;
   title: string;
   body: string;
   href?: string;
@@ -17,11 +17,11 @@ const COLUMNS = {
 function FeatureBody({ feature: f }: { feature: ProductFeature }) {
   return (
     <>
-      <f.icon className="h-5 w-5 text-accent" strokeWidth={1.8} />
+      <f.icon className="h-5 w-5 text-accent" stroke={1.8} />
       <span className="mt-4 flex items-center gap-1.5 text-[16px] font-semibold tracking-tight text-fg">
         {f.title}
         {f.href && (
-          <ArrowUpRight
+          <IconArrowUpRight
             className="h-3.5 w-3.5 text-fg-faint transition-colors duration-200 group-hover:text-accent"
             aria-hidden="true"
           />

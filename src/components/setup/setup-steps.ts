@@ -9,7 +9,7 @@ export const steps = [
   {
     n: 2,
     title: "Drop in the tag",
-    body: "Paste one async script into your <head>. It is under 5 KB gzipped and blocks nothing.",
+    body: "Paste one async script into your <head>. It is about 8 KB gzipped and blocks nothing.",
   },
   {
     n: 3,

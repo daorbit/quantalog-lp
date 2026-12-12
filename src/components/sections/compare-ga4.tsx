@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { getComparison } from "@/lib/comparisons";
 import { site } from "@/lib/site";
 import { SectionHeading } from "../ui";
@@ -50,7 +50,7 @@ export function CompareGa4() {
             className="inline-flex items-center gap-1 text-[15px] font-medium text-accent hover:underline hover:underline-offset-4"
           >
             See the full comparison
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </a>
         </div>
       </div>

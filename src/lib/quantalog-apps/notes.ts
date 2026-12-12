@@ -1,4 +1,4 @@
-import { Keyboard, Lock, Move, Pin, Save, Search } from "lucide-react";
+import { IconKeyboard, IconLock, IconArrowsMove, IconPin, IconDeviceFloppy, IconSearch } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const notesApp: AppPage = {
@@ -18,9 +18,9 @@ export const notesApp: AppPage = {
     "Private notes that float over any page of your analytics workspace. Press N to open, drag anywhere, pin what matters, and search from the command menu.",
   keywords: ["notes in analytics", "floating notes", "private notes app", "keyboard shortcut notes", "marketing notes"],
   chips: [
-    { icon: Keyboard, label: "Press N" },
-    { icon: Pin, label: "Pinned to the top" },
-    { icon: Lock, label: "Only you can see them" },
+    { icon: IconKeyboard, label: "Press N" },
+    { icon: IconPin, label: "Pinned to the top" },
+    { icon: IconLock, label: "Only you can see them" },
   ],
   stats: [
     { value: "1", label: "Key to open them" },
@@ -29,32 +29,32 @@ export const notesApp: AppPage = {
   ],
   features: [
     {
-      icon: Keyboard,
+      icon: IconKeyboard,
       title: "One key away",
       body: "Press N on any page when you're not typing in a field. Or open them from the account menu or Ctrl K.",
     },
     {
-      icon: Move,
+      icon: IconArrowsMove,
       title: "Put it anywhere",
       body: "Drag the panel wherever it's out of the way. Double-click its handle to put it back.",
     },
     {
-      icon: Save,
+      icon: IconDeviceFloppy,
       title: "Saves as you type",
       body: "There's no save button. Close the panel mid-sentence and it's still there.",
     },
     {
-      icon: Pin,
+      icon: IconPin,
       title: "Pin what matters",
       body: "Keep the notes you come back to at the top of the list.",
     },
     {
-      icon: Search,
+      icon: IconSearch,
       title: "Find any note",
       body: "Type part of a note in the command menu to jump straight to it.",
     },
     {
-      icon: Lock,
+      icon: IconLock,
       title: "Yours alone",
       body: "Notes belong to you, not the workspace. Teammates never see them, and they follow you into every workspace with Notes on.",
     },

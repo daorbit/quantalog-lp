@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ChevronRight } from "lucide-react";
+import { IconChevronRight } from "@tabler/icons-react";
 import { getStatus } from "@/lib/status";
 import { site } from "@/lib/site";
 import { pageAlternates } from "@/lib/alternates";
@@ -84,7 +84,7 @@ export default async function StatusPage() {
             aside={
               <Link href="/status/history" className="inline-flex items-center gap-0.5 text-[14px] font-medium text-accent hover:underline">
                 Full history
-                <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                <IconChevronRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             }
           >

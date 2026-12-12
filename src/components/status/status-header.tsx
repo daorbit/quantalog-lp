@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { Bell, ChevronLeft } from "lucide-react";
+import { IconBell, IconChevronLeft } from "@tabler/icons-react";
 
 export function StatusHeader({ title, back, subscribe }: { title: string; back?: boolean; subscribe?: boolean }) {
   return (
     <header className="mb-8">
       {back && (
         <Link href="/status" className="mb-4 inline-flex items-center gap-1 text-[14px] font-medium text-accent hover:underline">
-          <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+          <IconChevronLeft className="h-4 w-4" aria-hidden="true" />
           Current status
         </Link>
       )}
@@ -20,7 +20,7 @@ export function StatusHeader({ title, back, subscribe }: { title: string; back?:
             href="#subscribe"
             className="inline-flex h-10 items-center gap-2 rounded-[10px] border border-border bg-surface px-4 text-[14px] font-medium text-fg transition-colors hover:border-border-strong"
           >
-            <Bell className="h-4 w-4" aria-hidden="true" />
+            <IconBell className="h-4 w-4" aria-hidden="true" />
             Get updates
           </a>
         )}

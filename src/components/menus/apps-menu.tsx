@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { AppMark } from "../apps-carousel/app-marks";
 import { integrationApps, officialApps } from "@/lib/quantalog-apps/entries";
 
@@ -51,7 +51,7 @@ export function AppsMenu() {
                 className="group/item inline-flex items-center gap-1.5 text-[14px] font-medium text-fg transition-colors hover:text-accent"
               >
                 {link.label}
-                <ArrowRight className="h-3 w-3 opacity-0 transition-opacity group-hover/item:opacity-100" aria-hidden="true" />
+                <IconArrowRight className="h-3 w-3 opacity-0 transition-opacity group-hover/item:opacity-100" aria-hidden="true" />
               </Link>
             </li>
           ))}

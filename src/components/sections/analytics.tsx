@@ -62,8 +62,8 @@ export function Analytics() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 section-y">
         <SectionHeading
           eyebrow="Built in"
-          title="The answers, not just the counts."
-          body="Funnels, goals and retention, drawn from the same event stream with no extra tags."
+          title="Funnels, goals and retention from the same script."
+          body="Quantalog builds them from the events it already records, so there is nothing else to install."
           centered
         />
         <div className="mt-16 sm:mt-24">

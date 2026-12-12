@@ -1,4 +1,4 @@
-import { ChevronDown, Languages } from "lucide-react";
+import { IconChevronDown, IconLanguage } from "@tabler/icons-react";
 import { languageCopy } from "@/lib/languages";
 
 export function MobileLanguageTrigger({
@@ -20,9 +20,9 @@ export function MobileLanguageTrigger({
       translate="no"
       className="notranslate inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[13px] text-fg lg:hidden"
     >
-      <Languages className="h-3.5 w-3.5" aria-hidden="true" />
+      <IconLanguage className="h-3.5 w-3.5" aria-hidden="true" />
       <span className="uppercase">{active.split("-")[0]}</span>
-      <ChevronDown
+      <IconChevronDown
         className={`h-3 w-3 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
         aria-hidden="true"
       />

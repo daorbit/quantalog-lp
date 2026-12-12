@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { IconCheck } from "@tabler/icons-react";
 import { Eyebrow } from "./ui";
 
 export function ToolPageHeader({
@@ -20,7 +20,7 @@ export function ToolPageHeader({
       <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[14px] text-fg-muted">
         {promises.map((promise) => (
           <li key={promise} className="inline-flex items-center gap-1.5">
-            <Check className="h-4 w-4 text-accent" aria-hidden="true" />
+            <IconCheck className="h-4 w-4 text-accent" aria-hidden="true" />
             {promise}
           </li>
         ))}

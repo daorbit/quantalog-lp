@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FileText } from "lucide-react";
+import { IconFileText } from "@tabler/icons-react";
 import { OrbitMark } from "./orbit-mark";
 import { SUMMARISE_PROMPT } from "./orbit-open";
 import { OrbitSuggestion } from "./orbit-suggestion";
@@ -35,7 +35,7 @@ export function OrbitHome({
       <section className="space-y-2">
         <p className="orbit-home__label">Suggested</p>
         {hasSummarisablePage() && (
-          <OrbitSuggestion question={SUMMARISE_PROMPT} onPick={onPick} icon={FileText} />
+          <OrbitSuggestion question={SUMMARISE_PROMPT} onPick={onPick} icon={IconFileText} />
         )}
         <OrbitRotatingSuggestions questions={questions} onPick={onPick} />
       </section>

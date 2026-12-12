@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { IconArrowUpRight } from "@tabler/icons-react";
 import { formatDay, type PostMeta } from "@/lib/blog";
 
 export function ArchiveRow({ post, hidden }: { post: PostMeta; hidden: boolean }) {
@@ -22,7 +22,7 @@ export function ArchiveRow({ post, hidden }: { post: PostMeta; hidden: boolean }
           {topic && <p className="archive-row__topic">{topic}</p>}
         </div>
 
-        <ArrowUpRight className="archive-row__arrow" aria-hidden="true" />
+        <IconArrowUpRight className="archive-row__arrow" aria-hidden="true" />
       </Link>
     </li>
   );

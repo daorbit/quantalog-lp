@@ -1,21 +1,12 @@
-import {
-  AtSign,
-  CalendarDays,
-  ChevronDown,
-  GripVertical,
-  Hash,
-  Star,
-  Type,
-  Upload,
-} from "lucide-react";
+import { IconAt, IconCalendarMonth, IconChevronDown, IconGripVertical, IconHash, IconStar, IconTypography, IconUpload } from "@tabler/icons-react";
 
 const palette = [
-  { icon: Type, label: "Short text" },
-  { icon: AtSign, label: "Email" },
-  { icon: Hash, label: "Number" },
-  { icon: CalendarDays, label: "Date" },
-  { icon: Star, label: "Rating" },
-  { icon: Upload, label: "File" },
+  { icon: IconTypography, label: "Short text" },
+  { icon: IconAt, label: "Email" },
+  { icon: IconHash, label: "Number" },
+  { icon: IconCalendarMonth, label: "Date" },
+  { icon: IconStar, label: "Rating" },
+  { icon: IconUpload, label: "File" },
 ];
 
 function CanvasField({
@@ -36,7 +27,7 @@ function CanvasField({
       }`}
     >
       <div className="flex items-center gap-2">
-        <GripVertical
+        <IconGripVertical
           className="h-3.5 w-3.5 shrink-0 text-fg-faint"
           aria-hidden="true"
         />
@@ -109,7 +100,7 @@ export function FormBuilderPreview() {
           <CanvasField label="How did you hear about us?">
             <div className="flex h-7 items-center justify-between rounded-md border border-border bg-bg-subtle px-2.5 text-[11px] text-fg-faint">
               Search
-              <ChevronDown className="h-3 w-3" aria-hidden="true" />
+              <IconChevronDown className="h-3 w-3" aria-hidden="true" />
             </div>
           </CanvasField>
 

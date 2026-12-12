@@ -1,6 +1,6 @@
 "use client";
 
-import { FileSpreadsheet, Mail } from "lucide-react";
+import { IconFileSpreadsheet, IconMail } from "@tabler/icons-react";
 import { useCycle } from "../../use-cycle";
 
 const CHANNELS = [
@@ -15,7 +15,7 @@ const SUMMARY =
 function ChannelMark({ logo }: { logo: string | null }) {
   return (
     <span className="report-channel-mark">
-      {logo ? <img src={`/brands/${logo}.svg`} alt="" className="h-1/2 w-1/2 object-contain" /> : <Mail className="h-4 w-4 text-accent" />}
+      {logo ? <img src={`/brands/${logo}.svg`} alt="" className="h-1/2 w-1/2 object-contain" /> : <IconMail className="h-4 w-4 text-accent" />}
     </span>
   );
 }
@@ -38,7 +38,7 @@ export function ReportDeliveryVisual() {
         <p className="mt-4 text-[17px] font-semibold tracking-tight text-fg">Your week at acme.com</p>
         <p className="mt-2 text-[14px] leading-relaxed text-fg-muted">{SUMMARY}</p>
         <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-bg-subtle px-3 py-1.5 text-[12.5px] font-medium text-fg dark:bg-surface-raised">
-          <FileSpreadsheet className="h-4 w-4 text-accent" aria-hidden="true" />
+          <IconFileSpreadsheet className="h-4 w-4 text-accent" aria-hidden="true" />
           acme-weekly.xlsx
         </p>
       </div>

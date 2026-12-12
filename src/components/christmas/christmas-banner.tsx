@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { christmas } from "@/lib/christmas";
 import { ChristmasCode } from "./christmas-code";
 import { SnowCanvas } from "./snow-canvas";
@@ -26,7 +26,7 @@ export function ChristmasBanner() {
           <ChristmasCode />
           <Link href="/plans" className={styles.cta}>
             See plans
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            <IconArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
 

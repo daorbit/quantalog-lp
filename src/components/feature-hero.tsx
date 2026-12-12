@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { Button, Eyebrow } from "@/components/ui";
 import { ProviderSignup } from "@/components/provider-signup";
 import { site } from "@/lib/site";
@@ -34,7 +34,7 @@ export function FeatureHero({
         <div className="rise rise-4 mt-9 flex flex-wrap items-center justify-center gap-2.5 lg:justify-start">
           <Button href={primary.href ?? `${site.app}/signup`} size="lg" className="group">
             {primary.label}
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </Button>
           <Button href={secondary.href ?? `${site.app}/login`} variant="secondary" size="lg">
             {secondary.label}

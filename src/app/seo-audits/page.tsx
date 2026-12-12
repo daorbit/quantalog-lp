@@ -1,15 +1,6 @@
 import { BUILD_DATE } from "@/lib/build-date";
 import type { Metadata } from "next";
-import {
-  Braces,
-  FileSearch,
-  Gauge,
-  Layers,
-  Link2Off,
-  Share2,
-  Swords,
-  TrendingUp,
-} from "lucide-react";
+import { IconBraces, IconFileSearch, IconGauge, IconStack2, IconLinkOff, IconShare, IconSwords, IconTrendingUp } from "@tabler/icons-react";
 import { FeatureHero } from "@/components/feature-hero";
 import { OrbitStrip } from "@/components/orbit-strip";
 import { BigStats } from "@/components/big-stats";
@@ -42,42 +33,42 @@ const HERO_LEAD =
 
 const checks = [
   {
-    icon: Gauge,
+    icon: IconGauge,
     title: "Lighthouse, scored and kept",
     body: "Performance, accessibility, best practices and SEO, measured on the mobile profile Google indexes with. Every run is stored, so a fix is provable rather than assumed.",
   },
   {
-    icon: FileSearch,
+    icon: IconFileSearch,
     title: "Meta tags and content",
     body: "Titles and descriptions measured against the lengths search results actually display, heading structure, keyword density, readability, and every image missing alt text.",
   },
   {
-    icon: Link2Off,
+    icon: IconLinkOff,
     title: "Broken links, found first",
     body: "Every link on the page is followed and checked, so dead ends and redirect chains surface in your dashboard instead of in a customer's tab.",
   },
   {
-    icon: Braces,
+    icon: IconBraces,
     title: "Structured data, validated",
     body: "Your JSON-LD checked against schema.org: what breaks a rich result outright, and the optional properties that would make one stronger.",
   },
   {
-    icon: Layers,
+    icon: IconStack2,
     title: "Whole-site crawl",
     body: "A crawl reads your sitemap and checks up to 30 pages at once, finding what a single-page audit cannot — duplicate titles, thin pages, orphaned URLs and sitemap entries that no longer load.",
   },
   {
-    icon: TrendingUp,
+    icon: IconTrendingUp,
     title: "Core Web Vitals, field and lab",
     body: "LCP, CLS and INP for mobile and desktop, from both the Lighthouse run and real-user field data where Google has enough of it for your domain.",
   },
   {
-    icon: Swords,
+    icon: IconSwords,
     title: "Quantalog Compare",
     body: "Turn on the official Compare app to put up to 10 competitor pages beside yours, scored on the same on-page signals, with standings, history and what to fix first.",
   },
   {
-    icon: Share2,
+    icon: IconShare,
     title: "Reports you can hand over",
     body: "Publish an audit at a link anyone can open — choosing section by section what is visible — or export it as a print-ready page and save it as a PDF for the person who asked.",
   },

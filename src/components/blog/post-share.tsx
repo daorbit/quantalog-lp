@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Link2 } from "lucide-react";
+import { IconCheck, IconLink } from "@tabler/icons-react";
 import { siX } from "simple-icons";
 import { track } from "@/lib/track";
 import { LinkedInMark } from "../auth-marks";
@@ -21,7 +21,7 @@ export function PostShare({ url, title }: { url: string; title: string }) {
   return (
     <div className="post-share" role="group" aria-label="Share this article">
       <button type="button" onClick={onCopy} className="post-share__btn" aria-label={copied ? "Link copied" : "Copy link"}>
-        {copied ? <Check className="h-4 w-4 text-accent" aria-hidden="true" /> : <Link2 className="h-4 w-4" aria-hidden="true" />}
+        {copied ? <IconCheck className="h-4 w-4 text-accent" aria-hidden="true" /> : <IconLink className="h-4 w-4" aria-hidden="true" />}
       </button>
       <a
         href={`https://x.com/intent/post?url=${encodedUrl}&text=${encodedTitle}`}

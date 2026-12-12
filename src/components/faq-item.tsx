@@ -1,4 +1,4 @@
-import { ChevronDown } from "lucide-react";
+import { IconChevronDown } from "@tabler/icons-react";
 import type { Faq } from "@/lib/faqs";
 
 export function FaqItem({
@@ -30,7 +30,7 @@ export function FaqItem({
           <span className="min-w-0 text-pretty text-[15px] font-medium leading-snug text-fg sm:text-[17px]">
             {item.q}
           </span>
-          <ChevronDown
+          <IconChevronDown
             className={`h-4 w-4 shrink-0 text-fg-muted transition-transform duration-300 ${
               open ? "rotate-180" : ""
             }`}

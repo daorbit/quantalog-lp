@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ChartLine, ClipboardList, FileChartColumn, ReceiptText, type LucideIcon } from "lucide-react";
+import { IconChartLine, IconClipboardList, IconFileAnalytics, IconReceipt2, type TablerIcon } from "@tabler/icons-react";
 import type { SimpleIcon } from "simple-icons";
 import { isDarkHex } from "@/lib/brand-color";
 import type { Comparison, ComparisonCategory } from "@/lib/comparison-data/types";
@@ -38,11 +38,11 @@ export function BrandGlyph({
 
 type Rival = Pick<Comparison, "rival" | "logo" | "mark" | "category">;
 
-const CATEGORY_ICONS: Record<ComparisonCategory, LucideIcon> = {
-  analytics: ChartLine,
-  forms: ClipboardList,
-  invoicing: ReceiptText,
-  reporting: FileChartColumn,
+const CATEGORY_ICONS: Record<ComparisonCategory, TablerIcon> = {
+  analytics: IconChartLine,
+  forms: IconClipboardList,
+  invoicing: IconReceipt2,
+  reporting: IconFileAnalytics,
 };
 
 export function RivalGlyph({ rival, size = 16, label }: { rival: Rival; size?: number; label?: string }) {
@@ -62,7 +62,7 @@ export function RivalGlyph({ rival, size = 16, label }: { rival: Rival; size?: n
   return (
     <Icon
       size={size}
-      strokeWidth={1.6}
+      stroke={1.6}
       className="shrink-0 text-fg-muted"
       {...(label ? { role: "img", "aria-label": label } : { "aria-hidden": true })}
     />

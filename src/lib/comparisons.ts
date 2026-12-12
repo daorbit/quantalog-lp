@@ -67,7 +67,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Script weight",
-        ours: "Under 5 KB gzipped, loaded async.",
+        ours: "About 8 KB gzipped, loaded async.",
         theirs: "The gtag.js bundle is roughly two orders of magnitude larger.",
         verdict: "quantalog",
       },
@@ -147,7 +147,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
     logo: siPlausibleanalytics,
     title: "Quantalog vs Plausible",
     description:
-      "A privacy-first Plausible alternative that adds SEO audits, retention cohorts and a multi-tenant API — while keeping the cookieless, no-consent-banner tracking and a script under 5 KB.",
+      "A privacy-first Plausible alternative that adds SEO audits, retention cohorts and a multi-tenant API — while keeping the cookieless, no-consent-banner tracking and a script of about 8 KB.",
     intro:
       "Plausible and Quantalog agree on the important part: no cookies, no stored IP addresses, no consent banner, a tiny script. This page is for teams who like that model and have outgrown a pageview counter.",
     whenTheirs:
@@ -161,7 +161,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Script weight",
-        ours: "Under 5 KB gzipped.",
+        ours: "About 8 KB gzipped.",
         theirs: "Under 1 KB. Neither tool is a page-weight problem.",
         verdict: "both",
       },
@@ -256,7 +256,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Script weight",
-        ours: "Under 5 KB gzipped.",
+        ours: "About 8 KB gzipped.",
         theirs: "The full matomo.js tracker is substantially larger.",
         verdict: "quantalog",
       },
@@ -308,7 +308,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         q: "Which is lighter on page performance?",
-        a: "Quantalog. The tracker is under 5 KB gzipped and loads asynchronously, against a materially larger matomo.js.",
+        a: "Quantalog. The tracker is about 8 KB gzipped and loads asynchronously, against a materially larger matomo.js.",
       },
     ],
   },
@@ -362,7 +362,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Script weight",
-        ours: "Under 5 KB gzipped, loaded async.",
+        ours: "About 8 KB gzipped, loaded async.",
         theirs: "A small script in the same class; both are a fraction of a typical analytics bundle.",
         verdict: "both",
       },
@@ -490,7 +490,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Script weight",
-        ours: "Under 5 KB gzipped, loaded async.",
+        ours: "About 8 KB gzipped, loaded async.",
         theirs: "The posthog-js SDK is substantially larger, more so with session replay and autocapture enabled.",
         verdict: "quantalog",
       },
@@ -690,7 +690,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Script weight",
-        ours: "Under 5 KB gzipped, loaded async.",
+        ours: "About 8 KB gzipped, loaded async.",
         theirs: "A small script in the same class; both are a fraction of a typical analytics bundle.",
         verdict: "both",
       },

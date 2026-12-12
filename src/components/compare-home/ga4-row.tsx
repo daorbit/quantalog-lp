@@ -1,11 +1,11 @@
-import { Check, Minus } from "lucide-react";
+import { IconCheck, IconMinus } from "@tabler/icons-react";
 import type { Ga4Cell, Ga4Row } from "./ga4-rows";
 
 export const GA4_GRID =
   "grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)] gap-x-3 sm:gap-x-6";
 
 function Cell({ cell, label, ours }: { cell: Ga4Cell; label: string; ours?: boolean }) {
-  const Icon = cell.good ? Check : Minus;
+  const Icon = cell.good ? IconCheck : IconMinus;
   return (
     <div className="flex items-start gap-1.5 sm:gap-2.5">
       <Icon

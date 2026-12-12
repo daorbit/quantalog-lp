@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { getDocNav } from "@/lib/docs";
 import { DocsBreadcrumb } from "@/components/docs-breadcrumb";
 import { JsonLd } from "@/components/json-ld";
@@ -86,7 +86,7 @@ export default function DocsIndexPage() {
                       {doc.description}
                     </p>
                   </div>
-                  <ArrowRight className="mt-0.5 h-4 w-4 shrink-0 text-fg-faint opacity-0 transition group-hover:opacity-100" />
+                  <IconArrowRight className="mt-0.5 h-4 w-4 shrink-0 text-fg-faint opacity-0 transition group-hover:opacity-100" />
                 </Link>
               ))}
             </div>

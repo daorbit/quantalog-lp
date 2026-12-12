@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ArrowRight, Download, RotateCcw } from "lucide-react";
+import { IconArrowRight, IconDownload, IconRotate } from "@tabler/icons-react";
 import { ActionButton } from "../action-button";
 import { site } from "@/lib/site";
 import { track } from "@/lib/track";
@@ -40,11 +40,11 @@ export function ToolActions({
     <div>
       <div className="flex flex-wrap items-center gap-2">
         <ActionButton onClick={onDownload}>
-          <Download className="h-4 w-4" aria-hidden="true" />
+          <IconDownload className="h-4 w-4" aria-hidden="true" />
           Download PDF
         </ActionButton>
         <ActionButton variant="secondary" onClick={startBlank} aria-live="polite">
-          <RotateCcw className="h-4 w-4" aria-hidden="true" />
+          <IconRotate className="h-4 w-4" aria-hidden="true" />
           {confirming ? "Tap again to clear" : "Start blank"}
         </ActionButton>
       </div>
@@ -56,7 +56,7 @@ export function ToolActions({
           className="inline-flex items-center gap-0.5 font-medium text-accent hover:underline hover:underline-offset-4"
         >
           Send it from Quantalog
-          <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+          <IconArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
         </a>
       </p>
     </div>

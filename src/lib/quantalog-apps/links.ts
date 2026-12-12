@@ -1,4 +1,4 @@
-import { AppWindow, ExternalLink, GripVertical, Image, PanelLeft, Users } from "lucide-react";
+import { IconAppWindow, IconExternalLink, IconGripVertical, IconPhoto, IconLayoutSidebar, IconUsers } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const linksApp: AppPage = {
@@ -18,9 +18,9 @@ export const linksApp: AppPage = {
     "Custom sidebar links for your team's tools. Open Stripe, Notion or your CRM in a new tab or inside Quantalog, with icons, ordering and up to 10 links.",
   keywords: ["custom sidebar links", "team tool shortcuts", "embedded apps", "workspace links", "internal tools launcher"],
   chips: [
-    { icon: PanelLeft, label: "Top of the sidebar" },
-    { icon: AppWindow, label: "Opens inside Quantalog" },
-    { icon: Image, label: "Site icon added for you" },
+    { icon: IconLayoutSidebar, label: "Top of the sidebar" },
+    { icon: IconAppWindow, label: "Opens inside Quantalog" },
+    { icon: IconPhoto, label: "Site icon added for you" },
   ],
   stats: [
     { value: "10", label: "Links per workspace" },
@@ -29,32 +29,32 @@ export const linksApp: AppPage = {
   ],
   features: [
     {
-      icon: PanelLeft,
+      icon: IconLayoutSidebar,
       title: "Where you look first",
       body: "Links sit at the top of the sidebar, under Links, for everyone in the workspace.",
     },
     {
-      icon: AppWindow,
+      icon: IconAppWindow,
       title: "Inside or in a new tab",
       body: "Open a tool on a page inside Quantalog, or in a new tab for sites that refuse to be shown inside another app.",
     },
     {
-      icon: Image,
+      icon: IconPhoto,
       title: "The right icon",
       body: "The site's own icon is used automatically, or upload your logo.",
     },
     {
-      icon: GripVertical,
+      icon: IconGripVertical,
       title: "In your order",
       body: "Drag links to reorder them in Settings → Sidebar.",
     },
     {
-      icon: Users,
+      icon: IconUsers,
       title: "Shared by the team",
       body: "Everyone sees the same links. Only admins add, edit or reorder them, so the sidebar stays tidy.",
     },
     {
-      icon: ExternalLink,
+      icon: IconExternalLink,
       title: "Any web address",
       body: "Billing, docs, CRM, design files, a status page. If it has an address, it can be a link.",
     },

@@ -1,4 +1,4 @@
-import { Webhook } from "lucide-react";
+import { IconWebhook } from "@tabler/icons-react";
 import { Eyebrow } from "../ui";
 import { IntegrationLogo, type IntegrationId } from "../integration-logos";
 
@@ -59,7 +59,7 @@ function IntegrationCard({ item }: { item: Integration }) {
     <li className="glass flex flex-col gap-3 rounded-2xl p-5">
       <span className="flex h-8 items-center text-fg">
         {item.id === "webhook" ? (
-          <Webhook className="h-5 w-5 text-fg-muted" aria-label="Webhook" />
+          <IconWebhook className="h-5 w-5 text-fg-muted" aria-label="Webhook" />
         ) : (
           <IntegrationLogo id={item.id} height={20} />
         )}

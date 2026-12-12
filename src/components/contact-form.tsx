@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { AlertCircle, ArrowRight, Loader2 } from "lucide-react";
+import { IconAlertCircle, IconArrowRight, IconLoader2 } from "@tabler/icons-react";
 import { SelectField } from "./select-field";
 import { FormField as Field } from "./form-field";
 import { site } from "@/lib/site";
@@ -191,7 +191,7 @@ export function ContactForm() {
           role="alert"
           className="mt-6 flex items-start gap-2.5 rounded-lg border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-400"
         >
-          <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+          <IconAlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
           {formError}
         </p>
       )}
@@ -203,13 +203,13 @@ export function ContactForm() {
       >
         {state === "sending" ? (
           <>
-            <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+            <IconLoader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
             Sending
           </>
         ) : (
           <>
             Send message
-            <ArrowRight className="h-4 w-4" />
+            <IconArrowRight className="h-4 w-4" />
           </>
         )}
       </button>

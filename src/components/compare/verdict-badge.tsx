@@ -1,4 +1,4 @@
-import { Check, Minus } from "lucide-react";
+import { IconCheck, IconMinus } from "@tabler/icons-react";
 import type { Verdict } from "@/lib/comparisons";
 import { site } from "@/lib/site";
 
@@ -8,7 +8,7 @@ export function VerdictBadge({ verdict, rival }: { verdict: Verdict; rival: stri
   if (verdict === "quantalog") {
     return (
       <span className={`${base} bg-accent/10 text-accent`}>
-        <Check className="h-3 w-3" strokeWidth={2.5} aria-hidden="true" />
+        <IconCheck className="h-3 w-3" stroke={2.5} aria-hidden="true" />
         {site.name}
       </span>
     );
@@ -16,14 +16,14 @@ export function VerdictBadge({ verdict, rival }: { verdict: Verdict; rival: stri
   if (verdict === "rival") {
     return (
       <span className={`${base} bg-bg-subtle text-fg-muted ring-1 ring-border`}>
-        <Check className="h-3 w-3" strokeWidth={2.5} aria-hidden="true" />
+        <IconCheck className="h-3 w-3" stroke={2.5} aria-hidden="true" />
         {rival}
       </span>
     );
   }
   return (
     <span className={`${base} bg-bg-subtle text-fg-faint`}>
-      <Minus className="h-3 w-3" strokeWidth={2.5} aria-hidden="true" />
+      <IconMinus className="h-3 w-3" stroke={2.5} aria-hidden="true" />
       {verdict === "both" ? "Both" : "Neither"}
     </span>
   );

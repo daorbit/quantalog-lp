@@ -1,6 +1,6 @@
 "use client";
 
-import { Trash2 } from "lucide-react";
+import { IconTrash } from "@tabler/icons-react";
 import { FormField } from "../form-field";
 import { SelectField } from "../select-field";
 import { GST_RATES, rateLabel } from "@/lib/gst-invoice/gst";
@@ -44,7 +44,7 @@ export function ItemFields({
             aria-label={`Remove item ${position}`}
             className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[10px] border border-border text-fg-muted transition-colors hover:border-border-strong hover:text-fg"
           >
-            <Trash2 className="h-4 w-4" aria-hidden="true" />
+            <IconTrash className="h-4 w-4" aria-hidden="true" />
           </button>
         )}
       </div>

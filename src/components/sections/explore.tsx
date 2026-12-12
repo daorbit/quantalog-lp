@@ -6,8 +6,8 @@ export function Explore() {
     <TileSection
       id="features"
       eyebrow="Platform"
-      title="See every visit. Keep every lead."
-      body="Live analytics, forms that show where people drop off, the source behind every lead, reports that reach the right people, and the SEO to bring more of them in."
+      title="Watch a visit turn into a lead."
+      body="See who is on your site right now, the form field where people give up, and the campaign behind every enquiry. Reports go to your team or your client on a schedule."
       items={measureItems}
     />
   );

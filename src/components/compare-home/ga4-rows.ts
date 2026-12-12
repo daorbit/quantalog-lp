@@ -25,7 +25,7 @@ export const GA4_ROWS: Ga4Row[] = [
   },
   {
     point: "Tracker size",
-    ours: { text: "Under 5 KB", good: true },
+    ours: { text: "About 8 KB", good: true },
     theirs: { text: "Roughly 100× larger", good: false },
   },
   {

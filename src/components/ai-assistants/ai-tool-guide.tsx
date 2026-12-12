@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { IconArrowUpRight } from "@tabler/icons-react";
 import { CodeCard } from "../code-card";
 import { McpUrlField } from "./mcp-url-field";
 import { mcpUrl, type AiTool } from "./ai-tools";
@@ -13,7 +13,7 @@ function SetupLink({ label, href }: { label: string; href: string }) {
       className="inline-flex items-center gap-1 text-[14px] font-medium text-accent hover:underline hover:underline-offset-4"
     >
       {label}
-      <ArrowUpRight className="h-4 w-4" />
+      <IconArrowUpRight className="h-4 w-4" />
     </a>
   );
 }

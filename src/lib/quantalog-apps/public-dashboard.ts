@@ -1,4 +1,4 @@
-import { Eye, EyeOff, Globe, KeyRound, LayoutGrid, RefreshCw } from "lucide-react";
+import { IconEye, IconEyeOff, IconWorld, IconKey, IconLayoutGrid, IconRefresh } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const publicDashboardApp: AppPage = {
@@ -18,9 +18,9 @@ export const publicDashboardApp: AppPage = {
     "Share a live, read-only analytics dashboard by link. No login for viewers, 14 panels you choose, server-side privacy and a new link whenever you need one.",
   keywords: ["public analytics dashboard", "share analytics with clients", "read-only dashboard link", "open startup stats", "client dashboard"],
   chips: [
-    { icon: Globe, label: "No login for viewers" },
-    { icon: LayoutGrid, label: "14 panels you choose" },
-    { icon: KeyRound, label: "New link any time" },
+    { icon: IconWorld, label: "No login for viewers" },
+    { icon: IconLayoutGrid, label: "14 panels you choose" },
+    { icon: IconKey, label: "New link any time" },
   ],
   stats: [
     { value: "14", label: "Panels you can publish" },
@@ -29,32 +29,32 @@ export const publicDashboardApp: AppPage = {
   ],
   features: [
     {
-      icon: LayoutGrid,
+      icon: IconLayoutGrid,
       title: "Choose what's visible",
       body: "Overview, content, acquisition and audience panels, fourteen in all. Switch on only the ones you want to share.",
     },
     {
-      icon: EyeOff,
+      icon: IconEyeOff,
       title: "Hidden means never sent",
       body: "A panel that's off is left out on the server, not hidden in the browser, so nobody can recover it from the page source.",
     },
     {
-      icon: RefreshCw,
+      icon: IconRefresh,
       title: "Live, not a snapshot",
       body: "The same data your own dashboard shows, including visitors online right now. Viewers switch between 24 hours, 7 and 30 days.",
     },
     {
-      icon: KeyRound,
+      icon: IconKey,
       title: "Replace the link",
       body: "If a link reaches the wrong person, press New link and the old address stops working immediately.",
     },
     {
-      icon: Eye,
+      icon: IconEye,
       title: "See it was opened",
       body: "A count of how often the link was opened and when it was last viewed, once per visit.",
     },
     {
-      icon: Globe,
+      icon: IconWorld,
       title: "Never your keys",
       body: "Site keys, settings, team members, raw events, visitor hashes and IP addresses are never shared, whatever you switch on.",
     },

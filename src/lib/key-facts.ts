@@ -15,7 +15,7 @@ export const KEY_FACTS: KeyFact[] = [
   },
   {
     label: "Tracking script",
-    value: "Under 5 KB gzipped, loaded async and sent with sendBeacon. Single-page apps (React, Next.js, Vue) are tracked on route change with no extra code.",
+    value: "About 8 KB gzipped, loaded async and sent with sendBeacon. Single-page apps (React, Next.js, Vue) are tracked on route change with no extra code.",
   },
   {
     label: "Google data",

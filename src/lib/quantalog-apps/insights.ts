@@ -1,4 +1,4 @@
-import { BellRing, CalendarClock, Filter, History, ListChecks, MessageSquareText } from "lucide-react";
+import { IconBellRinging, IconCalendarTime, IconFilter, IconHistory, IconListCheck, IconMessage } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const insightsApp: AppPage = {
@@ -18,9 +18,9 @@ export const insightsApp: AppPage = {
     "A weekly feed of what changed on your website: traffic, sources, pages, countries and campaigns, with a plain-language summary and one-click tasks.",
   keywords: ["weekly analytics summary", "website insights", "traffic changes", "automated analytics insights", "AI analytics summary"],
   chips: [
-    { icon: MessageSquareText, label: "Two-sentence weekly read" },
-    { icon: Filter, label: "Only what moved enough" },
-    { icon: ListChecks, label: "One click to a task" },
+    { icon: IconMessage, label: "Two-sentence weekly read" },
+    { icon: IconFilter, label: "Only what moved enough" },
+    { icon: IconListCheck, label: "One click to a task" },
   ],
   stats: [
     { value: "7", unit: "days", label: "Against the 7 before" },
@@ -29,32 +29,32 @@ export const insightsApp: AppPage = {
   ],
   features: [
     {
-      icon: Filter,
+      icon: IconFilter,
       title: "Only what matters",
       body: "Visitors up or down by a fifth or more, new referrers, pages taking off or slipping, new countries, new campaigns, bounce and mobile shifts.",
     },
     {
-      icon: MessageSquareText,
+      icon: IconMessage,
       title: "Orbit's read on the week",
       body: "A two-sentence summary at the top says what happened and why it probably did, in plain language.",
     },
     {
-      icon: ListChecks,
+      icon: IconListCheck,
       title: "Straight to action",
       body: "Open the matching report already filtered, or create a task on your board with a link back to the data.",
     },
     {
-      icon: BellRing,
+      icon: IconBellRinging,
       title: "Ready on Monday",
       body: "A notice lands in the bell when the new week is ready. Starter and Pro can refresh the current week on demand.",
     },
     {
-      icon: History,
+      icon: IconHistory,
       title: "Step back through weeks",
       body: "Use the arrows to read earlier weeks: 4 on Free, 12 on Starter and a full year on Pro.",
     },
     {
-      icon: CalendarClock,
+      icon: IconCalendarTime,
       title: "No setup",
       body: "It reads the traffic you already track. Very small sites are skipped until there is enough to compare.",
     },

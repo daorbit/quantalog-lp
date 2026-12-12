@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import Link from "next/link";
-import { ArrowUpRight, Check } from "lucide-react";
+import { IconArrowUpRight, IconCheck } from "@tabler/icons-react";
 import { Callout, H2, H3, Li, P, Ul } from "../prose";
 import { DocsToc } from "../docs-toc";
 import { WHY_UPDATED, whyDocSections, type WhyDocBlock } from "./why-doc-data";
@@ -13,7 +13,7 @@ function DocLinkCard({ label, href, text }: { label: string; href: string; text:
     <>
       <span className="flex items-center justify-between gap-2 text-[15px] font-semibold text-fg">
         {label}
-        <ArrowUpRight className="h-4 w-4 text-fg-faint" aria-hidden="true" />
+        <IconArrowUpRight className="h-4 w-4 text-fg-faint" aria-hidden="true" />
       </span>
       <span className="text-[13.5px] leading-snug text-fg-muted">{text}</span>
     </>
@@ -78,7 +78,7 @@ function Block({ block }: { block: WhyDocBlock }) {
                   <td className="px-4 py-3 font-medium text-fg">{need}</td>
                   <td className="px-4 py-3">
                     <span className="inline-flex items-center gap-1.5 text-fg">
-                      <Check className="h-4 w-4 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
+                      <IconCheck className="h-4 w-4 text-emerald-600 dark:text-emerald-400" aria-hidden="true" />
                       {ours}
                     </span>
                   </td>

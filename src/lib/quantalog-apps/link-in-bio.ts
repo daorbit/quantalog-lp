@@ -1,4 +1,4 @@
-import { AtSign, ChartSpline, Link2, Music, Palette, QrCode } from "lucide-react";
+import { IconAt, IconChartLine, IconLink, IconMusic, IconPalette, IconQrcode } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const linkInBioApp: AppPage = {
@@ -26,9 +26,9 @@ export const linkInBioApp: AppPage = {
     "instagram link in bio",
   ],
   chips: [
-    { icon: AtSign, label: "/l/your-name" },
-    { icon: QrCode, label: "QR code for print" },
-    { icon: Music, label: "Spotify, Apple Music, YouTube" },
+    { icon: IconAt, label: "/l/your-name" },
+    { icon: IconQrcode, label: "QR code for print" },
+    { icon: IconMusic, label: "Spotify, Apple Music, YouTube" },
   ],
   stats: [
     { value: "40+", label: "Services recognised" },
@@ -37,32 +37,32 @@ export const linkInBioApp: AppPage = {
   ],
   features: [
     {
-      icon: AtSign,
+      icon: IconAt,
       title: "A bio page for every profile",
       body: "Your photo, a short bio, up to 30 links and icons for 12 social networks, in five layouts: Classic, Cover, Tiles, Editorial and Cards.",
     },
     {
-      icon: Music,
+      icon: IconMusic,
       title: "A smart link for every release",
       body: "One page per song, video, podcast or product, with a button for each service it is on, in six layouts from a plain list to Vinyl and Spotlight.",
     },
     {
-      icon: Link2,
+      icon: IconLink,
       title: "Paste a link, get the details",
       body: "Paste a Spotify, Apple Music, YouTube, SoundCloud or Deezer link and the title, artist and artwork fill themselves in. Links from more than 40 services, including JioSaavn, Gaana, Amazon and Flipkart, get the right name and icon.",
     },
     {
-      icon: QrCode,
+      icon: IconQrcode,
       title: "Short links and QR codes",
       body: "Every page gets a short address you can rename, such as /l/your-name, and a QR code for posters and packaging. Scans are counted as their own source.",
     },
     {
-      icon: ChartSpline,
+      icon: IconChartLine,
       title: "See what people tap",
       body: "Views, visitors and taps per button by day, with where visitors came from, their campaign, country, city, device and browser. Bots are filtered out.",
     },
     {
-      icon: Palette,
+      icon: IconPalette,
       title: "Looks like you",
       body: "Light or dark, eight accent colours, four fonts and three button shapes, with a live phone preview beside the editor.",
     },

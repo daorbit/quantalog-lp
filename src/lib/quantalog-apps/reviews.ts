@@ -1,4 +1,4 @@
-import { BarChart3, MapPin, MessageSquareReply, RefreshCw, ShieldCheck, Star } from "lucide-react";
+import { IconChartBar, IconMapPin, IconMessageReply, IconRefresh, IconShieldCheck, IconStar } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const reviewsApp: AppPage = {
@@ -18,9 +18,9 @@ export const reviewsApp: AppPage = {
     "Google reviews in your analytics workspace. Rating summary, star breakdown, latest reviews and your replies, synced from Google Business Profile.",
   keywords: ["google reviews dashboard", "google business profile reviews", "review monitoring", "rating tracker", "local SEO reviews"],
   chips: [
-    { icon: Star, label: "4.8 average rating" },
-    { icon: MessageSquareReply, label: "Owner replies included" },
-    { icon: RefreshCw, label: "Sync on demand" },
+    { icon: IconStar, label: "4.8 average rating" },
+    { icon: IconMessageReply, label: "Owner replies included" },
+    { icon: IconRefresh, label: "Sync on demand" },
   ],
   stats: [
     { value: "5", label: "Star breakdown" },
@@ -29,32 +29,32 @@ export const reviewsApp: AppPage = {
   ],
   features: [
     {
-      icon: Star,
+      icon: IconStar,
       title: "Rating at a glance",
       body: "Your average rating and a star-by-star breakdown, without opening a separate Google dashboard.",
     },
     {
-      icon: MessageSquareReply,
+      icon: IconMessageReply,
       title: "Reviews and replies",
       body: "The latest reviews, with the replies you posted from your Business Profile shown as the owner's response.",
     },
     {
-      icon: MapPin,
+      icon: IconMapPin,
       title: "Pick the location",
       body: "Quantalog lists every Business Profile location the connected Google account can see. Choose the one to sync.",
     },
     {
-      icon: RefreshCw,
+      icon: IconRefresh,
       title: "Sync when you want",
       body: "Press Sync reviews to pull the latest. Everything shown reflects the last successful sync.",
     },
     {
-      icon: ShieldCheck,
+      icon: IconShieldCheck,
       title: "Read-only on Google",
       body: "Disconnecting removes the cached reviews from Quantalog only. Nothing on your Business Profile changes.",
     },
     {
-      icon: BarChart3,
+      icon: IconChartBar,
       title: "Beside your numbers",
       body: "Reviews sit in the same workspace as your traffic, so you can see whether a bad week of reviews matched a bad week of visits.",
     },

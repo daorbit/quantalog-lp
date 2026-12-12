@@ -1,4 +1,4 @@
-import { Bot, Clock, Code2, MousePointerClick, PanelBottomOpen, Repeat } from "lucide-react";
+import { IconRobot, IconClock, IconCode, IconClick, IconLayoutBottombar, IconRepeat } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const popupsApp: AppPage = {
@@ -18,9 +18,9 @@ export const popupsApp: AppPage = {
     "Website popups and slide-ins for your lead forms. Delay, scroll and exit-intent triggers, page and device targeting, and conversion per popup. No new code.",
   keywords: ["website popup builder", "exit intent popup", "slide-in form", "lead capture popup", "popup conversion tracking"],
   chips: [
-    { icon: MousePointerClick, label: "On exit intent" },
-    { icon: PanelBottomOpen, label: "Corner slide-in" },
-    { icon: Code2, label: "No new code" },
+    { icon: IconClick, label: "On exit intent" },
+    { icon: IconLayoutBottombar, label: "Corner slide-in" },
+    { icon: IconCode, label: "No new code" },
   ],
   stats: [
     { value: "3", label: "Ways to trigger" },
@@ -29,32 +29,32 @@ export const popupsApp: AppPage = {
   ],
   features: [
     {
-      icon: Clock,
+      icon: IconClock,
       title: "Delay, scroll or exit intent",
       body: "Open after a few seconds, once a visitor reaches a scroll depth, or as the cursor heads for the tabs. On phones, exit intent opens after 20 seconds.",
     },
     {
-      icon: PanelBottomOpen,
+      icon: IconLayoutBottombar,
       title: "Popup or slide-in",
       body: "A centred popup for the big ask, a quiet corner slide-in for everything else.",
     },
     {
-      icon: MousePointerClick,
+      icon: IconClick,
       title: "The right pages",
       body: "Every page, only some, or everywhere except some. Paths like /pricing, with * as a wildcard so /blog/* covers every post.",
     },
     {
-      icon: Repeat,
+      icon: IconRepeat,
       title: "Polite by design",
       body: "Choose how many days pass before the same visitor sees it again. Anyone who submits never sees that popup again.",
     },
     {
-      icon: Bot,
+      icon: IconRobot,
       title: "Never for bots",
       body: "Popups load after the page has finished loading, skip bots, and stay off entirely with data-popups=\"off\".",
     },
     {
-      icon: Code2,
+      icon: IconCode,
       title: "Views and conversion",
       body: "Every popup shows views, submissions and conversion for the last 30 days, and none of it counts toward your event allowance.",
     },

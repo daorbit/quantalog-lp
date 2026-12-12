@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { guidePath, type Guide } from "@/lib/guides";
 
 export function GuideCard({ guide }: { guide: Guide }) {
@@ -12,7 +12,7 @@ export function GuideCard({ guide }: { guide: Guide }) {
       <span className="mt-3 block text-pretty text-[14px] leading-relaxed text-fg-muted">{guide.description}</span>
       <span className="mt-auto inline-flex items-center gap-1 pt-6 text-[15px] font-medium text-accent">
         Read the guide
-        <ArrowRight className="h-4 w-4" />
+        <IconArrowRight className="h-4 w-4" />
       </span>
     </Link>
   );

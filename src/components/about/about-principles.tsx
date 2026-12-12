@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, X } from "lucide-react";
+import { IconArrowRight, IconX } from "@tabler/icons-react";
 import { SectionHeading } from "../ui";
 import { exclusions, principles } from "./about-data";
 
@@ -17,7 +17,7 @@ export function AboutPrinciples() {
       <ul className="mt-10 grid gap-3 sm:mt-16 sm:grid-cols-2 sm:gap-4">
         {principles.map((p) => (
           <li key={p.title} className="tile tile--static flex flex-col p-6 sm:p-9">
-            <p.icon className="h-7 w-7 text-accent" strokeWidth={1.6} aria-hidden="true" />
+            <p.icon className="h-7 w-7 text-accent" stroke={1.6} aria-hidden="true" />
             <h3 className="mt-6 text-[1.25rem] font-semibold tracking-tight text-fg sm:mt-10 sm:text-[1.5rem]">
               {p.title}
             </h3>
@@ -42,7 +42,7 @@ export function AboutPrinciples() {
               className="group mt-6 inline-flex items-center gap-1 text-[15px] font-medium text-accent hover:underline hover:underline-offset-4"
             >
               See how we compare
-              <ArrowRight className="h-4 w-4" />
+              <IconArrowRight className="h-4 w-4" />
             </Link>
           </div>
 
@@ -52,7 +52,7 @@ export function AboutPrinciples() {
                 key={item}
                 className="inline-flex items-center gap-2 rounded-full bg-surface px-4 py-2 text-[14px] text-fg shadow-soft ring-1 ring-border dark:bg-bg-subtle"
               >
-                <X className="h-3.5 w-3.5 text-fg-faint" aria-hidden="true" />
+                <IconX className="h-3.5 w-3.5 text-fg-faint" aria-hidden="true" />
                 {item}
               </li>
             ))}

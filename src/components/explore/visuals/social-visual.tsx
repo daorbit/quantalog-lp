@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarClock } from "lucide-react";
+import { IconCalendarTime } from "@tabler/icons-react";
 import { useCycle } from "../../use-cycle";
 
 const posts = [
@@ -23,7 +23,7 @@ export function SocialVisual() {
         >
           <p className="flex items-center justify-between text-[12px]">
             <span className="flex items-center gap-1.5 font-medium text-fg-muted">
-              <CalendarClock className="h-3.5 w-3.5" />
+              <IconCalendarTime className="h-3.5 w-3.5" />
               {post.when}
             </span>
             <span className={`font-semibold ${i === index ? "text-accent" : "text-fg-faint"}`}>

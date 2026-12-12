@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Check, Copy, TriangleAlert } from "lucide-react";
+import { IconCheck, IconCopy, IconAlertTriangle } from "@tabler/icons-react";
 import { OrbitMarkdown } from "./orbit-markdown";
 import type { OrbitMessage } from "./use-orbit-chat";
 
@@ -23,7 +23,7 @@ function CopyButton({ text }: { text: string }) {
       }}
       aria-label={copied ? "Copied" : "Copy answer"}
     >
-      {copied ? <Check size={13} aria-hidden="true" /> : <Copy size={13} aria-hidden="true" />}
+      {copied ? <IconCheck size={13} aria-hidden="true" /> : <IconCopy size={13} aria-hidden="true" />}
       {copied ? "Copied" : "Copy"}
     </button>
   );
@@ -43,7 +43,7 @@ export function OrbitMessageRow({ message }: { message: OrbitMessage }) {
   return (
     <div className="orbit-answer flex items-start gap-[7px]">
       {message.failed && (
-        <TriangleAlert className="mt-[3px] h-3.5 w-3.5 shrink-0 text-amber-500" aria-hidden="true" />
+        <IconAlertTriangle className="mt-[3px] h-3.5 w-3.5 shrink-0 text-amber-500" aria-hidden="true" />
       )}
       <div className="min-w-0">
         {message.failed ? (

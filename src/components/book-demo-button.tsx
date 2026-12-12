@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useState } from "react";
-import { CalendarDays } from "lucide-react";
+import { IconCalendarMonth } from "@tabler/icons-react";
 import { site } from "@/lib/site";
 import { Button } from "./ui";
 import { DemoBookingDialog } from "./demo-booking-dialog";
@@ -34,7 +34,7 @@ export function BookDemoButton({
         trackProps={{ location }}
         onClick={openDialog}
       >
-        <CalendarDays className="h-4 w-4" aria-hidden="true" />
+        <IconCalendarMonth className="h-4 w-4" aria-hidden="true" />
         Book a demo
       </Button>
       <DemoBookingDialog src={site.demoCall} open={open} onClose={close} />

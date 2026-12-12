@@ -1,6 +1,6 @@
 "use client";
 
-import { Plus } from "lucide-react";
+import { IconPlus } from "@tabler/icons-react";
 import { ActionButton } from "../action-button";
 import type { InvoiceItem } from "@/lib/gst-invoice/types";
 import { ItemFields } from "./item-fields";
@@ -37,7 +37,7 @@ export function ItemsSection({
         ))}
       </ul>
       <ActionButton variant="secondary" className="mt-2" onClick={onAdd}>
-        <Plus className="h-4 w-4" aria-hidden="true" />
+        <IconPlus className="h-4 w-4" aria-hidden="true" />
         Add an item
       </ActionButton>
     </section>

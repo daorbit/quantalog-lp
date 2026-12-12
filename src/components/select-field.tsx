@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
-import { Check, ChevronDown } from "lucide-react";
+import { IconCheck, IconChevronDown } from "@tabler/icons-react";
 
 export function SelectField({
   name,
@@ -87,7 +87,7 @@ export function SelectField({
         className="q-input q-select-trigger"
       >
         <span className="truncate">{selected?.label}</span>
-        <ChevronDown
+        <IconChevronDown
           className={`h-4 w-4 shrink-0 text-fg-faint transition-transform duration-200 ${
             open ? "rotate-180" : ""
           }`}
@@ -119,7 +119,7 @@ export function SelectField({
                 >
                   {o.label}
                   {isSelected && (
-                    <Check className="h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
+                    <IconCheck className="h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
                   )}
                 </button>
               </li>

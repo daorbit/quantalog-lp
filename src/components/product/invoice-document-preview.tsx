@@ -1,4 +1,4 @@
-import { Eye, Mail, QrCode } from "lucide-react";
+import { IconEye, IconMail, IconQrcode } from "@tabler/icons-react";
 
 const items = [
   { name: "Website redesign, 5 pages", code: "998314", qty: "1", rate: "40,000", amount: "40,000" },
@@ -20,11 +20,11 @@ export function InvoiceDocumentPreview() {
         <p className="text-[15px] font-semibold tracking-tight text-fg">INV-0042 · Acme Retail</p>
         <p className="flex items-center gap-4 text-[12px] text-fg-faint">
           <span className="inline-flex items-center gap-1.5">
-            <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+            <IconMail className="h-3.5 w-3.5" aria-hidden="true" />
             Emailed with PDF
           </span>
           <span className="inline-flex items-center gap-1.5">
-            <Eye className="h-3.5 w-3.5" aria-hidden="true" />
+            <IconEye className="h-3.5 w-3.5" aria-hidden="true" />
             Viewed 3 times
           </span>
         </p>
@@ -103,7 +103,7 @@ export function InvoiceDocumentPreview() {
             <p className="text-[12px] font-medium text-fg-faint">Scan to pay</p>
             <div className="mt-3 flex items-center gap-4">
               <span className="flex h-20 w-20 shrink-0 items-center justify-center rounded-xl ring-1 ring-border">
-                <QrCode className="h-14 w-14 text-fg" strokeWidth={1.25} aria-hidden="true" />
+                <IconQrcode className="h-14 w-14 text-fg" stroke={1.25} aria-hidden="true" />
               </span>
               <p className="text-[13px] leading-relaxed text-fg-muted">
                 Any UPI app, for the exact amount, with INV-0042 as the note.

@@ -1,4 +1,4 @@
-import { FileUp, ListChecks, Mail, Send, ShieldCheck, Users } from "lucide-react";
+import { IconFileUpload, IconListCheck, IconMail, IconSend, IconShieldCheck, IconUsers } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const campaignsApp: AppPage = {
@@ -18,9 +18,9 @@ export const campaignsApp: AppPage = {
     "Email campaigns for your leads: send to form respondents or an imported list through Resend, Brevo or your own SMTP, with unsubscribe links and a send report.",
   keywords: ["email campaigns", "email marketing for leads", "newsletter tool", "resend campaigns", "lead nurturing email"],
   chips: [
-    { icon: Users, label: "Form leads" },
-    { icon: FileUp, label: "CSV import" },
-    { icon: Mail, label: "Your own provider" },
+    { icon: IconUsers, label: "Form leads" },
+    { icon: IconFileUpload, label: "CSV import" },
+    { icon: IconMail, label: "Your own provider" },
   ],
   stats: [
     { value: "3", label: "Email providers" },
@@ -29,32 +29,32 @@ export const campaignsApp: AppPage = {
   ],
   features: [
     {
-      icon: Users,
+      icon: IconUsers,
       title: "Start from your forms",
       body: "Pick any form that collects an email address. Everyone who answered is ready to email, without an export.",
     },
     {
-      icon: FileUp,
+      icon: IconFileUpload,
       title: "Bring your own list",
       body: "Paste contacts or upload a CSV. Addresses that appear twice are only emailed once.",
     },
     {
-      icon: Send,
+      icon: IconSend,
       title: "Sent from your provider",
       body: "Emails go through the Resend, Brevo or SMTP account you activated in Apps, so replies reach you.",
     },
     {
-      icon: ShieldCheck,
+      icon: IconShieldCheck,
       title: "Unsubscribes handled",
       body: "Every email has an unsubscribe link. Anyone who uses it is left out of your future campaigns.",
     },
     {
-      icon: ListChecks,
+      icon: IconListCheck,
       title: "A clear report",
       body: "See how many emails went out, which failed and why, and how many people unsubscribed.",
     },
     {
-      icon: Mail,
+      icon: IconMail,
       title: "Designed, or your own HTML",
       body: "Start from a template and drag sections into place, or paste your own HTML. Preview on desktop and phone, and send yourself a test.",
     },

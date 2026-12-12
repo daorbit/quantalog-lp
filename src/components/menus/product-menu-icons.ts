@@ -1,14 +1,4 @@
-import {
-  BookOpen,
-  Info,
-  MessageCircle,
-  MonitorPlay,
-  Newspaper,
-  Scale,
-  Tag,
-  UserPlus,
-  type LucideIcon,
-} from "lucide-react";
+import { IconBook, IconInfoCircle, IconMessageCircle, IconMovie, IconNews, IconScale, IconTag, IconUserPlus, type TablerIcon } from "@tabler/icons-react";
 import type { AppMarkSpec } from "../apps-carousel/app-marks";
 
 export const PRODUCT_MARKS: Record<string, AppMarkSpec> = {
@@ -24,13 +14,13 @@ export const PRODUCT_MARKS: Record<string, AppMarkSpec> = {
   "/platform-api": { kind: "product", file: "quantalog-platform-api.svg" },
 };
 
-export const MENU_LINK_ICONS: Record<string, LucideIcon> = {
-  "Start free": UserPlus,
-  "Try the live demo": MonitorPlay,
-  Pricing: Tag,
-  "Talk to us": MessageCircle,
-  Documentation: BookOpen,
-  Blog: Newspaper,
-  Comparisons: Scale,
-  About: Info,
+export const MENU_LINK_ICONS: Record<string, TablerIcon> = {
+  "Start free": IconUserPlus,
+  "Try the live demo": IconMovie,
+  Pricing: IconTag,
+  "Talk to us": IconMessageCircle,
+  Documentation: IconBook,
+  Blog: IconNews,
+  Comparisons: IconScale,
+  About: IconInfoCircle,
 };

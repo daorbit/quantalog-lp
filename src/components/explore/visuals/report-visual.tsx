@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, Paperclip } from "lucide-react";
+import { IconMail, IconPaperclip } from "@tabler/icons-react";
 import { useCycle } from "../../use-cycle";
 import { VisualPill } from "./visual-pill";
 
@@ -20,7 +20,7 @@ export function ReportVisual() {
       <VisualPill swapKey={schedules[index]}>{schedules[index]}</VisualPill>
       <div className="w-full rounded-2xl bg-surface p-4 text-left shadow-soft ring-1 ring-border dark:bg-bg-subtle">
         <p className="flex items-center gap-2 text-[13px] font-semibold text-fg">
-          <Mail className="h-4 w-4 text-accent" />
+          <IconMail className="h-4 w-4 text-accent" />
           Weekly report · acme.com
         </p>
         <ul className="stagger-in mt-3 space-y-2" data-active={inView || undefined}>
@@ -35,7 +35,7 @@ export function ReportVisual() {
           ))}
         </ul>
         <p className="mt-3 flex items-center gap-1.5 border-t border-border pt-3 text-[12px] text-fg-faint">
-          <Paperclip className="h-3.5 w-3.5" />
+          <IconPaperclip className="h-3.5 w-3.5" />
           report.xlsx attached · 6 recipients
         </p>
       </div>

@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { Button } from "@/components/ui";
 import { ProviderSignup } from "@/components/provider-signup";
 import { site } from "@/lib/site";
@@ -22,7 +22,7 @@ export function PostCta() {
           trackProps={{ location: "blog_post" }}
         >
           Start free
-          <ArrowRight className="h-4 w-4" />
+          <IconArrowRight className="h-4 w-4" />
         </Button>
         <Button href="/plans" variant="secondary" size="lg">
           View plans

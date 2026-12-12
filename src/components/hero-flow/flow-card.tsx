@@ -1,14 +1,14 @@
-import { Activity, Code2, Mail, MessagesSquare, Search, ShieldCheck } from "lucide-react";
+import { IconActivity, IconCode, IconMail, IconMessages, IconSearch, IconShieldCheck } from "@tabler/icons-react";
 import { CountValue, LiveValue, OrbitNotes } from "./flow-live";
 import type { FlowCardData, FlowRow } from "./flow-data";
 
 const ICONS = {
-  code: Code2,
-  shield: ShieldCheck,
-  search: Search,
-  mail: Mail,
-  activity: Activity,
-  orbit: MessagesSquare,
+  code: IconCode,
+  shield: IconShieldCheck,
+  search: IconSearch,
+  mail: IconMail,
+  activity: IconActivity,
+  orbit: IconMessages,
 };
 
 const ORDER = ["o0", "o1", "o2", "o3", "o4", "o5"] as const;

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ArrowUp } from "lucide-react";
+import { IconArrowUp } from "@tabler/icons-react";
 import { SummariseWith } from "./orbit/summarise-with";
 import { useActiveHeading } from "./use-active-heading";
 
@@ -54,7 +54,7 @@ export function DocsToc() {
           className="docs-toc-action"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
         >
-          <ArrowUp aria-hidden="true" />
+          <IconArrowUp aria-hidden="true" />
           Back to top
         </button>
       </div>

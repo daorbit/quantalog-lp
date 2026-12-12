@@ -9,19 +9,19 @@ export const faqCategories: FaqCategory[] = [
     items: [
       {
         q: "Can I try it without signing up?",
-        a: "Yes. The login page has a live demo that opens a fully populated workspace in one click — a month of sample traffic, a complete SEO audit with history, and every screen in the product. It is read-only, the data is generated in your browser, and no account or card is involved.",
+        a: "Yes. The login page has a live demo. One click opens a workspace filled with a month of sample traffic, a full SEO audit with its history, and every screen in the product. It's read-only, the sample data is made in your browser, and you don't need an account or a card.",
       },
       {
         q: "Will it work with my React, Next.js or Vue app?",
-        a: "Yes. The tracker patches history.pushState and listens for popstate, so client-side route changes are reported as pageviews with no extra code. Drop the script in your root layout and you are done.",
+        a: "Yes. The tracker listens for client-side route changes (history.pushState and popstate) and records each one as a pageview. Add the script to your root layout and you're done.",
       },
       {
         q: "Does the script slow my site down?",
-        a: "It is under 5 KB gzipped, loads with the async attribute, and sends events with navigator.sendBeacon, so it never blocks rendering or delays navigation.",
+        a: "The script is about 8 KB gzipped and loads with async. It sends events with navigator.sendBeacon, so it doesn't block rendering or slow down navigation.",
       },
       {
         q: "Is there a referral program?",
-        a: "Yes, on every plan including Free. Your personal invite link is under Billing, on the Refer & earn tab. When someone creates an account through it, you get a single-use discount coupon for your next plan or add-on purchase, tied to your account. The current discount and how long the coupon stays valid are shown on that tab.",
+        a: "Yes, on every plan, Free included. Your invite link is under Billing, on the Refer & earn tab. When someone signs up through it, a single-use discount coupon for your next plan or add-on appears in your account. The tab shows the current discount and how long the coupon lasts.",
       },
     ],
   },
@@ -31,11 +31,11 @@ export const faqCategories: FaqCategory[] = [
     items: [
       {
         q: "Do I need a cookie consent banner?",
-        a: "No. Quantalog sets no cookies and writes nothing to localStorage. A visitor is a salted hash of IP, user agent and site key that rotates every week, so the same person is not re-identifiable the following week or across any other site. Nothing persistent is stored on the device and no IP address is kept.",
+        a: "Not for Quantalog. It sets no cookies and writes nothing to localStorage. Each visitor is counted as a salted hash of their IP address, browser and your site key, and the salt changes every week, so nobody can be followed from one week to the next or from one site to another. The IP address itself is never stored.",
       },
       {
         q: "How is this different from Google Analytics?",
-        a: "It answers fewer questions, on purpose, and it answers them immediately. There is no sampling, no 24-hour processing delay, no consent banner and no data sent to an ad network. The whole dashboard is one screen instead of a reporting suite.",
+        a: "Quantalog shows complete, unsampled numbers as visits happen, while GA4 can take up to a day to process data. It sets no cookies, so you don't need a consent banner, and your data never goes to an ad network. It also has fewer reports than GA4, which is why most of what you need fits on one screen.",
       },
     ],
   },
@@ -45,15 +45,15 @@ export const faqCategories: FaqCategory[] = [
     items: [
       {
         q: "What do the SEO audits actually check?",
-        a: "A page you already track is fetched the way a crawler reads it and run through Google Lighthouse. You get the four Lighthouse scores, meta tags measured against the lengths search results display, heading structure and readability, images missing alt text, structured data validated against schema.org, every link followed and checked for broken targets and redirect chains, and Core Web Vitals for mobile and desktop. A site crawl covers the problems a single page cannot show, and every run is kept so you can prove a fix moved the number.",
+        a: "Quantalog fetches a page you track the way a search crawler does and runs Google Lighthouse on it. You get the four Lighthouse scores, titles and descriptions checked against the length Google shows, heading structure and readability, images without alt text, structured data checked against schema.org, every link followed to find broken ones and redirect chains, and Core Web Vitals for mobile and desktop. A site crawl finds problems that only show up across pages. Every run is saved, so you can show that a fix moved the score.",
       },
       {
         q: "Can I send an SEO report to a client?",
-        a: "Yes, two ways. Publish it at a link anyone can open — you choose section by section what is visible, and anything switched off is stripped on the server rather than hidden — or export the report as a print-ready page and save it as a PDF. Sharing is per report, so publishing one audit never exposes the rest of the site's history.",
+        a: "Yes, in two ways. Publish it at a link anyone can open and choose which sections to show. Anything you switch off is removed on the server, so it never reaches the page. Or export a print-ready page and save it as a PDF. Each report is shared on its own, so publishing one audit doesn't reveal the site's other audits.",
       },
       {
         q: "Can Quantalog post to LinkedIn for me?",
-        a: "Yes. Connect your LinkedIn account once, then write a post in the dashboard — or describe it to Orbit in a sentence and let it draft the words and work out the timing. Schedule it for a moment or on a repeating slot, and Quantalog publishes it unattended. Nothing goes out without you confirming it first, and every send is kept with a link to the post so you can see exactly what was published.",
+        a: "Yes. Connect your LinkedIn account once. Then write a post in the dashboard, or describe it to Orbit in a sentence and let it draft the text and suggest a time. Schedule it once or on a repeating slot, and Quantalog publishes it for you. Nothing goes out until you confirm it, and every post is logged with a link to what was published.",
       },
     ],
   },
@@ -63,11 +63,11 @@ export const faqCategories: FaqCategory[] = [
     items: [
       {
         q: "What exactly is the Platform API for?",
-        a: "It is for companies whose customers each have their own site — app builders, hosting platforms, agencies. With one API key you create a project per end-user, register their sites, inject the tracker automatically, and read their stats back to render inside your own product.",
+        a: "It's for companies whose customers each run their own site, such as app builders, hosting platforms and agencies. With one API key you create a project for each customer, register their sites, add the tracker automatically, and read their stats back to show inside your own product.",
       },
       {
         q: "Can I share a dashboard with a client?",
-        a: "Yes. Any workspace can be published as a read-only page at a link that works without an account — useful for clients, an office screen, or open stats. You choose which of the fourteen panels are visible, and anything switched off is never sent to that page at all. Your site keys, settings, team and raw events are never shared. If a link reaches the wrong person, replacing it revokes the old one immediately.",
+        a: "Yes. Turn on the Public Dashboard app and your workspace gets a read-only page that opens without an account, for a client, an office screen or public stats. You pick which of the fourteen panels to show, and the rest is never sent to that page. Site keys, settings, team members and raw events stay private. If a link reaches the wrong person, replace it and the old one stops working straight away.",
       },
     ],
   },

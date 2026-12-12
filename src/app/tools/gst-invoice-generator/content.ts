@@ -1,4 +1,4 @@
-import { ArrowLeftRight, Building2, Calculator } from "lucide-react";
+import { IconArrowsLeftRight, IconBuilding, IconCalculator } from "@tabler/icons-react";
 import type { ProductFeature } from "@/components/product/product-feature-grid";
 import type { Faq } from "@/lib/faqs";
 import { seoKeywords } from "@/lib/seo-keywords";
@@ -32,17 +32,17 @@ export const STEPS = [
 
 export const TAX_SPLIT: ProductFeature[] = [
   {
-    icon: Building2,
+    icon: IconBuilding,
     title: "Same state: CGST and SGST",
     body: "When you and your customer are in the same state, the GST is split in half between the centre and the state. 18% becomes 9% CGST and 9% SGST.",
   },
   {
-    icon: ArrowLeftRight,
+    icon: IconArrowsLeftRight,
     title: "Different states: IGST",
     body: "When the place of supply is in another state, the whole rate is charged as IGST. 18% stays 18%, on one line.",
   },
   {
-    icon: Calculator,
+    icon: IconCalculator,
     title: "Rates that already include GST",
     body: "If your price already has GST in it, turn on Rates include GST. ₹1,180 at 18% becomes ₹1,000 taxable value and ₹180 GST.",
   },

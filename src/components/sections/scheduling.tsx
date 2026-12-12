@@ -1,24 +1,24 @@
-import { CalendarClock, Images, MessageSquareText, Repeat2 } from "lucide-react";
+import { IconCalendarTime, IconPhoto, IconMessage, IconRepeat } from "@tabler/icons-react";
 import { SectionHeading, GlowCard } from "../ui";
 
 const points = [
   {
-    icon: MessageSquareText,
+    icon: IconMessage,
     title: "Tell Orbit what to post",
     body: "“Announce our new feature next Tuesday morning.” Orbit writes the post, asks for whatever it still needs — the timing, an image — and fills the form for you to check. Nothing publishes until you say so.",
   },
   {
-    icon: CalendarClock,
+    icon: IconCalendarTime,
     title: "Pick the moment, once",
     body: "A one-off goes out at a date and time you choose, in your own timezone. The queue and the calendar both show what is coming, and a post can be moved, paused or rewritten right up until it sends.",
   },
   {
-    icon: Repeat2,
+    icon: IconRepeat,
     title: "Or set a cadence",
     body: "Daily, weekly or monthly, at the hour you pick. A recurring slot survives a daylight saving change — nine in the morning stays nine in the morning — and every run is recorded whether it worked or not.",
   },
   {
-    icon: Images,
+    icon: IconPhoto,
     title: "Single image or a set",
     body: "Attach one picture, or up to ten as a multi-image post. Reorder them before they go, and see exactly which ones LinkedIn shows without a click.",
   },

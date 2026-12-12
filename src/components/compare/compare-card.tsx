@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { VerdictBar } from "../charts";
 import type { Comparison } from "@/lib/comparisons";
 import { site } from "@/lib/site";
@@ -35,7 +35,7 @@ export function CompareCard({ comparison: c }: { comparison: Comparison }) {
 
       <span className="mt-auto inline-flex items-center gap-1 pt-7 text-[15px] font-medium text-accent">
         Read the comparison
-        <ArrowRight className="h-4 w-4" />
+        <IconArrowRight className="h-4 w-4" />
       </span>
     </Link>
   );

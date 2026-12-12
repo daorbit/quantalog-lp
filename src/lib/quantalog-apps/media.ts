@@ -1,4 +1,4 @@
-import { CheckSquare, Eye, Filter, FolderOpen, Search, Upload } from "lucide-react";
+import { IconSquareCheck, IconEye, IconFilter, IconFolderOpen, IconSearch, IconUpload } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const mediaApp: AppPage = {
@@ -18,9 +18,9 @@ export const mediaApp: AppPage = {
     "A media library for your workspace. Upload by drag and drop, search and filter, preview inline, and reuse files across posts, forms and branding.",
   keywords: ["media library", "file manager", "image library for marketing", "asset library", "upload manager"],
   chips: [
-    { icon: Upload, label: "Drop files anywhere" },
-    { icon: Filter, label: "Images, Video, Files" },
-    { icon: Eye, label: "Preview inline" },
+    { icon: IconUpload, label: "Drop files anywhere" },
+    { icon: IconFilter, label: "Images, Video, Files" },
+    { icon: IconEye, label: "Preview inline" },
   ],
   stats: [
     { value: "25", unit: "MB", label: "Per file" },
@@ -29,32 +29,32 @@ export const mediaApp: AppPage = {
   ],
   features: [
     {
-      icon: Upload,
+      icon: IconUpload,
       title: "Drag and drop",
       body: "Drop a file anywhere on the page or use Upload. A tray shows each file as uploading, done or failed.",
     },
     {
-      icon: Search,
+      icon: IconSearch,
       title: "Search by name",
       body: "Find a file by its name in a library of hundreds.",
     },
     {
-      icon: Filter,
+      icon: IconFilter,
       title: "Filter by kind",
       body: "All, Images, Video or Files, so you only see what you're looking for.",
     },
     {
-      icon: Eye,
+      icon: IconEye,
       title: "Preview inline",
       body: "Images, video, PDFs, common Office documents and small text files open right in the library. Rename or delete from there.",
     },
     {
-      icon: CheckSquare,
+      icon: IconSquareCheck,
       title: "Select many",
       body: "Tick several files and delete them at once when a campaign is over.",
     },
     {
-      icon: FolderOpen,
+      icon: IconFolderOpen,
       title: "Shared everywhere",
       body: "Posts, forms and branding pick from the same library, so the logo you uploaded once is there every time.",
     },

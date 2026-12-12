@@ -1,4 +1,4 @@
-import { Eye, EyeOff, FileSearch, KeyRound, Link2, RefreshCw } from "lucide-react";
+import { IconEye, IconEyeOff, IconFileSearch, IconKey, IconLink, IconRefresh } from "@tabler/icons-react";
 import type { AppPage } from "./types";
 
 export const seoReportsApp: AppPage = {
@@ -18,9 +18,9 @@ export const seoReportsApp: AppPage = {
     "Shareable SEO audit reports. One read-only link per audited page, always showing the newest result, with server-side control over what readers see.",
   keywords: ["shareable SEO report", "client SEO report link", "white label SEO audit", "SEO audit sharing", "read-only SEO report"],
   chips: [
-    { icon: Link2, label: "One link per page" },
-    { icon: RefreshCw, label: "Always the newest run" },
-    { icon: EyeOff, label: "You choose what's shown" },
+    { icon: IconLink, label: "One link per page" },
+    { icon: IconRefresh, label: "Always the newest run" },
+    { icon: IconEyeOff, label: "You choose what's shown" },
   ],
   stats: [
     { value: "1", label: "Link per audited page" },
@@ -29,32 +29,32 @@ export const seoReportsApp: AppPage = {
   ],
   features: [
     {
-      icon: Link2,
+      icon: IconLink,
       title: "A link per page",
       body: "Every audited page has its own link, so sharing one never exposes the rest of the site's history.",
     },
     {
-      icon: RefreshCw,
+      icon: IconRefresh,
       title: "Same link, newest result",
       body: "Run the audit again and the link stays the same, showing the latest result. Send it once, it stays current.",
     },
     {
-      icon: EyeOff,
+      icon: IconEyeOff,
       title: "You choose what readers see",
       body: "Score, issues, technical checks and performance are on by default. Meta tags, content, links, structured data and AI search start off.",
     },
     {
-      icon: FileSearch,
+      icon: IconFileSearch,
       title: "Removed on the server",
       body: "Anything you switch off never reaches the reader, not even in the page source.",
     },
     {
-      icon: Eye,
+      icon: IconEye,
       title: "See it was read",
       body: "Each page shows how often its link was opened.",
     },
     {
-      icon: KeyRound,
+      icon: IconKey,
       title: "Replace a link",
       body: "If a link reached the wrong person, Replace link makes the old address stop working at once.",
     },

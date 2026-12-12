@@ -15,7 +15,7 @@ export function HowItWorks() {
               Roughly two minutes.
             </>
           }
-          body="No SDK to install, no build step to change, no cookie policy to rewrite. Single-page apps report route changes on their own."
+          body="Paste one script tag and your first visit appears on the live view. Single-page apps report route changes on their own."
           centered
         />
 

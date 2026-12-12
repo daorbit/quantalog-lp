@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { IconArrowRight } from "@tabler/icons-react";
 import { Button, Eyebrow } from "../ui";
 import { ProviderSignup } from "../provider-signup";
 import { BookDemoButton } from "../book-demo-button";
@@ -25,7 +25,7 @@ export function WhyHero() {
           trackProps={{ location: "why_hero" }}
         >
           Start free
-          <ArrowRight className="h-4 w-4" />
+          <IconArrowRight className="h-4 w-4" />
         </Button>
       </div>
       <ProviderSignup location="why_hero" className="mt-6" />

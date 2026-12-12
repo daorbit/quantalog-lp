@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Check, Minus } from "lucide-react";
+import { IconCheck, IconMinus } from "@tabler/icons-react";
 import { PlanIcon, PLAN_ACCENTS, PLAN_GRADIENTS, PLAN_ON_ACCENT } from "./plan-icons";
 import { PlanCard } from "./plan-card";
 import { usePlans } from "./plans-provider";
@@ -55,12 +55,12 @@ function Cell({ value }: { value: string | boolean }) {
   }
   return value ? (
     <>
-      <Check className="mx-auto h-4 w-4 text-accent" strokeWidth={3} aria-hidden="true" />
+      <IconCheck className="mx-auto h-4 w-4 text-accent" stroke={3} aria-hidden="true" />
       <span className="sr-only">Included</span>
     </>
   ) : (
     <>
-      <Minus className="mx-auto h-4 w-4 text-fg-faint/50" strokeWidth={2.5} aria-hidden="true" />
+      <IconMinus className="mx-auto h-4 w-4 text-fg-faint/50" stroke={2.5} aria-hidden="true" />
       <span className="sr-only">Not included</span>
     </>
   );
