@@ -39,6 +39,30 @@ function Body() {
         countries and devices — is sent with the question, so &quot;why is
         traffic down?&quot; gets an answer rather than a link.
       </P>
+      <P>
+        If the workspace has Google Analytics connected, the summary also carries
+        GA4&apos;s own numbers for the dates in your question (&quot;last month&quot;,
+        &quot;the last 28 days&quot;; otherwise the last 7 days): users, sessions,
+        views, engagement rate and key events against the period before, plus
+        channels, source / medium, top pages, landing pages, countries, devices and
+        key events by name. Ask &quot;which GA4 sources brought the most key events
+        last month?&quot; and Orbit answers from your property.
+      </P>
+      <P>
+        With Search Console connected, it also gets Google Search clicks,
+        impressions, CTR and average position against the period before, with your
+        top search queries and pages. Search Console only offers set ranges, so
+        Orbit uses the one closest to your dates (7, 28 or 90 days and so on).
+      </P>
+      <P>
+        When a question is about money (revenue, sales, payments, customers,
+        invoices), Orbit also gets your leads, customers and revenue for those
+        dates, by channel, landing page and campaign. Revenue counts paid form
+        payments, plus paid invoices when Invoicing is on, credited to where each
+        lead first came from. So &quot;which channel brought the most revenue last
+        month, and how many GA4 sessions did it take?&quot; gets one answer from all
+        three.
+      </P>
       <Ul>
         <Li>
           Only that summary. Individual visitors, sessions and raw events are
