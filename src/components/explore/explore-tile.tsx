@@ -12,7 +12,7 @@ function TileLink({
   primary?: boolean;
   topic: string;
 }) {
-  const cls = `inline-flex h-10 items-center rounded-full px-5 text-[14px] font-semibold transition-colors duration-200 ${
+  const cls = `inline-flex h-10 items-center rounded-[10px] px-5 text-[14px] font-semibold transition-colors duration-200 ${
     primary ? "bg-cta text-cta-fg hover:bg-cta-hover" : "text-fg ring-1 ring-inset ring-border-strong hover:bg-surface"
   }`;
   const content = (

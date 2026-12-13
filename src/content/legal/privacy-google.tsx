@@ -211,17 +211,9 @@ export function GoogleDataSection() {
           email to a GA4 property as a Viewer. We read reports for the one property you connect and
           never change it. We store its id and name and cached reports, which expire automatically.
         </Li>
-        <Li>
-          <b>Google Business Profile</b> (<Code>business.manage</Code>) — we read your locations and
-          reviews to show them in the dashboard. We store the connected email address, encrypted
-          tokens, each location&apos;s name, address and rating summary, and its reviews as Google
-          returns them, including the reviewer&apos;s public name and photo, the rating, the text and
-          any reply. We do not post replies or change your profile.
-        </Li>
       </Ul>
       <P>
-        Disconnecting Business Profile in {site.name} revokes the token with Google and deletes the
-        tokens and all the data listed for it. Disconnecting Search Console or Google Analytics
+        Disconnecting Search Console or Google Analytics
         deletes all the data listed for that service; remove the service account email in Google to
         take away its access as well.
       </P>

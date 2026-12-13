@@ -83,9 +83,7 @@ export default function GuidesIndexPage() {
         ))}
       </section>
 
-      <section>
-        <Cta location="guides_cta" />
-      </section>
+      <Cta location="guides_cta" />
     </>
   );
 }

@@ -1,12 +1,19 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import { faqCategories } from "@/lib/faqs";
 import { FaqItem } from "./faq-item";
+import { useFaqHash } from "./use-faq-hash";
 
 export function FaqBrowser({ intro }: { intro: React.ReactNode }) {
   const [active, setActive] = useState(faqCategories[0].id);
   const [open, setOpen] = useState<string | null>(`${faqCategories[0].id}-0`);
+
+  const openFromHash = useCallback((category: string, key: string) => {
+    setActive(category);
+    setOpen(key);
+  }, []);
+  useFaqHash(openFromHash);
 
   const selectCategory = (id: string) => {
     setActive(id);

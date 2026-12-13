@@ -22,9 +22,12 @@ export function TileSection({ id, eyebrow, title, body, items, children }: Props
         <SectionHeading eyebrow={eyebrow} title={title} body={body} centered />
       </div>
 
-      <div className="mt-10 grid gap-3 px-3 sm:mt-16 sm:px-4 lg:grid-cols-2">
+      <div className="scrollbar-hidden relative mt-10 flex snap-x snap-mandatory scroll-px-3 gap-3 overflow-x-auto px-3 sm:mt-16 sm:scroll-px-4 sm:px-4 lg:grid lg:grid-cols-2 lg:overflow-visible">
         {items.map((item, i) => (
-          <div key={item.label} className={odd && i === items.length - 1 ? loneClass : undefined}>
+          <div
+            key={item.label}
+            className={`w-[86%] shrink-0 snap-start sm:w-[70%] lg:w-auto ${odd && i === items.length - 1 ? loneClass : ""}`}
+          >
             <ExploreTile item={item} />
           </div>
         ))}

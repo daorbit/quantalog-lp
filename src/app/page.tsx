@@ -113,7 +113,9 @@ export default function HomePage() {
     <>
       <JsonLd data={jsonLd} />
       <Hero />
-      <Countries />
+      <div className="hidden md:block">
+        <Countries />
+      </div>
       <ConsentGap />
       <Logos />
       <Explore />
@@ -125,11 +127,11 @@ export default function HomePage() {
       <Invoicing />
       <HowItWorks />
       <CompareGa4 />
-      <Referrals />
+      <div className="hidden md:block">
+        <Referrals />
+      </div>
       <Faq />
-      <section>
-        <Cta />
-      </section>
+      <Cta />
       <PageDate published={PUBLISHED} modified={MODIFIED} />
     </>
   );

@@ -99,9 +99,7 @@ export default function ComparisonsIndexPage() {
         <Compare showLinks={false} />
       </div>
 
-      <section>
-        <Cta />
-      </section>
+      <Cta />
     </>
   );
 }

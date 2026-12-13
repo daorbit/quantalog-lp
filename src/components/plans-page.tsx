@@ -117,7 +117,7 @@ export function PlansPage() {
               <div className="skeleton mt-3 h-3.5 w-full rounded" />
               <div className="skeleton mt-1.5 h-3.5 w-2/3 rounded" />
               <div className="skeleton mt-6 h-11 w-32 rounded-lg" />
-              <div className="skeleton mt-7 h-10 w-full rounded-full" />
+              <div className="skeleton mt-7 h-10 w-full rounded-[10px]" />
               <div className="skeleton mt-6 h-4 w-40 rounded" />
               <div className="mt-5 space-y-2.5 border-t border-border pt-5">
                 {[0, 1, 2, 3, 4, 5].map((r) => (

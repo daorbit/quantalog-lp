@@ -54,7 +54,6 @@ import { aiAssistants } from "@/content/docs/ai-assistants";
 import { segmentsMarkers } from "@/content/docs/segments-markers";
 import { branding } from "@/content/docs/branding";
 import { mediaLibrary } from "@/content/docs/media-library";
-import { reviews } from "@/content/docs/reviews";
 import { workspaceMembers } from "@/content/docs/workspace-members";
 
 export type DocCategory = "Getting started" | "Tracking" | "Workspace" | "Platform API";
@@ -126,7 +125,6 @@ const DOCS: Doc[] = [
   workspaceMembers,
   branding,
   mediaLibrary,
-  reviews,
   platformApi,
   apiReference,
   privacy,

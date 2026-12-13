@@ -16,6 +16,7 @@ import { HeaderThemeToggle } from "./header-theme-toggle";
 import { useActiveLanguage } from "./use-active-language";
 import { useAtTop } from "./use-at-top";
 import { nav, site } from "@/lib/site";
+import { isActivePath } from "@/lib/active-path";
 import { track } from "@/lib/track";
 
 type MobilePanel = "menu" | "language" | null;
@@ -27,7 +28,7 @@ export function Header({ menus = {} }: { menus?: Partial<Record<string, ReactNod
   const activeLanguage = useActiveLanguage();
   const pathname = usePathname();
   const isDocs = pathname === "/docs" || pathname.startsWith("/docs/");
-  const atTop = useAtTop();
+  const { atTop, sentinel } = useAtTop();
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -47,7 +48,8 @@ export function Header({ menus = {} }: { menus?: Partial<Record<string, ReactNod
   }, [pathname]);
 
   return (
-
+    <>
+    <div ref={sentinel} className="site-header-sentinel" aria-hidden="true" />
     <header
       className="site-header sticky top-0 z-50"
       data-docs={isDocs || undefined}
@@ -72,14 +74,17 @@ export function Header({ menus = {} }: { menus?: Partial<Record<string, ReactNod
           </MegaMenu>
 
           {nav.map((item) => menus[item.href] ? (
-            <MegaMenu key={item.href} label={item.label} href={item.href}>
+            <MegaMenu key={item.href} label={item.label} href={item.href} active={isActivePath(pathname, item.href)}>
               {menus[item.href]}
             </MegaMenu>
           ) : (
             <Link
               key={item.href}
               href={item.href}
-              className="whitespace-nowrap px-3.5 py-1.5 text-[12px] text-fg transition-colors duration-200 hover:text-fg-muted"
+              aria-current={isActivePath(pathname, item.href) ? "page" : undefined}
+              className={`whitespace-nowrap px-3.5 py-1.5 text-[13px] transition-colors duration-200 ${
+                isActivePath(pathname, item.href) ? "font-medium text-accent" : "text-fg hover:text-fg-muted"
+              }`}
             >
               {item.label}
             </Link>
@@ -100,7 +105,7 @@ export function Header({ menus = {} }: { menus?: Partial<Record<string, ReactNod
             <a
               href={`${site.app}/signup`}
               onClick={() => track("cta_start_free", { location: "header" })}
-              className="group hidden h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-cta px-3.5 text-[13px] font-semibold text-cta-fg transition-colors duration-200 hover:bg-cta-hover lg:inline-flex"
+              className="group hidden h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-[10px] bg-cta px-3.5 text-[13px] font-semibold text-cta-fg transition-colors duration-200 hover:bg-cta-hover lg:inline-flex"
             >
               Start free
               <IconArrowRight className="h-3 w-3" />
@@ -109,7 +114,7 @@ export function Header({ menus = {} }: { menus?: Partial<Record<string, ReactNod
               <a
                 href={`${site.app}/signup`}
                 onClick={() => track("cta_start_free", { location: "mobile_header" })}
-                className="inline-flex h-8 shrink-0 items-center whitespace-nowrap rounded-full bg-cta px-3.5 text-[13px] font-semibold text-cta-fg transition-colors duration-200 hover:bg-cta-hover lg:hidden"
+                className="inline-flex h-8 shrink-0 items-center whitespace-nowrap rounded-[10px] bg-cta px-3.5 text-[13px] font-semibold text-cta-fg transition-colors duration-200 hover:bg-cta-hover lg:hidden"
               >
                 Start free
               </a>
@@ -122,5 +127,6 @@ export function Header({ menus = {} }: { menus?: Partial<Record<string, ReactNod
       {panel === "menu" && <MobileMenu onClose={closePanel} />}
       {panel === "language" && <MobileLanguageMenu active={activeLanguage} onClose={closePanel} />}
     </header>
+    </>
   );
 }

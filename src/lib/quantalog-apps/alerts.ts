@@ -115,6 +115,6 @@ export const alertsApp: AppPage = {
       a: "No. Use the Quantalog bot, or connect your own bot in Apps → Telegram if you prefer.",
     },
   ],
-  related: ["goals", "insights", "reviews"],
+  related: ["goals", "insights", "tasks"],
   ctaTitle: "Hear about it the same day.",
 };

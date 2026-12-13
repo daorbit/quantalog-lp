@@ -70,7 +70,7 @@ export function PostIndex({ posts }: { posts: PostMeta[] }) {
               <button
                 type="button"
                 onClick={() => setArchiveLimit(archiveLimit + ARCHIVE_PAGE)}
-                className="inline-flex h-9 items-center justify-center rounded-full border border-border bg-surface px-4 text-[13px] font-semibold text-fg transition-colors hover:border-border-strong hover:bg-bg-subtle"
+                className="inline-flex h-9 items-center justify-center rounded-[10px] border border-border bg-surface px-4 text-[13px] font-semibold text-accent transition-colors hover:border-border-strong hover:bg-bg-subtle"
               >
                 Show {Math.min(ARCHIVE_PAGE, archive.length - archiveLimit)} more
               </button>

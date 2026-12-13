@@ -87,17 +87,17 @@ export function PlanCard({
             location,
           })
         }
-        className={`group relative mt-6 flex h-11 items-center justify-center rounded-full pl-5 pr-2.5 text-[14px] font-semibold transition-colors duration-200 ${
+        className={`group relative mt-6 flex h-11 items-center justify-center rounded-[10px] pl-5 pr-2.5 text-[14px] font-semibold transition-colors duration-200 ${
           featured
             ? "bg-cta text-cta-fg hover:bg-cta-hover"
-            : "border border-border text-fg hover:bg-bg-subtle"
+            : "border border-border bg-surface text-accent hover:border-border-strong hover:bg-bg-subtle"
         }`}
       >
         <span className="flex-1 text-center">
           {price === 0 ? "Get started now" : "Upgrade plan"}
         </span>
         <span
-          className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${
+          className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-[7px] ${
             featured ? "bg-cta-fg/12" : "bg-fg/8"
           }`}
           aria-hidden="true"

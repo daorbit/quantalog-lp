@@ -12,7 +12,6 @@ import { mediaApp } from "./media";
 import { notesApp } from "./notes";
 // import { popupsApp } from "./popups";
 import { publicDashboardApp } from "./public-dashboard";
-import { reviewsApp } from "./reviews";
 import { seoReportsApp } from "./seo-reports";
 import { tasksApp } from "./tasks";
 import type { AppGroup, AppPage } from "./types";
@@ -28,7 +27,6 @@ export const APP_PAGES: AppPage[] = [
   campaignsApp,
   // popupsApp,
   linkInBioApp,
-  reviewsApp,
   tasksApp,
   notesApp,
   linksApp,

@@ -6,7 +6,7 @@ function Body() {
     <>
       <P>
         <b>Quantalog Tasks</b> is one shared board for everything your team has
-        to do next: fixing an SEO issue, replying to reviews, writing a post or
+        to do next: fixing an SEO issue, writing a post or
         following up a lead. It is an official Quantalog app: it ships with
         every workspace and stays off until a workspace admin turns it on.
       </P>

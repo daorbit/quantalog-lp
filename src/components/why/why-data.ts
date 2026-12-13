@@ -1,5 +1,5 @@
 export const WHY_DESCRIPTION =
-  "Quantalog brings website analytics, lead capture, SEO, social posting, reviews, email campaigns and invoicing into one place. See where people come from, turn them into leads and get paid, without stitching five tools together.";
+  "Quantalog brings website analytics, lead capture, SEO, social posting, email campaigns and invoicing into one place. See where people come from, turn them into leads and get paid, without stitching five tools together.";
 
 export const whyStats = [
   { value: "0", label: "Cookie banners needed" },

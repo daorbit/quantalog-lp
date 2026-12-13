@@ -3,6 +3,7 @@ import { IconArrowRight, IconChartBar, IconFileText, IconQrcode, IconReceipt } f
 import { site } from "@/lib/site";
 import { Button, SectionHeading } from "../ui";
 import { InvoiceShowcase } from "../invoice-showcase/invoice-showcase";
+import { InvoiceCompact } from "../invoice-showcase/invoice-compact";
 import { SpecList } from "../spec-list";
 
 const FEATURES = [
@@ -38,7 +39,10 @@ export function Invoicing() {
           </Button>
         </div>
 
-        <div className="mt-14 sm:mt-20">
+        <div className="mx-auto mt-10 max-w-md md:hidden">
+          <InvoiceCompact />
+        </div>
+        <div className="mt-20 hidden md:block">
           <InvoiceShowcase />
         </div>
 

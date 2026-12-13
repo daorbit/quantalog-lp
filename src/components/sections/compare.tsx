@@ -122,7 +122,7 @@ export function Compare({ showLinks = true }: { showLinks?: boolean }) {
               <Link
                 key={c.href}
                 href={c.href}
-                className="inline-flex items-center gap-1 rounded-full border border-border px-3 py-1 font-medium transition hover:border-accent hover:text-accent"
+                className="inline-flex items-center gap-1 rounded-[10px] border border-border px-3 py-1 font-medium transition hover:border-accent hover:text-accent"
               >
                 {c.label}
                 <IconArrowRight className="h-3 w-3" aria-hidden="true" />

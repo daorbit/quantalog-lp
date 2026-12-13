@@ -76,9 +76,7 @@ export default function AboutPage() {
       <AboutCompany />
       <KeyFacts />
 
-      <section>
-        <Cta />
-      </section>
+      <Cta />
     </>
   );
 }

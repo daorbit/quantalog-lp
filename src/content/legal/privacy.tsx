@@ -141,7 +141,7 @@ export function PrivacyBody() {
         to connect each one, and you can disconnect it at any time.
       </P>
       <P>
-        Google accounts, including Google Calendar, Search Console and Business Profile, are covered
+        Google accounts, including Google Calendar, Search Console and Google Analytics, are covered
         in <A href="#google-user-data">section 8</A>.
       </P>
       <H3 id="social-accounts">LinkedIn and Instagram</H3>

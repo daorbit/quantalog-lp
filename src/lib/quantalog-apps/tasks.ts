@@ -77,7 +77,7 @@ export const tasksApp: AppPage = {
     eyebrow: "Why inside Quantalog",
     title: "The task lives next to the reason for it.",
     paragraphs: [
-      "A traffic drop, a slipping page, a review that needs a reply: the work starts in your data. Insights and SEO findings become tasks in one click, with a link back to what prompted them.",
+      "A traffic drop, a slipping page, a quiet form: the work starts in your data. Insights and SEO findings become tasks in one click, with a link back to what prompted them.",
       "Everyone assigned hears about it in the bell straight away, and the weekly recap shows what the team shipped, the longest streak and who finished the most.",
     ],
   },

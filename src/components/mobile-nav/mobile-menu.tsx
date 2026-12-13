@@ -1,18 +1,28 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { IconArrowRight, IconChevronRight } from "@tabler/icons-react";
 import { nav, productNav, site } from "@/lib/site";
 import { track } from "@/lib/track";
+import { isActivePath } from "@/lib/active-path";
 import { ProviderSignup } from "../provider-signup";
 import { ThemeToggle } from "../theme-toggle";
 
 export function MobileMenu({ onClose }: { onClose: () => void }) {
+  const pathname = usePathname();
   return (
     <div id="mobile-menu" className="mobile-menu">
       <nav className="mobile-menu__body" aria-label="Mobile">
         <ul>
           {nav.map((item, i) => (
             <li key={item.href} className={`rise v-d${i + 1}`}>
-              <Link href={item.href} onClick={onClose} className="mobile-menu__link">
+              <Link
+                href={item.href}
+                onClick={onClose}
+                aria-current={isActivePath(pathname, item.href) ? "page" : undefined}
+                className="mobile-menu__link"
+              >
                 {item.label}
               </Link>
             </li>

@@ -61,7 +61,6 @@ export const allApps: AppEntry[] = [
   },
   quantalog("public-dashboard", "Quantalog Public Dashboard", "A live, read-only analytics dashboard at a link anyone can open.", "/apps/public-dashboard"),
   quantalog("seo-reports", "Quantalog SEO Reports", "Send a client a public link to any SEO audit, showing only what you choose.", "/apps/seo-reports"),
-  quantalog("reviews", "Quantalog Reviews", "Every Google review and your rating breakdown, synced into Quantalog.", "/apps/reviews"),
   quantalog("notes", "Quantalog Notes", "Private notes that float over any page. Press N to open them.", "/apps/notes"),
   quantalog("links", "Quantalog Links", "Your team's other tools in the sidebar, opened right inside Quantalog.", "/apps/links"),
   quantalog("media", "Quantalog Media", "One library for the images and files your posts and forms use.", "/apps/media"),

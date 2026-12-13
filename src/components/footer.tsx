@@ -1,5 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Logo } from "./logo";
+import { FooterAccordion } from "./footer-accordion";
 import { ThemeToggle } from "./theme-toggle";
 import { SocialLinks } from "./social-links";
 import { site } from "@/lib/site";
@@ -66,8 +68,18 @@ const legal = [
 export function Footer() {
   return (
     <footer className="site-footer">
-      <div className="mx-auto max-w-7xl px-5 pt-12 sm:px-6 sm:pt-16 lg:px-10">
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-6">
+      <div className="mx-auto max-w-7xl px-5 pt-10 sm:px-6 sm:pt-16 lg:px-10">
+        <div className="lg:hidden">
+          <Logo />
+          <p className="mt-3 max-w-sm text-[13.5px] leading-relaxed text-fg-muted">
+            {site.description}
+          </p>
+          <div className="mt-6">
+            <FooterAccordion columns={columns} />
+          </div>
+        </div>
+
+        <div className="hidden lg:grid lg:grid-cols-6 lg:gap-x-6">
           <div className="col-span-2">
             <Logo />
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-fg-muted">
@@ -94,13 +106,15 @@ export function Footer() {
           ))}
         </div>
 
-        <p className="footer-wordmark mt-12 sm:mt-20" aria-hidden="true">
-          {site.name}
+        <p className="footer-wordmark mt-8 sm:mt-20" aria-hidden="true">
+          <Image src="/favicon-rounded.png" alt="" width={256} height={256} className="footer-wordmark__mark" />
+          <span>uantalog</span>
+          <span className="footer-wordmark__dot" />
         </p>
 
-        <div className="flex flex-col gap-5 border-t border-border py-6 lg:flex-row lg:items-center lg:justify-between lg:gap-6 lg:py-8">
+        <div className="flex flex-col gap-4 border-t border-border py-5 lg:flex-row lg:items-center lg:justify-between lg:gap-6 lg:py-8">
           <nav aria-label="Legal" className="lg:order-2">
-            <ul className="flex flex-wrap items-center gap-x-5 gap-y-2 lg:justify-center lg:gap-x-8">
+            <ul className="flex flex-wrap items-center gap-x-4 gap-y-1.5 lg:justify-center lg:gap-x-8">
               {legal.map((link) => (
                 <li key={link.label}>
                   <Link
@@ -125,7 +139,7 @@ export function Footer() {
           </div>
         </div>
 
-        <p className="mx-auto max-w-4xl pb-8 text-[11px] leading-relaxed text-fg-faint sm:pb-10 sm:text-center">
+        <p className="mx-auto max-w-4xl pb-6 text-[11px] leading-relaxed text-fg-faint sm:pb-10 sm:text-center">
           {site.name} is operated by {site.legalName}. Our analytics sets no
           cookies, does no cross-site tracking and stores no IP addresses.
           Account, form, booking and connected Google data is handled as set

@@ -7,7 +7,17 @@ import { IconChevronDown } from "@tabler/icons-react";
 const TRIGGER =
   "inline-flex items-center gap-1 whitespace-nowrap px-3.5 py-1.5 text-[13px] text-fg transition-colors duration-200 group-hover:text-fg-muted group-focus-within:text-fg-muted";
 
-export function MegaMenu({ label, href, children }: { label: string; href?: string; children: ReactNode }) {
+export function MegaMenu({
+  label,
+  href,
+  active = false,
+  children,
+}: {
+  label: string;
+  href?: string;
+  active?: boolean;
+  children: ReactNode;
+}) {
   const [dismissed, setDismissed] = useState(false);
 
   const onClick = (e: React.MouseEvent<HTMLDivElement>) => {
@@ -28,7 +38,12 @@ export function MegaMenu({ label, href, children }: { label: string; href?: stri
   return (
     <div onClick={onClick} className={`mega group flex h-full items-center ${dismissed ? "mega--dismissed" : ""}`}>
       {href ? (
-        <Link href={href} aria-haspopup="true" className={TRIGGER}>
+        <Link
+          href={href}
+          aria-haspopup="true"
+          aria-current={active ? "page" : undefined}
+          className={`${TRIGGER} ${active ? "font-medium text-accent group-hover:text-accent" : ""}`}
+        >
           {label}
           {chevron}
         </Link>

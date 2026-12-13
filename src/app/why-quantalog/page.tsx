@@ -73,9 +73,7 @@ export default function WhyQuantalogPage() {
       <WhyDoc />
       <WhyFaq />
 
-      <section>
-        <Cta />
-      </section>
+      <Cta />
     </>
   );
 }

@@ -14,10 +14,6 @@ const chats = [
     q: "What does bounce rate mean?",
     a: "The share of visits that left after one page. Lower usually means people found more to read.",
   },
-  {
-    q: "Who can connect Google reviews?",
-    a: "Workspace admins. Everyone else can read them once they're connected.",
-  },
 ];
 
 type Phase = "ask" | "typing" | "answer" | "hold";

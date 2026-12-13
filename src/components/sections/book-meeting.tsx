@@ -3,6 +3,7 @@ import { IconArrowRight, IconCalendarCheck, IconCreditCard, IconStopwatch, IconV
 import { site } from "@/lib/site";
 import { Button, SectionHeading } from "../ui";
 import { BookingShowcase } from "../booking-showcase/booking-showcase";
+import { BookingCompact } from "../booking-showcase/booking-compact";
 
 const FEATURES = [
   { icon: IconCalendarCheck, title: "Google Calendar sync", body: "Busy times are hidden and every booking is added to your calendar." },
@@ -37,7 +38,10 @@ export function BookMeeting() {
           </Button>
         </div>
 
-        <div className="mt-14 sm:mt-20">
+        <div className="mx-auto mt-10 max-w-md md:hidden">
+          <BookingCompact />
+        </div>
+        <div className="mt-20 hidden md:block">
           <BookingShowcase />
         </div>
 

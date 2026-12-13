@@ -307,7 +307,6 @@ const keywordSets = {
       "link in bio tool",
       "short link with QR code",
       "website popup builder",
-      "collect customer reviews",
       "A/B testing tool",
       "website traffic alerts",
       "email campaigns to leads",

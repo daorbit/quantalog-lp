@@ -163,10 +163,6 @@ function Body() {
           <A href="#indexing">Indexing</A>.
         </Li>
         <Li>
-          <b>Links</b> — the sites linking to you, your most linked pages and the words used. See{" "}
-          <A href="#links">Links</A>.
-        </Li>
-        <Li>
           <b>Sitemaps</b> — every sitemap submitted to Search Console, its status, errors and warnings, and when Google
           last read it. Submit a new sitemap or remove one from here.
         </Li>
@@ -181,7 +177,7 @@ function Body() {
 
       <H2 id="filters">Filters</H2>
       <P>
-        Press <b>Add filter</b> to narrow every report except Web vitals, Indexing, Links and Sitemaps by query, page, country, device or
+        Press <b>Add filter</b> to narrow every report except Web vitals, Indexing and Sitemaps by query, page, country, device or
         brand. Query and page filters can match text, exclude it, or use a regular expression. Add several to combine
         them, such as one country on mobile, and click a filter to remove it.
       </P>
@@ -223,13 +219,6 @@ function Body() {
         Google doesn&apos;t share its full Page indexing report, so this covers the pages checked here rather than every
         address Google knows.
       </Callout>
-
-      <H2 id="links">Links</H2>
-      <P>
-        Google doesn&apos;t share its Links report either, so this tab uses the links Quantalog tracks in{" "}
-        <b>Backlinks</b>: your top linked pages, top linking sites and top linking text. <b>Find new links</b> looks
-        through your last 90 days of referrers and confirms each link. The numbers differ from Google&apos;s.
-      </P>
 
       <H2 id="submitting-sitemaps">Submitting a sitemap</H2>
       <P>
@@ -305,7 +294,7 @@ function Body() {
       <H2 id="plans">What each plan includes</H2>
       <Ul>
         <Li>
-          <b>Every plan</b> — Web vitals, search appearance, branded searches, links and filters.
+          <b>Every plan</b> — Web vitals, search appearance, branded searches and filters.
         </Li>
         <Li>
           <b>Free</b> — connect Search Console; the last 7 days; top 10 queries, pages and countries.
