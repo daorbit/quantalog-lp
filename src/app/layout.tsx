@@ -16,6 +16,7 @@ import { GoogleTranslate } from "@/components/language/google-translate";
 import { ChristmasBanner } from "@/components/christmas/christmas-banner";
 import { isChristmasLive } from "@/lib/christmas";
 import { site } from "@/lib/site";
+import { EMBED_BOOT_SCRIPT } from "@/lib/embed";
 import { seoKeywords } from "@/lib/seo-keywords";
 import "./globals.css";
 
@@ -92,6 +93,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${inter.variable} ${instrumentSerif.variable}`} suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: EMBED_BOOT_SCRIPT }} />
         <link rel="preconnect" href="https://forms.daorbit.in" />
         <link rel="prefetch" as="document" href={site.contactFormSrc} />
       </head>

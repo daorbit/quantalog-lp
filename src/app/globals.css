@@ -1181,6 +1181,19 @@ section {
   background: var(--bg);
 }
 
+html[data-embed] .site-header,
+html[data-embed] .orbit-fab,
+html[data-embed] .orbit-scrim,
+html[data-embed] .orbit-panel,
+html[data-embed] .site-footer {
+  display: none;
+}
+
+html[data-embed] .docs-shell,
+html[data-embed] .legal-shell {
+  --docs-top: 0px;
+}
+
 .docs-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
