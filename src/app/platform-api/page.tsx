@@ -21,10 +21,10 @@ import { pageAlternates } from "@/lib/alternates";
 const PUBLISHED = "2025-11-01";
 const MODIFIED = BUILD_DATE;
 
-const TITLE = "White label analytics API for SaaS and agencies";
+const TITLE = "Analytics API: White Label Stats for SaaS";
 
 const META_DESCRIPTION =
-  "Embed white label analytics in your own product. One API key provisions a project per customer and reads their stats back — your branding, your UI.";
+  "REST analytics API for SaaS and agencies. One key creates a project per customer and returns visitors, pageviews, top pages and referrers as JSON. Free tier.";
 
 const DESCRIPTION =
   "One API key gives every customer their own analytics, under your brand and inside your product.";

@@ -1,6 +1,6 @@
 import { ogImage, OG_SIZE, OG_CONTENT_TYPE } from "@/lib/og";
 
-const TITLE = "White label analytics API for SaaS and agencies";
+const TITLE = "Analytics API: White Label Stats for SaaS";
 
 export const size = OG_SIZE;
 export const contentType = OG_CONTENT_TYPE;
