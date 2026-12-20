@@ -33,7 +33,7 @@ function Body() {
           field.
         </Li>
         <Li>
-          Open your account menu at the bottom of the sidebar and choose{" "}
+          Click your profile at the bottom of the sidebar and choose{" "}
           <b>Notes</b>.
         </Li>
         <Li>

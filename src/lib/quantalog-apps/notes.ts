@@ -31,7 +31,7 @@ export const notesApp: AppPage = {
     {
       icon: IconKeyboard,
       title: "One key away",
-      body: "Press N on any page when you're not typing in a field. Or open them from the account menu or Ctrl K.",
+      body: "Press N on any page when you're not typing in a field. Or open them from Settings or Ctrl K.",
     },
     {
       icon: IconArrowsMove,
@@ -88,7 +88,7 @@ export const notesApp: AppPage = {
   ],
   included: [
     "Press N on any page",
-    "Open from the account menu or Ctrl K",
+    "Open from Settings or Ctrl K",
     "Drag the panel anywhere",
     "Saves as you type",
     "Pin notes to the top",

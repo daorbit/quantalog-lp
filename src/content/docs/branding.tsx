@@ -18,10 +18,8 @@ function Body() {
         <Li><b>Brand color</b> — the accent used for buttons and highlights on public forms and payment windows.</Li>
       </Ul>
       <P>
-        A live preview next to the settings shows a mocked form and payment
-        window updating as you change these fields, so you can check the look
-        before saving. If a logo fails to load, Quantalog shows a notice and
-        lets you pick another one or remove it.
+        If a logo fails to load, Quantalog tells you and lets you pick another
+        one or remove it.
       </P>
 
       <H2 id="workspace-logo">Your workspace logo</H2>
@@ -52,7 +50,7 @@ function Body() {
 
       <Callout>
         Full customization, including turning off the powered-by footer, is a
-        Pro feature — free workspaces see a read-only preview of these
+        Pro feature — free workspaces see a read-only version of these
         settings. On any plan, only a workspace admin can change branding;
         other members see the same page in view-only mode.
       </Callout>
