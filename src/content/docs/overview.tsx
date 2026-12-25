@@ -44,27 +44,35 @@ function Body() {
 
       <H2 id="home">Your Home page</H2>
       <P>
-        Home is a fixed overview of your most useful widgets. Each widget shows the
-        logo of where its numbers come from (Quantalog, Google Search Console or
-        Google Analytics) and has its own refresh button. To build your own layout,
-        create a <A href="/docs/dashboards">dashboard</A>.
+        Home shows today&apos;s visitors on a live world map, with this week&apos;s
+        numbers below it. It covers every site in your workspace. To build your own
+        layout, create a <A href="/docs/dashboards">dashboard</A>.
       </P>
       <Ul>
         <Li>
-          <b>Online right now</b> shows how many people are on your sites and which
-          pages they are reading. It is always on Home.
+          <b>The map</b> starts with today&apos;s visitors. Switch it to Google clicks or
+          GA4 users, click a country to zoom in, or click <b>online now</b> at the top
+          to see who is on your sites this minute.
         </Li>
         <Li>
-          <b>Countries</b> shows where your visitors are on a world map. Click a
-          country to filter your analytics.
+          <b>Replay</b> plays today back hour by hour on the map. <b>Today by hour</b>{" "}
+          lists when people arrived; click an hour to see the map at that time.
         </Li>
         <Li>
-          Your Quantalog numbers sit next to Google Search Console, Google Analytics
-          and SEO health. Widgets for a source you haven&apos;t connected show a
-          button that opens its setup in Apps.
+          <b>This week</b> compares visitors, pageviews, visit time, bounce rate and
+          Google results with the 7 days before.
+        </Li>
+        <Li>
+          <b>Pages, Sources and Google searches</b> show what people read, where they
+          came from and what they searched for. Latest visitors sits beside them;
+          click a visit to see it on the map.
+        </Li>
+        <Li>
+          <b>Busy hours, devices and Google rankings</b> cover the last 7 days. If
+          Google Search Console or Google Analytics isn&apos;t connected yet, admins
+          see a link to set it up.
         </Li>
       </Ul>
-      <P>On tablets the grid uses two columns, and on phones one.</P>
 
       <H2 id="next">Where to next</H2>
       <Ul>
