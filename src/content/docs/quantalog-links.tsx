@@ -22,7 +22,8 @@ function Body() {
       <H2 id="adding">Adding a link</H2>
       <Ul>
         <Li>
-          Open <b>Settings → Sidebar</b> and press <b>Add link</b> under{" "}
+          Click your profile at the bottom of the sidebar to open Settings,
+          choose <b>Sidebar</b> and press <b>Add link</b> under{" "}
           <b>Custom links</b>.
         </Li>
         <Li>

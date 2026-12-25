@@ -20,10 +20,9 @@ function Body() {
       <P>
         The route picker at the left of the audit bar lists every route in the
         site&apos;s sitemap. Type to search. An audited route opens its report;
-        any other route fills the path, ready for <b>Run audit</b>. Once a page
-        has been audited it appears under <b>SEO</b> in the sidebar with its
-        latest score, so you can jump back to it. The report is
-        split into tabs: <b>Overview</b>, <b>Issues</b>, <b>On-page</b>,{" "}
+        any other route fills the path, ready for <b>Run audit</b>. Each audited
+        route shows its latest score in the list, so you can jump back to it. The
+        report is split into tabs: <b>Overview</b>, <b>Issues</b>, <b>On-page</b>,{" "}
         <b>Performance</b> and <b>Site health</b>.
       </P>
       <P>
