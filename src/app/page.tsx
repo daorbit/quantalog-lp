@@ -3,7 +3,7 @@ import { Hero } from "@/components/sections/hero";
 import { Logos } from "@/components/sections/logos";
 import { Countries } from "@/components/sections/countries";
 import { BookMeeting } from "@/components/sections/book-meeting";
-import { Invoicing } from "@/components/sections/invoicing";
+// import { Invoicing } from "@/components/sections/invoicing";
 import { ConsentGap } from "@/components/sections/consent-gap";
 import { Explore } from "@/components/sections/explore";
 import { OrbitAi } from "@/components/sections/orbit-ai";
@@ -20,7 +20,7 @@ import { PageDate } from "@/components/page-date";
 import type { Metadata } from "next";
 import { site } from "@/lib/site";
 import { JsonLd } from "@/components/json-ld";
-import { graph, organization, website, author, ORG_ID, SITE_ID, AUTHOR_ID } from "@/lib/schema";
+import { FREE_PLAN_OFFER, graph, organization, website, author, ORG_ID, SITE_ID, AUTHOR_ID } from "@/lib/schema";
 import { pageAlternates } from "@/lib/alternates";
 
 const PUBLISHED = "2025-11-01";
@@ -55,7 +55,7 @@ const jsonLd = graph(
       name: "Free",
       price: "0",
       priceCurrency: "USD",
-      description: "10k pageviews per month, free forever",
+      description: FREE_PLAN_OFFER,
       availability: "https://schema.org/InStock",
       url: site.url,
     },
@@ -89,11 +89,11 @@ const jsonLd = graph(
       "Submission webhooks for Zapier, Make and custom endpoints",
       "Claude, ChatGPT and AI coding tool connectors for forms, leads, bookings, traffic, GA4 and Search Console",
       "Referral program with discount coupons for every invite that joins",
-      "Quotations that convert to invoices in one click",
-      "GST-ready tax invoices with HSN and SAC codes, CGST, SGST and IGST",
-      "UPI scan-to-pay QR codes on rupee invoices",
-      "Invoices emailed or shared by link, with view counts",
-      "Paid invoices created automatically from paid form responses",
+      // "Quotations that convert to invoices in one click",
+      // "GST-ready tax invoices with HSN and SAC codes, CGST, SGST and IGST",
+      // "UPI scan-to-pay QR codes on rupee invoices",
+      // "Invoices emailed or shared by link, with view counts",
+      // "Paid invoices created automatically from paid form responses",
     ],
   },
   {
@@ -124,7 +124,7 @@ export default function HomePage() {
       <GoogleData />
       <QuantalogApps />
       <OrbitAi />
-      <Invoicing />
+      {/* <Invoicing /> */}
       <HowItWorks />
       <CompareGa4 />
       <div className="hidden md:block">

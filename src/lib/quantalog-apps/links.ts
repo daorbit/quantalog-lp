@@ -14,6 +14,7 @@ export const linksApp: AppPage = {
   accent: "one click from the sidebar.",
   description:
     "Put shortcuts to Stripe, Notion, your CRM or anything else your team lives in at the top of the sidebar, opened in a new tab or right inside Quantalog.",
+  seoTitle: "Custom sidebar links for your team's tools",
   metaDescription:
     "Custom sidebar links for your team's tools. Open Stripe, Notion or your CRM in a new tab or inside Quantalog, with icons, ordering and up to 10 links.",
   keywords: ["custom sidebar links", "team tool shortcuts", "embedded apps", "workspace links", "internal tools launcher"],

@@ -25,7 +25,8 @@ export const growthGuides: Guide[] = [
       "गूगल फॉर्म में पेमेंट कैसे लें",
     ],
     published: PUBLISHED,
-    promises: ["Your own gateway, no cut", "Paid only when confirmed", "Automatic paid invoice"],
+    // promises: ["Your own gateway, no cut", "Paid only when confirmed", "Automatic paid invoice"],
+    promises: ["Your own gateway, no cut", "Paid only when confirmed", "Synced to Google Sheets"],
     steps: [
       {
         title: "Connect your gateway",
@@ -51,7 +52,8 @@ export const growthGuides: Guide[] = [
       {
         heading: "What happens after someone pays",
         paragraphs: [
-          "The response lands in your entries with its payment status, and can go on to Google Sheets, your CRM, Slack, email or WhatsApp alerts. Turn on paid invoices and Quantalog Invoicing creates a GST-ready invoice for each payment on its own.",
+          // "The response lands in your entries with its payment status, and can go on to Google Sheets, your CRM, Slack, email or WhatsApp alerts. Turn on paid invoices and Quantalog Invoicing creates a GST-ready invoice for each payment on its own.",
+          "The response lands in your entries with its payment status, and can go on to Google Sheets, your CRM, Slack, email or WhatsApp alerts.",
           "If someone abandons the checkout, nothing is charged and no response is recorded. Their answers stay on screen so they can try again without retyping.",
         ],
       },
@@ -85,12 +87,13 @@ export const growthGuides: Guide[] = [
         q: "Google form me payment kaise le?",
         a: "Google Forms me payment field nahi hota. Quantalog me apna Razorpay, Cashfree ya PayU account ek baar connect kijiye, form me payment field jodiye aur link share kijiye. Log UPI se pay karte hain aur paise seedhe aapke account me aate hain.",
       },
-      {
-        q: "Can I get an invoice for each payment?",
-        a: "Yes. Turn on paid invoices on the payment field and, with the Invoicing app on, each paid response gets a GST-ready invoice in Quantalog Invoicing.",
-      },
+      // {
+      //   q: "Can I get an invoice for each payment?",
+      //   a: "Yes. Turn on paid invoices on the payment field and, with the Invoicing app on, each paid response gets a GST-ready invoice in Quantalog Invoicing.",
+      // },
     ],
     docs: { label: "Read the forms docs", href: "/docs/lead-capture" },
-    related: ["/forms", "/invoicing", "/analytics"],
+    // related: ["/forms", "/invoicing", "/analytics"],
+    related: ["/forms", "/orbit-ai", "/analytics"],
   },
 ];

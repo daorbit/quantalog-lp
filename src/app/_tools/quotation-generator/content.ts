@@ -3,10 +3,10 @@ import type { ProductFeature } from "@/components/product/product-feature-grid";
 import type { Faq } from "@/lib/faqs";
 import { seoKeywords } from "@/lib/seo-keywords";
 
-export const TITLE = "Free quotation generator with GST, no signup";
+export const TITLE = "Free online quotation maker with GST, no signup";
 
 export const META_DESCRIPTION =
-  "Make a GST quotation in your browser: CGST, SGST or IGST worked out, HSN and SAC codes, a valid-until date and a line to accept it. Download a PDF. Free.";
+  "Free online quotation maker: CGST, SGST or IGST worked out, HSN and SAC codes, a valid-until date and a line to accept it. Download the PDF with no signup.";
 
 export const KEYWORDS = seoKeywords("quotation");
 

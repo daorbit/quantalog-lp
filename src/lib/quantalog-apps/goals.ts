@@ -14,6 +14,7 @@ export const goalsApp: AppPage = {
   accent: "their own score.",
   description:
     "Set a monthly or quarterly number once. Quantalog counts it from your live data, shows whether you are on pace, and flags a miss before the period ends.",
+  seoTitle: "Website goal tracking with monthly targets",
   metaDescription:
     "Monthly and quarterly targets for visitors, signups, form submissions or Google position. Live progress, pace projection and early warnings.",
   keywords: ["website goals tracking", "monthly traffic targets", "KPI tracker", "conversion targets", "OKR analytics"],

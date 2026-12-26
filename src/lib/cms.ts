@@ -37,6 +37,7 @@ export type CmsPage = {
     description: string;
     ogImage: string;
     noIndex: boolean;
+    keywords?: string;
   };
   author: { name: string; role: string };
   readingMinutes: number;

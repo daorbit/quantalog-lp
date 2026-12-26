@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/json-ld";
 import { APP_PAGES, appPath, getAppPage } from "@/lib/quantalog-apps";
 import { appPageJsonLd } from "@/lib/quantalog-apps/schema";
 import { pageAlternates } from "@/lib/alternates";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 
 type Params = { slug: string };
@@ -21,9 +22,9 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!app) return { title: "Not found" };
 
   const path = appPath(app.slug);
-  const title = `${app.name}: ${app.title} ${app.accent}`;
+  const title = app.seoTitle;
   return {
-    title,
+    title: pageTitle(title),
     description: app.metaDescription,
     alternates: pageAlternates(path),
     keywords: app.keywords,

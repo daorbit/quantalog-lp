@@ -2,7 +2,8 @@ import { site } from "@/lib/site";
 
 export type KeyFact = { label: string; value: string };
 
-export const KEY_FACTS_SUMMARY = `${site.name} is a growth workspace for small businesses, agencies and SaaS teams: cookieless web analytics, Google Analytics 4 and Search Console reports, SEO audits, lead forms with payments and bookings, scheduled reports, LinkedIn posting, GST-ready invoicing, and an MCP connector for Claude, ChatGPT and AI coding tools.`;
+// export const KEY_FACTS_SUMMARY = `${site.name} is a growth workspace for small businesses, agencies and SaaS teams: cookieless web analytics, Google Analytics 4 and Search Console reports, SEO audits, lead forms with payments and bookings, scheduled reports, LinkedIn posting, GST-ready invoicing, and an MCP connector for Claude, ChatGPT and AI coding tools.`;
+export const KEY_FACTS_SUMMARY = `${site.name} is a growth workspace for small businesses, agencies and SaaS teams: cookieless web analytics, Google Analytics 4 and Search Console reports, SEO audits, lead forms with payments and bookings, scheduled reports, LinkedIn posting, and an MCP connector for Claude, ChatGPT and AI coding tools.`;
 
 export const KEY_FACTS: KeyFact[] = [
   {
@@ -29,10 +30,10 @@ export const KEY_FACTS: KeyFact[] = [
     label: "Forms and payments",
     value: "Multi-step forms with conditional logic, file uploads, Google Calendar bookings and Google Sheets sync. Payments through the customer's own Razorpay, Cashfree or PayU account; Quantalog takes no cut.",
   },
-  {
-    label: "Invoicing",
-    value: "Quotations and GST-ready invoices (CGST, SGST, IGST, HSN and SAC) with UPI QR codes, free in every workspace. A free GST invoice generator and quotation generator work without signup.",
-  },
+  // {
+  //   label: "Invoicing",
+  //   value: "Quotations and GST-ready invoices (CGST, SGST, IGST, HSN and SAC) with UPI QR codes, free in every workspace. A free GST invoice generator and quotation generator work without signup.",
+  // },
   {
     label: "Made by",
     value: `${site.legalName}, India. Support at ${site.email}.`,

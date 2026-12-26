@@ -16,6 +16,7 @@ import { ProductComparisons } from "@/components/product/product-comparisons";
 import { LiveVisitsVisual } from "@/components/product/visuals/live-visits-visual";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { seoKeywords } from "@/lib/seo-keywords";
 import { pageAlternates } from "@/lib/alternates";
@@ -129,7 +130,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: META_DESCRIPTION,
   alternates: pageAlternates("/analytics"),
   other: {

@@ -12,7 +12,7 @@ export const formsGuides: Guide[] = [
     slug: "booking-form-with-google-meet",
     category: "growth",
     name: "Booking form with Google Meet",
-    title: "How to make an appointment booking form with Google Meet links",
+    title: "How to make a booking form with Google Meet links",
     headline: "A booking page that checks your calendar and sends the Meet link.",
     description:
       "Let people book a time from a form: your busy hours hidden from Google Calendar, a Google Meet link for every booking, buffers, seats, and payment before the slot is confirmed.",
@@ -95,21 +95,23 @@ export const formsGuides: Guide[] = [
       },
     ],
     docs: { label: "Booking and Google Calendar docs", href: "/docs/forms-booking" },
-    related: ["/forms", "/invoicing", "/analytics"],
+    // related: ["/forms", "/invoicing", "/analytics"],
+    related: ["/forms", "/orbit-ai", "/analytics"],
   },
   {
     slug: "form-responses-to-google-sheets",
     category: "growth",
     name: "Form responses to Google Sheets",
-    title: "How to send form responses to Google Sheets automatically",
+    title: "Send form responses to Google Sheets automatically, free",
     headline: "Every response, a new row, within seconds.",
     description:
-      "Connect Google Sheets once and every form gets its own spreadsheet with a row per response, written within a second or two. Paid responses arrive only once payment clears.",
+      "Send every form response to Google Sheets as a new row within seconds. Connect once and each form gets its own sheet, or see how to link a Google Form.",
     answer:
       "Connect Google Sheets once in Quantalog's Apps page and every form in the workspace sends its responses to a spreadsheet. The first response after you connect creates one sheet per form in your Google Drive, and every response after that is added as a new row within a second or two: submission time, one column per question in form order, and the response ID. It works on every plan.",
     keywords: [
       "form responses to Google Sheets",
       "form to Google Sheets",
+      "connect Google Form to Google Sheets",
       "send form data to Google Sheets",
       "Google Sheets form integration",
       "web form to spreadsheet",
@@ -129,6 +131,13 @@ export const formsGuides: Guide[] = [
       },
     ],
     sections: [
+      {
+        heading: "If you use Google Forms",
+        paragraphs: [
+          "Open the form in Google Forms, go to the Responses tab and choose Link to Sheets. Create a new spreadsheet or pick an existing one, and every new response is added as a row.",
+          "In Quantalog you don't link forms one by one: connect Google Sheets once and every form in the workspace gets its own sheet, with payment amounts and booking times included.",
+        ],
+      },
       {
         heading: "How the sheet keeps up with the form",
         paragraphs: [
@@ -157,6 +166,10 @@ export const formsGuides: Guide[] = [
     },
     faqs: [
       {
+        q: "How do I connect a Google Form to a Google Sheet?",
+        a: "In Google Forms, open the Responses tab and choose Link to Sheets, then create a new spreadsheet or select an existing one. New responses appear there as rows.",
+      },
+      {
         q: "Are older responses copied in?",
         a: "No. Responses from before you connected aren't copied. Use Export CSV in Entries for those.",
       },
@@ -180,7 +193,7 @@ export const formsGuides: Guide[] = [
     slug: "form-drop-off-analytics",
     category: "growth",
     name: "Form drop-off analytics",
-    title: "How to see where people abandon your form",
+    title: "Form field analytics: see where people drop off",
     headline: "Find the question people give up at.",
     description:
       "Track form views, completion rate, top lead source and the exact question where unfinished responses stopped, then fix the form and watch completion climb.",
@@ -188,6 +201,8 @@ export const formsGuides: Guide[] = [
       "To see where people abandon a form, save partial responses and look at where the unfinished ones stopped. In Quantalog, turn on Save partial responses and each form's Responses page shows views (once per visit), responses, completion rate, the top source, and the questions where people gave up, each with a two-week trend. The Form analytics page compares every form over 7, 30 or 90 days.",
     keywords: [
       "form abandonment analytics",
+      "drop-off analysis",
+      "track form analytics",
       "form drop-off tracking",
       "form field analytics",
       "form completion rate",
@@ -256,7 +271,7 @@ export const formsGuides: Guide[] = [
     slug: "conditional-logic-forms",
     category: "growth",
     name: "Conditional logic forms",
-    title: "How to show questions based on answers with conditional logic",
+    title: "Conditional logic forms: show questions based on answers",
     headline: "One form that behaves like several.",
     description:
       "Show questions only when they apply, skip whole steps, end with a message or redirect that fits the answers, and route alerts to the right team.",
@@ -325,6 +340,7 @@ export const formsGuides: Guide[] = [
       },
     ],
     docs: { label: "Conditional logic docs", href: "/docs/forms-logic" },
-    related: ["/forms", "/analytics", "/invoicing"],
+    // related: ["/forms", "/analytics", "/invoicing"],
+    related: ["/forms", "/analytics", "/orbit-ai"],
   },
 ];

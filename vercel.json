@@ -42,6 +42,31 @@
       "permanent": true
     },
     {
+      "source": "/invoicing",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/tools/:slug(gst-invoice-generator|quotation-generator)",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/docs/quantalog-invoicing",
+      "destination": "/docs",
+      "permanent": false
+    },
+    {
+      "source": "/guides/:slug(gst-billing-software-for-small-business|convert-quotation-to-invoice|invoice-with-upi-qr-code|gstr-1-export|export-invoice-under-lut|how-to-make-a-quotation|ai-invoice-from-photo-or-pdf)",
+      "destination": "/guides",
+      "permanent": false
+    },
+    {
+      "source": "/compare/:slug(zoho-invoice-alternative|vyapar-alternative)",
+      "destination": "/compare",
+      "permanent": false
+    },
+    {
       "source": "/login",
       "destination": "https://studio-quantalog.daorbit.in/login",
       "permanent": false

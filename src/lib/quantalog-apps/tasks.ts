@@ -14,6 +14,7 @@ export const tasksApp: AppPage = {
   accent: "what happens next.",
   description:
     "A shared board for the team's work, with owners, due dates, subtasks and dependencies, and Board, Calendar, Timeline and My work views of the same tasks.",
+  seoTitle: "Team task board with calendar and timeline",
   metaDescription:
     "A team task board inside your analytics workspace. Buckets, subtasks, dependencies, start and due dates, calendar and timeline views, and a weekly recap.",
   keywords: ["team task board", "kanban board", "task management for marketing", "planner alternative", "project timeline"],

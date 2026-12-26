@@ -38,7 +38,7 @@ import { quantalogGrowthRadar } from "@/content/docs/quantalog-growth-radar";
 // import { quantalogExperiments } from "@/content/docs/quantalog-experiments";
 // import { quantalogBio } from "@/content/docs/quantalog-bio";
 import { quantalogSeoReports } from "@/content/docs/quantalog-seo-reports";
-import { quantalogInvoicing } from "@/content/docs/quantalog-invoicing";
+// import { quantalogInvoicing } from "@/content/docs/quantalog-invoicing";
 import { quantalogCampaigns } from "@/content/docs/quantalog-campaigns";
 import { searchVisibility } from "@/content/docs/search-visibility";
 import { googleAnalytics } from "@/content/docs/google-analytics";
@@ -104,7 +104,7 @@ const DOCS: Doc[] = [
   // quantalogPopups,
   // quantalogExperiments,
   // quantalogBio,
-  quantalogInvoicing,
+  // quantalogInvoicing,
   quantalogCampaigns,
   searchVisibility,
   googleAnalytics,

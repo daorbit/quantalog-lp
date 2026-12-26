@@ -10,7 +10,7 @@ export const analyticsGuides: Guide[] = [
     slug: "analytics-without-cookie-banner",
     category: "analytics",
     name: "Analytics without a cookie banner",
-    title: "Website analytics without a cookie banner: how it works",
+    title: "Analytics without a cookie banner: how it works",
     headline: "Count every visitor without a cookie banner.",
     description:
       "How cookieless analytics counts visitors with no cookies, no localStorage and no stored IP, so you can drop the consent banner for analytics.",
@@ -102,15 +102,18 @@ export const analyticsGuides: Guide[] = [
     slug: "how-to-check-website-traffic",
     category: "analytics",
     name: "How to check website traffic",
-    title: "How to check your website traffic, free and in real time",
+    title: "How to check website traffic per day, free",
     headline: "See who visits your website, live.",
     description:
-      "Check your website's visitors, pageviews, sources and countries in real time with a free script. Works with WordPress, Shopify, Next.js and plain HTML.",
+      "Check your website's daily visitors, pageviews, sources and countries, live and free, with one script. Works with WordPress, Shopify, Next.js and plain HTML.",
     answer:
       "To check your website traffic, add an analytics script to every page and open its dashboard. With Quantalog you paste one script tag into your site's head, and within a minute you see live visitors, pageviews, top pages, referrers, countries and devices. The Free plan covers one site and 10,000 events a month, with no card and no cookie banner.",
     keywords: [
       "how to check website traffic",
       "check website traffic free",
+      "how to check daily traffic of a website",
+      "how to check website visits per day",
+      "web traffic monitor",
       "website visitor counter",
       "see who visits my website",
       "real-time website visitors",
@@ -142,6 +145,13 @@ export const analyticsGuides: Guide[] = [
         paragraphs: [
           "Live visitors and the pages they are on right now. Visitors, pageviews, sessions, bounce rate and time on site, compared with the previous period. Top pages, referrers and channels, UTM campaigns, countries, devices and browsers.",
           "Add Google Search Console to see the searches that brought people in, and GA4 if you already use it, in the same workspace.",
+        ],
+      },
+      {
+        heading: "Checking traffic per day",
+        paragraphs: [
+          "Choose the last 24 hours or the last 7 days to see visitors, pageviews and sessions for that time, with the change from the period before.",
+          "Traffic follows the week, so compare a Monday with the Monday before it, not with Sunday. One unusual day is often a campaign, a holiday or a bot; a change that lasts a week is worth looking into.",
         ],
       },
       {

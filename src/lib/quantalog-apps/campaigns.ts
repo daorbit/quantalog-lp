@@ -14,6 +14,7 @@ export const campaignsApp: AppPage = {
   accent: "one email away.",
   description:
     "Write one email and send it to the people who answered your forms, or to a list of your own. It goes out through your own email provider, with unsubscribes handled for you.",
+  seoTitle: "Email campaigns to your form leads",
   metaDescription:
     "Email campaigns for your leads: send to form respondents or an imported list through Resend, Brevo or your own SMTP, with unsubscribe links and a send report.",
   keywords: ["email campaigns", "email marketing for leads", "newsletter tool", "resend campaigns", "lead nurturing email"],

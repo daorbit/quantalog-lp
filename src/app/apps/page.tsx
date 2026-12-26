@@ -14,6 +14,7 @@ import { integrationApps, officialApps } from "@/lib/quantalog-apps/entries";
 import { faqPage } from "@/lib/quantalog-apps/schema";
 import { breadcrumbs, graph, ORG_ID, SITE_ID } from "@/lib/schema";
 import { pageAlternates } from "@/lib/alternates";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { seoKeywords } from "@/lib/seo-keywords";
 
@@ -76,7 +77,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: META_DESCRIPTION,
   alternates: pageAlternates(PATH),
   keywords: seoKeywords("apps"),
@@ -158,8 +159,10 @@ export default function AppsPage() {
           another bill and another copy of your data that drifts out of date.
         </p>
         <p>
+          {/* Quantalog Apps run on the numbers you already track. An insight becomes a task in one click, an alert knows
+          about your goals, and a popup sends its leads straight to the same forms, alerts and invoices. */}
           Quantalog Apps run on the numbers you already track. An insight becomes a task in one click, an alert knows
-          about your goals, and a popup sends its leads straight to the same forms, alerts and invoices.
+          about your goals, and a popup sends its leads straight to the same forms and alerts.
         </p>
       </SplitStory>
 

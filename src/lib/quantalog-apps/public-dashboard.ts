@@ -14,6 +14,7 @@ export const publicDashboardApp: AppPage = {
   accent: "anyone can open.",
   description:
     "A read-only view of your workspace that needs no account and no login. Give a client their numbers, put traffic on an office screen, or publish stats openly.",
+  seoTitle: "Public analytics dashboard you can share by link",
   metaDescription:
     "Share a live, read-only analytics dashboard by link. No login for viewers, 14 panels you choose, server-side privacy and a new link whenever you need one.",
   keywords: ["public analytics dashboard", "share analytics with clients", "read-only dashboard link", "open startup stats", "client dashboard"],

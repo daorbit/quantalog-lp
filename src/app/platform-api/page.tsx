@@ -14,6 +14,7 @@ import { RelatedProducts } from "@/components/product/related-products";
 import { ApiEndpoints, type ApiEndpoint } from "@/components/product/api-endpoints";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { seoKeywords } from "@/lib/seo-keywords";
 import { pageAlternates } from "@/lib/alternates";
@@ -21,7 +22,7 @@ import { pageAlternates } from "@/lib/alternates";
 const PUBLISHED = "2025-11-01";
 const MODIFIED = BUILD_DATE;
 
-const TITLE = "Analytics API: White Label Stats for SaaS";
+const TITLE = "White label analytics platform and API for SaaS";
 
 const META_DESCRIPTION =
   "REST analytics API for SaaS and agencies. One key creates a project per customer and returns visitors, pageviews, top pages and referrers as JSON. Free tier.";
@@ -124,7 +125,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: META_DESCRIPTION,
   alternates: pageAlternates("/platform-api"),
   other: {

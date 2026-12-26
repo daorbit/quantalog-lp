@@ -97,7 +97,7 @@ export const reportingGuides: Guide[] = [
     slug: "client-reporting-without-login",
     category: "reporting",
     name: "Client reports without a login",
-    title: "Automated client reports your clients don't have to log in for",
+    title: "Automated analytics reports for clients, no login needed",
     headline: "Reports clients read, without another password.",
     description:
       "Send clients scheduled traffic and SEO reports by email, WhatsApp or Telegram, plus a read-only live dashboard and shareable SEO audit links that need no account.",

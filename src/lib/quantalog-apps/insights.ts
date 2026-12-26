@@ -14,6 +14,7 @@ export const insightsApp: AppPage = {
   accent: "without digging for it.",
   description:
     "Every Monday, Insights compares the last seven days with the seven before, keeps only what moved enough to matter, and Orbit sums up the week in two sentences.",
+  seoTitle: "Weekly website insights and analytics summary",
   metaDescription:
     "A weekly feed of what changed on your website: traffic, sources, pages, countries and campaigns, with a plain-language summary and one-click tasks.",
   keywords: ["weekly analytics summary", "website insights", "traffic changes", "automated analytics insights", "AI analytics summary"],

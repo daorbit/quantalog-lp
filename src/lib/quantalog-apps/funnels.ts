@@ -14,6 +14,7 @@ export const funnelsApp: AppPage = {
   accent: "where people leave.",
   description:
     "Line up the pages and events that lead to a sale, and see how many visitors make it through each one, where the rest drop off, and how long each step takes.",
+  seoTitle: "Website conversion funnel analytics",
   metaDescription:
     "Conversion funnels for your website. Mix pages and events, see drop-off per step, the biggest leak, time between steps and conversion over time.",
   keywords: ["conversion funnel analytics", "funnel drop-off", "checkout funnel", "website funnel tool", "step conversion rate"],

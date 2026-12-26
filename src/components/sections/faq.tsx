@@ -13,8 +13,11 @@ export function Faq() {
                 <br />
                 about <span className="text-accent">{site.name}</span>?
               </h2>
-              <p className="mt-5 max-w-xs text-lead leading-snug text-fg-muted">
+              {/* <p className="mt-5 max-w-xs text-lead leading-snug text-fg-muted">
                 Pricing, privacy, setup and invoicing, answered in plain words.
+              </p> */}
+              <p className="mt-5 max-w-xs text-lead leading-snug text-fg-muted">
+                Pricing, privacy and setup, answered in plain words.
               </p>
               <p className="mt-4 text-[14px] text-fg-muted">
                 Still stuck?{" "}

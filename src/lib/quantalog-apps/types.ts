@@ -23,6 +23,7 @@ export type AppPage = {
   title: string;
   accent: string;
   description: string;
+  seoTitle: string;
   metaDescription: string;
   keywords: string[];
   chips: { icon: Icon; label: string }[];

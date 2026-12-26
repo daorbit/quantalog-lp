@@ -1,12 +1,15 @@
 export const site = {
   name: "Quantalog",
-  tagline: "From first visit to paid invoice.",
-  seoTitle: "Analytics, lead forms and invoicing in one workspace",
+  // tagline: "From first visit to paid invoice.",
+  tagline: "From first visit to paying customer.",
+  // seoTitle: "Website analytics, lead forms and GST invoicing",
+  seoTitle: "Website analytics, lead forms and SEO audits",
   ogImage: "/og-image.jpg",
   // Kept under 160 characters so search results show it in full rather than
   // truncating mid-sentence. The longer pitch lives in the footer copy.
   description:
-    "See which visits become leads, bookings and paid invoices. Website analytics, lead forms and GST-ready invoicing in one workspace.",
+    // "See which visits become leads, bookings and paid invoices. Website analytics, lead forms and GST-ready invoicing in one workspace.",
+    "See which visits become leads, bookings and payments. Website analytics, lead forms and Search Console reports in one workspace.",
   url: "https://quantalog.daorbit.in",
   app: "https://studio-quantalog.daorbit.in",
   api: "https://quantalog-be.daorbit.in",
@@ -80,11 +83,11 @@ export const productNav = [
     label: "Forms",
     blurb: "Drag-and-drop forms with per-field drop-off analytics",
   },
-  {
-    href: "/invoicing",
-    label: "Invoicing",
-    blurb: "Quotations and GST-ready invoices, paid by UPI",
-  },
+  // {
+  //   href: "/invoicing",
+  //   label: "Invoicing",
+  //   blurb: "Quotations and GST-ready invoices, paid by UPI",
+  // },
   {
     href: "/platform-api",
     label: "Platform API",

@@ -11,7 +11,7 @@ import {
 import { site } from "@/lib/site";
 import { COMPARISON_CATEGORIES, type ComparisonCategoryInfo } from "@/lib/comparison-data/categories";
 import { FORM_COMPARISONS } from "@/lib/comparison-data/forms";
-import { INVOICING_COMPARISONS } from "@/lib/comparison-data/invoicing";
+// import { INVOICING_COMPARISONS } from "@/lib/comparison-data/invoicing";
 import { REPORTING_COMPARISONS } from "@/lib/comparison-data/reporting";
 import type { Comparison, ComparisonCategory, ComparisonEntry } from "@/lib/comparison-data/types";
 
@@ -24,9 +24,13 @@ export type {
 } from "@/lib/comparison-data/types";
 export { COMPARISON_CATEGORIES, comparisonCategory } from "@/lib/comparison-data/categories";
 
-const kb = (n: number) => (n >= 1024 ? `${(n / 1024).toFixed(0)} KB` : `${n} B`);
+const kb = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(0)} KB` : `${n} B`);
 const hours = (n: number) => (n === 0 ? "Live" : `${n} h`);
 const percent = (n: number) => `${n}%`;
+
+const FREE_PLAN = "One site and 10,000 events a month, with 7 days of history. Free forever.";
+const PLAN_PRICE = "Free for one site and 10,000 events a month, then fixed Starter and Pro plans.";
+const FUNNELS_UNLOCK = "Funnels is an app you unlock once per workspace.";
 
 const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
   {
@@ -68,7 +72,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       {
         point: "Script weight",
         ours: "About 8 KB gzipped, loaded async.",
-        theirs: "The gtag.js bundle is roughly two orders of magnitude larger.",
+        theirs: "About 160 KB gzipped for gtag.js, roughly 20 times larger.",
         verdict: "quantalog",
       },
       {
@@ -79,7 +83,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Funnels, cohorts and custom events",
-        ours: "Included on every plan, including free.",
+        ours: `Cohorts and custom events are on every plan. ${FUNNELS_UNLOCK}`,
         theirs: "Included. GA4's exploration reports cover funnels and cohorts.",
         verdict: "both",
       },
@@ -97,7 +101,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Price",
-        ours: "Free to 10k pageviews a month, then usage-based.",
+        ours: PLAN_PRICE,
         theirs: "Free, with GA360 for enterprise volume.",
         verdict: "both",
       },
@@ -105,8 +109,8 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
     metrics: [
       {
         label: "Tracking script, gzipped",
-        ours: 900,
-        theirs: 51200,
+        ours: 7672,
+        theirs: 160430,
         unit: "bytes",
         format: kb,
         lowerIsBetter: true,
@@ -185,7 +189,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Funnels and goals",
-        ours: "Included on every plan.",
+        ours: `Goals is a free app. ${FUNNELS_UNLOCK}`,
         theirs: "Included. Funnels are on paid plans.",
         verdict: "both",
       },
@@ -209,7 +213,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Free tier",
-        ours: "10k pageviews a month, free forever.",
+        ours: FREE_PLAN,
         theirs: "Paid after a trial.",
         verdict: "quantalog",
       },
@@ -240,7 +244,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
     intro:
       "Matomo is the most complete open-source analytics suite there is, and that is both its strength and the reason teams look elsewhere. This page is for anyone weighing that depth against what it costs to run.",
     whenTheirs:
-      "Stay with Matomo if you need full data ownership on your own infrastructure, log file analysis, or the breadth of its plugin ecosystem — heatmaps, session recording, A/B testing and tag management under one roof. Quantalog does none of those.",
+      "Stay with Matomo if you need full data ownership on your own infrastructure, log file analysis, or the breadth of its plugin ecosystem, with session recording and tag management under one roof. Quantalog has click and scroll heatmaps, but none of those.",
     rows: [
       {
         point: "Server to maintain",
@@ -267,7 +271,13 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
         verdict: "quantalog",
       },
       {
-        point: "Heatmaps and session recording",
+        point: "Heatmaps",
+        ours: "Built in. Clicks and scroll depth for each page, split by desktop, tablet and mobile.",
+        theirs: "Available as a premium feature.",
+        verdict: "both",
+      },
+      {
+        point: "Session recording",
         ours: "Not offered.",
         theirs: "Available as a premium feature.",
         verdict: "rival",
@@ -304,7 +314,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         q: "Can Quantalog replace a self-hosted Matomo?",
-        a: "For traffic, events, funnels, goals and SEO, yes. It cannot replace Matomo's heatmaps, session recording, A/B testing or tag manager, and it does not put the database on your own server.",
+        a: "For traffic, events, funnels, goals, heatmaps and SEO, yes. It cannot replace Matomo's session recording or tag manager, and it does not put the database on your own server.",
       },
       {
         q: "Which is lighter on page performance?",
@@ -332,8 +342,8 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Free tier",
-        ours: "Free to 10k pageviews a month, every feature included.",
-        theirs: "No free tier; paid plans only, after a trial.",
+        ours: FREE_PLAN,
+        theirs: "No free plan. A 7-day trial that asks for a card.",
         verdict: "quantalog",
       },
       {
@@ -344,7 +354,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Funnels, goals and retention cohorts",
-        ours: "Included on every plan.",
+        ours: `Retention cohorts are on every plan and Goals is a free app. ${FUNNELS_UNLOCK}`,
         theirs: "Event tracking and goals; funnels and retention cohorts are not part of the product.",
         verdict: "quantalog",
       },
@@ -374,9 +384,9 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Price",
-        ours: "Free to 10k pageviews a month, then usage-based.",
-        theirs: "Paid from the first pageview, priced by monthly pageviews.",
-        verdict: "quantalog",
+        ours: PLAN_PRICE,
+        theirs: "From $15 a month for 100,000 pageviews and up to 50 sites, according to its pricing page.",
+        verdict: "both",
       },
     ],
     faqs: [
@@ -390,7 +400,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         q: "Can I try Quantalog without paying?",
-        a: "Yes. The free tier covers 10k pageviews a month with every feature included, where Fathom is paid-only after its trial.",
+        a: "Yes. The Free plan covers one site and 10,000 events a month with 7 days of history, and needs no card. Fathom has no free plan; its 7-day trial asks for a card.",
       },
     ],
   },
@@ -426,7 +436,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Funnels and retention cohorts",
-        ours: "Included on every plan.",
+        ours: `Retention cohorts are on every plan. ${FUNNELS_UNLOCK}`,
         theirs: "Funnels and retention are in recent versions; depth is more limited than a dedicated product analytics tool.",
         verdict: "both",
       },
@@ -450,8 +460,8 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Cost model",
-        ours: "Free to 10k pageviews a month, then usage-based.",
-        theirs: "Free software; you pay for the server, or for Umami Cloud by event volume.",
+        ours: PLAN_PRICE,
+        theirs: "Free software if you run the server. Umami Cloud has a free plan with 100,000 events a month, then paid plans.",
         verdict: "both",
       },
     ],
@@ -502,7 +512,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Funnels, cohorts and custom events",
-        ours: "Included on every plan.",
+        ours: `Cohorts and custom events are on every plan. ${FUNNELS_UNLOCK}`,
         theirs: "Included, and deeper — path analysis, correlation, retention breakdowns.",
         verdict: "both",
       },
@@ -532,7 +542,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Price",
-        ours: "Free to 10k pageviews a month, then usage-based.",
+        ours: PLAN_PRICE,
         theirs: "Generous free tier by event volume, then usage-based across each product.",
         verdict: "both",
       },
@@ -578,7 +588,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Custom events, funnels and goals",
-        ours: "Included on every plan.",
+        ours: `Custom events are on every plan and Goals is a free app. ${FUNNELS_UNLOCK}`,
         theirs: "Pageviews and core web vitals; no custom events, funnels or goals.",
         verdict: "quantalog",
       },
@@ -614,7 +624,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Price",
-        ours: "Free to 10k pageviews a month, then usage-based.",
+        ours: PLAN_PRICE,
         theirs: "Free.",
         verdict: "both",
       },
@@ -630,7 +640,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         q: "Is Quantalog free like Cloudflare Web Analytics?",
-        a: "There is a free tier to 10k pageviews a month with every feature included. Above that it is usage-based, where Cloudflare's offering is free at any volume but far narrower.",
+        a: "There is a Free plan for one site and 10,000 events a month, with 7 days of history. Beyond that you move to a Starter or Pro plan, where Cloudflare's offering stays free but is far narrower.",
       },
     ],
   },
@@ -654,13 +664,13 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Free tier",
-        ours: "Free to 10k pageviews a month, every feature included.",
-        theirs: "No free tier for the hosted product; paid plans after a trial.",
-        verdict: "quantalog",
+        ours: FREE_PLAN,
+        theirs: "Five sites and one user under a fair use policy, with 30 days of history.",
+        verdict: "rival",
       },
       {
         point: "Funnels, goals and retention cohorts",
-        ours: "Included on every plan.",
+        ours: `Retention cohorts are on every plan and Goals is a free app. ${FUNNELS_UNLOCK}`,
         theirs: "Events and goals; funnels and retention cohorts are not part of the product.",
         verdict: "quantalog",
       },
@@ -696,9 +706,9 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         point: "Price",
-        ours: "Free to 10k pageviews a month, then usage-based.",
-        theirs: "Paid from the first pageview, priced by monthly pageviews.",
-        verdict: "quantalog",
+        ours: PLAN_PRICE,
+        theirs: "Free plan for hobby sites, then paid plans that keep data for longer.",
+        verdict: "both",
       },
     ],
     faqs: [
@@ -712,7 +722,7 @@ const ANALYTICS_COMPARISONS: ComparisonEntry[] = [
       },
       {
         q: "Can I try Quantalog without paying?",
-        a: "Yes. The free tier covers 10k pageviews a month with every feature included, where Simple Analytics is paid-only after its trial.",
+        a: "Yes. The Free plan covers one site and 10,000 events a month with 7 days of history, and needs no card. Simple Analytics has a free plan too, with five sites and 30 days of history, so try both on the same site and compare.",
       },
     ],
   },
@@ -724,7 +734,7 @@ const inCategory = (category: ComparisonCategory, entries: ComparisonEntry[]): C
 const COMPARISONS: Comparison[] = [
   ...inCategory("analytics", ANALYTICS_COMPARISONS),
   ...inCategory("forms", FORM_COMPARISONS),
-  ...inCategory("invoicing", INVOICING_COMPARISONS),
+  // ...inCategory("invoicing", INVOICING_COMPARISONS),
   ...inCategory("reporting", REPORTING_COMPARISONS),
 ];
 
@@ -752,6 +762,12 @@ export function getRelatedComparisons(current: Comparison, count: number): Compa
   const sameCategory = others.filter((c) => c.category === current.category);
   const rest = others.filter((c) => c.category !== current.category);
   return [...sameCategory, ...rest].slice(0, count);
+}
+
+export function comparisonSeoTitle(comparison: Comparison): string {
+  const alternative = `${comparison.rival} alternative`;
+  const full = `${alternative}: ${comparison.title}`;
+  return full.length > 60 ? alternative : full;
 }
 
 export const comparisonUrl = (slug: string) => `${site.url}/compare/${slug}`;

@@ -91,7 +91,8 @@ function Body() {
         <b> Browse all widgets</b>:
       </P>
       <Ul>
-        <Li><b>Visits to leads and revenue</b>: GA4 sessions for each source beside the leads, customers and revenue it brought, from Lead capture, form payments and Invoicing.</Li>
+        {/* <Li><b>Visits to leads and revenue</b>: GA4 sessions for each source beside the leads, customers and revenue it brought, from Lead capture, form payments and Invoicing.</Li> */}
+        <Li><b>Visits to leads and revenue</b>: GA4 sessions for each source beside the leads, customers and revenue it brought, from Lead capture and form payments.</Li>
         <Li><b>Landing pages to leads</b>: the same for each landing page, so you can see which pages turn visits into customers.</Li>
         <Li><b>Landing pages in Google Search</b>: GA4 sessions beside Search Console clicks, impressions and average position for each page. Search Console data uses its nearest range, like 7 or 28 days, and the widget says which.</Li>
       </Ul>

@@ -41,7 +41,7 @@ export default function QuotationGeneratorPage() {
     <>
       <JsonLd data={toolPageJsonLd(PAGE, FAQS)} />
 
-      <ToolPageHeader title="Free quotation generator" lead={LEAD} promises={PROMISES} />
+      <ToolPageHeader title="Free quotation maker and generator" lead={LEAD} promises={PROMISES} />
 
       <section aria-label="Quotation generator" className="mx-auto max-w-6xl px-4 pb-16 pt-12 sm:px-6 sm:pb-24 sm:pt-16">
         <GstInvoiceTool kind="quotation" />

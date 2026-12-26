@@ -55,10 +55,10 @@ export const allApps: AppEntry[] = [
   quantalog("alerts", "Quantalog Alerts", "Hear about traffic drops, spikes and stalled goals by email, Telegram or WhatsApp.", "/apps/alerts"),
   // quantalog("popups", "Quantalog Popups", "Show your lead capture forms as popups and slide-ins on your site.", "/apps/popups"),
   quantalog("bio", "Quantalog Link-in-bio & Smart Links", "A bio page for your socials and a smart link for every release, each with a short link and a QR code.", "/apps/link-in-bio"),
-  {
-    ...quantalog("invoicing", "Quantalog Invoicing", "Send quotations and GST-ready invoices to your leads, and see what is paid.", "/invoicing"),
-    mark: { kind: "quantalog", id: "invoicing", file: "quantalog-invoicing.png" },
-  },
+  // {
+  //   ...quantalog("invoicing", "Quantalog Invoicing", "Send quotations and GST-ready invoices to your leads, and see what is paid.", "/invoicing"),
+  //   mark: { kind: "quantalog", id: "invoicing", file: "quantalog-invoicing.png" },
+  // },
   quantalog("public-dashboard", "Quantalog Public Dashboard", "A live, read-only analytics dashboard at a link anyone can open.", "/apps/public-dashboard"),
   quantalog("seo-reports", "Quantalog SEO Reports", "Send a client a public link to any SEO audit, showing only what you choose.", "/apps/seo-reports"),
   quantalog("notes", "Quantalog Notes", "Private notes that float over any page. Press N to open them.", "/apps/notes"),

@@ -8,17 +8,20 @@ import { graph, breadcrumbs, ORG_ID, SITE_ID } from "@/lib/schema";
 import { site } from "@/lib/site";
 import { pageAlternates } from "@/lib/alternates";
 
+const TITLE = "Website analytics and SEO blog";
+
+const DESCRIPTION =
+  "Practical guides to website analytics, Google Search Console, GA4, AI search traffic, lead forms and SEO, plus product updates from the Quantalog team.";
+
 export const metadata: Metadata = {
-  title: "Blog",
-  description:
-    "Engineering notes and product updates from the Quantalog team — privacy-first analytics, real-time data, and the platform API.",
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: pageAlternates("/blog"),
   openGraph: {
     type: "website",
     url: `${site.url}/blog`,
-    title: "Blog",
-    description:
-      "Engineering notes and product updates from the Quantalog team.",
+    title: TITLE,
+    description: DESCRIPTION,
   },
 };
 

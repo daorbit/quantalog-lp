@@ -18,7 +18,8 @@ export const GA4_CHANNELS = [
 
 export const SEARCH_QUERIES: readonly SearchQueryRow[] = [
   { query: "cookieless analytics", clicks: 842, position: 2.4 },
-  { query: "gst invoice generator", clicks: 615, position: 3.1 },
+  // { query: "gst invoice generator", clicks: 615, position: 3.1 },
+  { query: "website traffic checker", clicks: 615, position: 3.1 },
   { query: "lead capture form builder", clicks: 388, position: 5.7 },
   { query: "search console dashboard", clicks: 214, position: 8.2 },
 ];

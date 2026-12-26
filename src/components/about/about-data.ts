@@ -36,7 +36,6 @@ export const principles = [
 
 export const exclusions = [
   "Session recording",
-  "Heatmaps",
   "Cross-site tracking",
   "Ad-platform attribution",
   "User-level profiles",
@@ -61,7 +60,7 @@ export const aboutFaqs = [
   },
   {
     q: "What does Quantalog deliberately not do?",
-    a: "No session recording, heatmaps, cross-site tracking, ad-platform attribution or user-level profiles. Each of those requires following an individual, which is exactly what Quantalog is designed not to do.",
+    a: "No session recording, cross-site tracking, ad-platform attribution or user-level profiles. Each of those requires following an individual, which is exactly what Quantalog is designed not to do. Heatmaps are available, and they show clicks and scroll depth for a page as a whole rather than replaying one person's visit.",
   },
   {
     q: "How do I get in touch?",

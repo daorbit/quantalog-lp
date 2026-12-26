@@ -16,12 +16,13 @@ import { ProductFaq } from "@/components/product/product-faq";
 import { RelatedProducts } from "@/components/product/related-products";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { seoKeywords } from "@/lib/seo-keywords";
 import { pageAlternates } from "@/lib/alternates";
 
 const PATH = "/search-visibility";
-const TITLE = "Google Search Console, inside your analytics";
+const TITLE = "Google Search Console dashboard for clicks and rankings";
 const PUBLISHED = "2026-09-27";
 const MODIFIED = BUILD_DATE;
 
@@ -146,7 +147,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: META_DESCRIPTION,
   alternates: pageAlternates(PATH),
   other: {

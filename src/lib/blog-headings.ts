@@ -1,5 +1,7 @@
 export type PostHeading = { id: string; text: string; level: 2 | 3 };
 
+const BODY_H1 = /<h1((?:\s[^>]*)?)>([\s\S]*?)<\/h1>/gi;
+
 const HEADING = /<h([23])((?:\s[^>]*)?)>([\s\S]*?)<\/h\1>/gi;
 
 const ENTITIES: Record<string, string> = {
@@ -27,6 +29,12 @@ function slugify(text: string): string {
       .trim()
       .replace(/\s+/g, "-")
       .slice(0, 60) || "section"
+  );
+}
+
+export function withoutBodyH1(html: string): string {
+  return html.replace(BODY_H1, (_, attrs: string, inner: string) =>
+    plainText(inner) ? `<h2${attrs}>${inner}</h2>` : "",
   );
 }
 

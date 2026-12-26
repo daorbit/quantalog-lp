@@ -3,7 +3,9 @@ type KeywordSet = { en: string[]; hi: string[] };
 const keywordSets = {
   home: {
     en: [
+      "website analytics",
       "web analytics",
+      "alternative to Google Analytics",
       "real-time analytics",
       "privacy-first analytics",
       "cookieless analytics",
@@ -26,8 +28,8 @@ const keywordSets = {
       "Google Search Console dashboard",
       "analytics MCP server for Claude and ChatGPT",
       "online form builder with payment",
-      "GST billing software",
-      "quotation software",
+      // "GST billing software",
+      // "quotation software",
     ],
     hi: [
       "website traffic kaise check kare",
@@ -35,10 +37,10 @@ const keywordSets = {
       "google analytics ka free alternative",
       "website ka seo kaise check kare",
       "online form kaise banaye",
-      "gst bill kaise banaye",
+      // "gst bill kaise banaye",
       "वेबसाइट ट्रैफिक कैसे चेक करें",
       "वेबसाइट एनालिटिक्स टूल",
-      "छोटे बिज़नेस के लिए बिलिंग सॉफ्टवेयर",
+      // "छोटे बिज़नेस के लिए बिलिंग सॉफ्टवेयर",
     ],
   },
   analytics: {
@@ -61,6 +63,8 @@ const keywordSets = {
       "Google Analytics alternative",
       "best Google Analytics alternative",
       "Google Analytics replacement",
+      "alternatives to Google Analytics",
+      "analytics without consent",
       "GA4 alternative for small business",
       "best web analytics tool for small business",
     ],
@@ -124,6 +128,9 @@ const keywordSets = {
       "free GST billing software",
       "online GST billing software",
       "GST invoicing software",
+      "GST quotation software",
+      "free GST invoice software",
+      "GST invoice and quotation software",
       "online invoicing software",
       "invoice and quotation maker",
       "quotation software",
@@ -160,6 +167,8 @@ const keywordSets = {
       "site crawl tool",
       "competitor SEO comparison",
       "compare my site against competitors",
+      "free SEO audit tool",
+      "Lighthouse SEO audit",
       "SEO audit report for clients",
     ],
     hi: [
@@ -176,6 +185,8 @@ const keywordSets = {
     en: [
       "Google Search Console dashboard",
       "Google Search Console integration",
+      "Search Console keywords",
+      "track Google rankings",
       "Search Console analytics",
       "Search Console report for clients",
       "Google search performance",
@@ -227,6 +238,8 @@ const keywordSets = {
   reports: {
     en: [
       "automated client reports",
+      "analytics reports for clients",
+      "white label analytics reports",
       "client reporting tool",
       "client reporting tool for agencies",
       "automated analytics reports",
@@ -324,6 +337,7 @@ const keywordSets = {
       "create invoice online free PDF",
       "GST invoice format",
       "GST bill format",
+      "GST bill generator",
       "tax invoice format India",
       "online GST bill maker",
       "GST invoice with UPI QR code",
@@ -342,7 +356,10 @@ const keywordSets = {
   },
   quotation: {
     en: [
+      "quotation maker",
       "quotation generator",
+      "online quotation generator",
+      "online quotation maker with GST",
       "free quotation maker",
       "online quotation maker",
       "quotation format",

@@ -14,6 +14,7 @@ export const experimentsApp: AppPage = {
   accent: "one clear winner out.",
   description:
     "Test a new headline, button or page against the original. Quantalog splits your visitors, counts who reaches your goal and calls the winner when the difference is real.",
+  seoTitle: "A/B testing tool for websites",
   metaDescription:
     "A/B testing for your website: page changes, split URL and code tests with no flicker, conversion and uplift per variant, and a winner called at 95% confidence.",
   keywords: ["ab testing tool", "split url test", "website ab test", "headline test", "conversion rate optimization"],

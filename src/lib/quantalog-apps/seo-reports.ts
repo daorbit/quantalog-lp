@@ -14,6 +14,7 @@ export const seoReportsApp: AppPage = {
   accent: "at a link your client can open.",
   description:
     "Each audited page gets its own read-only report link. Send it to a client or a teammate and they open it without a Quantalog account.",
+  seoTitle: "Shareable SEO audit reports for clients",
   metaDescription:
     "Shareable SEO audit reports. One read-only link per audited page, always showing the newest result, with server-side control over what readers see.",
   keywords: ["shareable SEO report", "client SEO report link", "white label SEO audit", "SEO audit sharing", "read-only SEO report"],

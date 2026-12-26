@@ -14,6 +14,7 @@ export const notesApp: AppPage = {
   accent: "over every page.",
   description:
     "Jot down ideas, to-dos and findings without leaving the report you're reading. Press N on any page, and your notes are there.",
+  seoTitle: "Floating notes for your analytics workspace",
   metaDescription:
     "Private notes that float over any page of your analytics workspace. Press N to open, drag anywhere, pin what matters, and search from the command menu.",
   keywords: ["notes in analytics", "floating notes", "private notes app", "keyboard shortcut notes", "marketing notes"],

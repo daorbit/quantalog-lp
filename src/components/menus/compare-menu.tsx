@@ -8,7 +8,8 @@ const REASONS = [
   "No cookie banner to lose visitors to",
   "Live numbers, not a 24-hour delay",
   "UPI payments and bookings inside your forms",
-  "GST invoices in the same login as your leads",
+  // "GST invoices in the same login as your leads",
+  "GA4 and Search Console beside your leads",
 ];
 
 const NEXT_STEPS = [

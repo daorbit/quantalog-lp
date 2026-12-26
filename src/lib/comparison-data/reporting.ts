@@ -18,8 +18,10 @@ const DELIVERY_ROW: ComparisonRow = {
 };
 
 const LEADS_ROW: ComparisonRow = {
-  point: "Leads and invoices beside the report",
-  ours: "Form leads, bookings and GST invoices sit in the same workspace, so you can show which channel produced paying customers.",
+  // point: "Leads and invoices beside the report",
+  point: "Leads and payments beside the report",
+  // ours: "Form leads, bookings and GST invoices sit in the same workspace, so you can show which channel produced paying customers.",
+  ours: "Form leads, bookings and payments sit in the same workspace, so you can show which channel produced paying customers.",
   theirs: "",
   verdict: "quantalog",
 };

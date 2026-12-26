@@ -8,7 +8,7 @@ export const quotationGuides: Guide[] = [
     slug: "how-to-make-a-quotation",
     category: "invoicing",
     name: "How to make a quotation",
-    title: "How to make a quotation with GST that customers can accept online",
+    title: "How to make a GST quotation customers can accept online",
     headline: "A quotation that gets a yes, and becomes the invoice.",
     description:
       "Write a GST quotation with items, HSN and SAC codes, a valid-until date and payment terms, send it by email or link, and let the customer accept or decline it online.",

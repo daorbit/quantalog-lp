@@ -7,13 +7,14 @@ import { WhyDoc } from "@/components/why/why-doc";
 import { WhyFaq } from "@/components/why/why-faq";
 import { WHY_DESCRIPTION, whyFaqs, whyStats } from "@/components/why/why-data";
 import { graph, breadcrumbs, ORG_ID, SITE_ID } from "@/lib/schema";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { pageAlternates } from "@/lib/alternates";
 
 const TITLE = "Why Quantalog";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: WHY_DESCRIPTION,
   alternates: pageAlternates("/why-quantalog"),
   openGraph: {

@@ -4,10 +4,12 @@ import { notFound } from "next/navigation";
 import { IconArrowRight, IconScale } from "@tabler/icons-react";
 import {
   comparisonCategory,
+  comparisonSeoTitle,
   getComparison,
   getComparisonSlugs,
   getRelatedComparisons,
 } from "@/lib/comparisons";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { Button, SectionHeading } from "@/components/ui";
 import { DocsBreadcrumb } from "@/components/docs-breadcrumb";
@@ -41,8 +43,10 @@ export async function generateMetadata({
   const c = getComparison(slug);
   if (!c) return { title: "Not found" };
 
+  const title = comparisonSeoTitle(c);
+
   return {
-    title: c.title,
+    title: pageTitle(title),
     description: c.description,
     alternates: pageAlternates(`/compare/${c.slug}`),
     keywords: [
@@ -56,12 +60,12 @@ export async function generateMetadata({
     openGraph: {
       type: "article",
       url: `${site.url}/compare/${c.slug}`,
-      title: c.title,
+      title,
       description: c.description,
     },
     twitter: {
       card: "summary_large_image",
-      title: c.title,
+      title,
       description: c.description,
     },
   };

@@ -14,6 +14,7 @@ export const alertsApp: AppPage = {
   accent: "not at month end.",
   description:
     "Alerts watches your sites around the clock and tells you when traffic drops or spikes, tracking stops, a goal falls behind or your forms go quiet.",
+  seoTitle: "Website traffic alerts by email, Telegram and WhatsApp",
   metaDescription:
     "Website alerts for traffic drops, spikes, stopped tracking, goals behind pace and quiet forms. Delivered to the bell, email, Telegram and WhatsApp.",
   keywords: ["website traffic alerts", "analytics anomaly alerts", "tracking stopped alert", "telegram website alerts", "whatsapp analytics alert"],

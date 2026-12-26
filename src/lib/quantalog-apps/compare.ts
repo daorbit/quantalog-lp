@@ -14,6 +14,7 @@ export const compareApp: AppPage = {
   accent: "you actually compete with.",
   description:
     "Put one of your pages beside up to ten competitor pages, score them all the same way, and get a ranked list of what would close the gap.",
+  seoTitle: "Compare your website against competitors",
   metaDescription:
     "Compare your pages with up to 10 competitors per site. Same scoring for everyone, score history over time, and a ranked list of what to fix first.",
   keywords: ["competitor page comparison", "SEO competitor analysis", "content gap tool", "competitor scoring", "page benchmark"],

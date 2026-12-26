@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { IconChevronRight } from "@tabler/icons-react";
 import { getPost, getRelatedPosts, getSlugs } from "@/lib/blog";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { JsonLd } from "@/components/json-ld";
 import { PostImage } from "@/components/post-image";
@@ -34,16 +35,17 @@ export async function generateMetadata({
   if (!post) return { title: "Post not found" };
 
   return {
-    title: post.title,
-    description: post.description,
+    title: pageTitle(post.seo.title),
+    description: post.seo.description,
+    ...(post.seo.keywords.length > 0 ? { keywords: post.seo.keywords } : {}),
     alternates: pageAlternates(`/blog/${post.slug}`),
     // Honours the CMS SEO panel; the sitemap leaves these out to match.
     ...(post.noIndex ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       type: "article",
       url: `${site.url}/blog/${post.slug}`,
-      title: post.title,
-      description: post.description,
+      title: post.seo.title,
+      description: post.seo.description,
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
       authors: [post.author.name],
@@ -51,8 +53,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: post.title,
-      description: post.description,
+      title: post.seo.title,
+      description: post.seo.description,
     },
   };
 }

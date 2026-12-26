@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/json-ld";
 import { GuideGrid } from "@/components/guides/guide-grid";
 import { GUIDES, GUIDE_CATEGORIES, guidePath, guidesIn } from "@/lib/guides";
 import { graph, breadcrumbs, ORG_ID, SITE_ID } from "@/lib/schema";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { pageAlternates } from "@/lib/alternates";
 
@@ -14,7 +15,7 @@ const DESCRIPTION =
   "Step-by-step guides to connecting Google Analytics and Search Console to Claude and ChatGPT, cookieless analytics, checking website traffic and taking UPI payments in forms.";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: DESCRIPTION,
   alternates: pageAlternates("/guides"),
   openGraph: {

@@ -1,6 +1,8 @@
 import { BUILD_DATE } from "@/lib/build-date";
 import { site } from "@/lib/site";
 
+export const FREE_PLAN_OFFER = "One site and 10,000 events per month, free forever";
+
 export const ORG_ID = `${site.url}/#organization`;
 export const SITE_ID = `${site.url}/#website`;
 
@@ -132,7 +134,7 @@ export function service({
   const o = offer ?? {
     name: "Free",
     price: "0",
-    description: "10k pageviews per month, free forever",
+    description: FREE_PLAN_OFFER,
   };
   return {
     "@type": "Service",

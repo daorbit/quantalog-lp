@@ -1,5 +1,6 @@
 import { getCmsPage, listCmsPages, type CmsPage } from "@/lib/cms";
-import { withHeadingIds, type PostHeading } from "@/lib/blog-headings";
+import { withHeadingIds, withoutBodyH1, type PostHeading } from "@/lib/blog-headings";
+import { withoutBrand } from "@/lib/page-title";
 
  
 const BLOG_GROUP = "blogs";
@@ -33,7 +34,10 @@ export type PostMeta = {
   noIndex: boolean;
 };
 
+export type PostSeo = { title: string; description: string; keywords: string[] };
+
 export type Post = PostMeta & {
+  seo: PostSeo;
   html: string;
   headings: PostHeading[];
   readingMinutes: number;
@@ -50,7 +54,7 @@ function toMeta(page: CmsPage): PostMeta {
   return {
     slug: page.slug,
     title: page.title,
-    description: page.description ?? "",
+    description: page.description || page.seo?.description || "",
     date: page.publishedAt ?? page.updatedAt,
     updated: page.updatedAt,
     tags: page.tags ?? [],
@@ -61,6 +65,17 @@ function toMeta(page: CmsPage): PostMeta {
       ? page.thumbnailImage
       : (page.heroImage ?? { url: "", alt: "" }),
     noIndex: page.seo?.noIndex ?? false,
+  };
+}
+
+function toSeo(page: CmsPage): PostSeo {
+  return {
+    title: withoutBrand(page.seo?.title || page.title),
+    description: page.seo?.description || page.description || "",
+    keywords: (page.seo?.keywords ?? "")
+      .split(",")
+      .map((keyword) => keyword.trim())
+      .filter(Boolean),
   };
 }
 
@@ -83,9 +98,10 @@ export async function getPost(slug: string): Promise<Post | undefined> {
   // A page outside the blog group is not a post, even if the slug matches.
   if (!page || page.group !== BLOG_GROUP) return undefined;
 
-  const { html, headings } = withHeadingIds(page.content ?? "");
+  const { html, headings } = withHeadingIds(withoutBodyH1(page.content ?? ""));
   return {
     ...toMeta(page),
+    seo: toSeo(page),
     html,
     headings,
     readingMinutes: toReadingMinutes(html),

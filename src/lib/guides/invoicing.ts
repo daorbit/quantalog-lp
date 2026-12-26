@@ -10,17 +10,21 @@ export const invoicingGuides: Guide[] = [
     slug: "gst-billing-software-for-small-business",
     category: "invoicing",
     name: "GST billing software",
-    title: "Free GST billing software for small businesses in India",
+    title: "Free online GST invoice and billing software for India",
     headline: "GST bills that are right the first time.",
     description:
-      "Make GST invoices with CGST, SGST or IGST worked out from the place of supply, HSN and SAC codes, a UPI QR code and a GSTR-1-ready export. Free in every Quantalog workspace.",
+      "Free GST invoice and billing software for small businesses: CGST, SGST and IGST worked out, HSN codes, UPI QR, quotations and a GSTR-1-ready export.",
     answer:
-      "Quantalog Invoicing is free GST billing software for small businesses. Save your GSTIN once and every invoice is titled Tax invoice, carries an HSN or SAC code and GST rate on each line, works out the place of supply from the customer's GSTIN or state, and splits tax into CGST and SGST within your state or IGST across states. Rupee invoices get a UPI QR code for the amount due, and the Reports tab exports a GST summary laid out like GSTR-1.",
+      "Quantalog Invoicing is free online GST invoice and billing software for small businesses in India. Save your GSTIN once and every invoice is titled Tax invoice, carries an HSN or SAC code and GST rate on each line, works out the place of supply from the customer's GSTIN or state, and splits tax into CGST and SGST within your state or IGST across states. Rupee invoices get a UPI QR code for the amount due, and the Reports tab exports a GST summary laid out like GSTR-1.",
     keywords: [
       "GST billing software",
       "free GST billing software",
       "GST billing software for small business",
       "online GST billing software",
+      "free GST invoice software",
+      "free online GST invoice software",
+      "free GST software",
+      "GST quotation software",
       "GST invoice software India",
       "billing software with UPI QR",
       "GSTR-1 export",
@@ -81,6 +85,10 @@ export const invoicingGuides: Guide[] = [
       {
         q: "Is Quantalog's GST billing software free?",
         a: "Yes. Invoicing is free in every Quantalog workspace, on every plan. Orbit drafting uses the workspace's AI question allowance.",
+      },
+      {
+        q: "Can it make GST quotations too?",
+        a: "Yes. Quotations are part of Invoicing, and an accepted quotation becomes an invoice in one click. For a single quotation or invoice without an account, use the free generators on this site.",
       },
       {
         q: "Does it split GST into CGST, SGST and IGST?",

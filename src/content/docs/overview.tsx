@@ -38,7 +38,7 @@ function Body() {
   data-site="YOUR_SITE_ID"></script>`}</Pre>
 
       <Callout>
-        The tracker is under 1&nbsp;KB, sets no cookies, and reports SPA route
+        The tracker is about 8&nbsp;KB gzipped, sets no cookies, and reports SPA route
         changes automatically. No consent banner required.
       </Callout>
 

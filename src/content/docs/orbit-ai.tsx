@@ -54,7 +54,7 @@ function Body() {
         top search queries and pages. Search Console only offers set ranges, so
         Orbit uses the one closest to your dates (7, 28 or 90 days and so on).
       </P>
-      <P>
+      {/* <P>
         When a question is about money (revenue, sales, payments, customers,
         invoices), Orbit also gets your leads, customers and revenue for those
         dates, by channel, landing page and campaign. Revenue counts paid form
@@ -62,6 +62,14 @@ function Body() {
         lead first came from. So &quot;which channel brought the most revenue last
         month, and how many GA4 sessions did it take?&quot; gets one answer from all
         three.
+      </P> */}
+      <P>
+        When a question is about money (revenue, sales, payments, customers), Orbit
+        also gets your leads, customers and revenue for those dates, by channel,
+        landing page and campaign. Revenue counts paid form payments, credited to
+        where each lead first came from. So &quot;which channel brought the most
+        revenue last month, and how many GA4 sessions did it take?&quot; gets one
+        answer from all three.
       </P>
       <Ul>
         <Li>

@@ -14,6 +14,7 @@ export const mediaApp: AppPage = {
   accent: "every file you use.",
   description:
     "Every image, video and document you upload lives in one place, whether you add it here or pick it from a post, a form or your branding.",
+  seoTitle: "Media library for posts, forms and branding",
   metaDescription:
     "A media library for your workspace. Upload by drag and drop, search and filter, preview inline, and reuse files across posts, forms and branding.",
   keywords: ["media library", "file manager", "image library for marketing", "asset library", "upload manager"],

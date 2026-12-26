@@ -15,6 +15,7 @@ import { ProductFaq } from "@/components/product/product-faq";
 import { RelatedProducts } from "@/components/product/related-products";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { seoKeywords } from "@/lib/seo-keywords";
 import { pageAlternates } from "@/lib/alternates";
@@ -22,8 +23,10 @@ import { pageAlternates } from "@/lib/alternates";
 const PUBLISHED = "2025-11-01";
 const MODIFIED = BUILD_DATE;
 
+const TITLE = "Free SEO audit tool with Lighthouse scores";
+
 const META_DESCRIPTION =
-  "A free SEO audit tool built into your analytics. Lighthouse scores, structured data checks, broken links and Core Web Vitals — with history.";
+  "Free SEO audit tool built into your analytics: Lighthouse scores, broken links, structured data and Core Web Vitals for any page you track, with history.";
 
 const DESCRIPTION =
   "A free SEO audit tool built into your analytics. Run Lighthouse scores, meta tag and heading checks, structured data validation, broken link detection and Core Web Vitals against any page you already track — with history, so a fix is provable.";
@@ -114,7 +117,7 @@ const compareSteps = [
 const faqs = [
   {
     q: "Is the SEO audit tool free?",
-    a: "Audits are included on every plan, including the free tier — there is no separate SEO subscription. The free tier covers 10,000 pageviews a month and the audit features described on this page.",
+    a: "Audits are included on every plan, including the free tier — there is no separate SEO subscription. The Free plan covers one site and 10,000 events a month, with 3 audits and 1 site crawl a month.",
   },
   {
     q: "What does a Quantalog SEO audit check?",
@@ -147,7 +150,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "SEO audit tool with Lighthouse scores",
+  title: pageTitle(TITLE),
   description: META_DESCRIPTION,
   alternates: pageAlternates("/seo-audits"),
   other: {
@@ -158,12 +161,12 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: `${site.url}/seo-audits`,
-    title: "SEO audit tool with Lighthouse scores",
+    title: TITLE,
     description: META_DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: "SEO audit tool with Lighthouse scores",
+    title: TITLE,
     description: META_DESCRIPTION,
   },
 };
@@ -173,7 +176,7 @@ export default function SeoAuditsPage() {
     {
       "@type": "WebPage",
       "@id": `${site.url}/seo-audits#page`,
-      name: "SEO audit tool with Lighthouse scores",
+      name: TITLE,
       description: META_DESCRIPTION,
       url: `${site.url}/seo-audits`,
       isPartOf: { "@id": SITE_ID },
@@ -182,13 +185,13 @@ export default function SeoAuditsPage() {
     },
     service({
       path: "/seo-audits",
-      name: "SEO audit tool with Lighthouse scores",
+      name: TITLE,
       description: META_DESCRIPTION,
       serviceType: "SEO audit",
     }),
     article({
       path: "/seo-audits",
-      headline: "SEO audit tool with Lighthouse scores",
+      headline: TITLE,
       description: META_DESCRIPTION,
       published: PUBLISHED,
       modified: MODIFIED,

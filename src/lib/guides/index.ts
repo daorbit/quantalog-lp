@@ -3,9 +3,9 @@ import { analyticsGuides } from "./analytics";
 import { searchConsoleGuides } from "./search-console";
 import { seoAuditGuides } from "./seo-audits";
 import { reportingGuides } from "./reporting";
-import { invoicingGuides } from "./invoicing";
-import { invoicingPaymentGuides } from "./invoicing-payments";
-import { quotationGuides } from "./quotations";
+// import { invoicingGuides } from "./invoicing";
+// import { invoicingPaymentGuides } from "./invoicing-payments";
+// import { quotationGuides } from "./quotations";
 import { growthGuides } from "./growth";
 import { formsGuides } from "./forms";
 import type { Guide, GuideCategory } from "./types";
@@ -18,9 +18,9 @@ export const GUIDES: Guide[] = [
   ...searchConsoleGuides,
   ...seoAuditGuides,
   ...reportingGuides,
-  ...invoicingGuides,
-  ...quotationGuides,
-  ...invoicingPaymentGuides,
+  // ...invoicingGuides,
+  // ...quotationGuides,
+  // ...invoicingPaymentGuides,
   ...formsGuides,
   ...growthGuides,
 ];
@@ -31,7 +31,7 @@ export const GUIDE_CATEGORIES: { id: GuideCategory; label: string }[] = [
   { id: "search", label: "Google Search Console" },
   { id: "seo", label: "SEO audits" },
   { id: "reporting", label: "Client reporting" },
-  { id: "invoicing", label: "Invoices and quotations" },
+  // { id: "invoicing", label: "Invoices and quotations" },
   { id: "growth", label: "Forms, bookings and payments" },
 ];
 

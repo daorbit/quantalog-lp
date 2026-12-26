@@ -36,7 +36,8 @@ export const GOOGLE_FEATURES = [
   {
     icon: IconClick,
     title: "Google beside your own data",
-    body: "GA4 sessions and Search Console clicks next to Quantalog's cookieless visits, form leads and invoices.",
+    // body: "GA4 sessions and Search Console clicks next to Quantalog's cookieless visits, form leads and invoices.",
+    body: "GA4 sessions and Search Console clicks next to Quantalog's cookieless visits, form leads and payments.",
   },
   {
     icon: IconRobot,
@@ -89,7 +90,8 @@ export const GOOGLE_FAQS = [
   },
   {
     q: "Why use Quantalog if I already have GA4?",
-    a: "GA4 misses visitors who decline cookies, and it knows nothing about your leads or invoices. Quantalog's cookieless analytics counts every visit, and the GA4 and Search Console numbers sit next to it, so you compare them in one place.",
+    // a: "GA4 misses visitors who decline cookies, and it knows nothing about your leads or invoices. Quantalog's cookieless analytics counts every visit, and the GA4 and Search Console numbers sit next to it, so you compare them in one place.",
+    a: "GA4 misses visitors who decline cookies, and it knows nothing about your leads or payments. Quantalog's cookieless analytics counts every visit, and the GA4 and Search Console numbers sit next to it, so you compare them in one place.",
   },
   {
     q: "How fresh is the data?",

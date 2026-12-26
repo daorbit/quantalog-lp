@@ -183,6 +183,7 @@ export const searchConsoleGuides: Guide[] = [
       "how to submit sitemap to Google Search Console",
       "sitemap couldn't fetch",
       "resubmit sitemap",
+      "how to update sitemap in Google Search Console",
       "sitemap status Search Console",
       "sitemap kaise submit kare",
     ],
@@ -232,6 +233,10 @@ export const searchConsoleGuides: Guide[] = [
       {
         q: "How long does Google take to read a sitemap?",
         a: "From a few hours to a few days. It shows as Pending until Google has read it.",
+      },
+      {
+        q: "How do I update a sitemap in Google Search Console?",
+        a: "Update the file at the same address and Google picks up the change the next time it reads it. To ask for a new read sooner, submit the same address again. If the address changed, submit the new one and remove the old one.",
       },
       {
         q: "Does submitting a sitemap get my pages indexed?",

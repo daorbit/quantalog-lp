@@ -146,7 +146,7 @@ function Body() {
         steps on their own page, each showing its own webhook URL.
       </P>
 
-      <H3 id="payment-invoices">Invoices for paid responses</H3>
+      {/* <H3 id="payment-invoices">Invoices for paid responses</H3>
       <P>
         A form with a payment field can create an invoice for every response
         that is paid. Open the payment field&apos;s properties in the form
@@ -172,7 +172,7 @@ function Body() {
           to the invoice, where the client can download the PDF. If it could
           not be created, <b>Retry invoice</b> tries again.
         </Li>
-      </Ul>
+      </Ul> */}
 
       <H3 id="connecting">Connecting Razorpay</H3>
       <P>
@@ -486,21 +486,26 @@ function Body() {
           <b>Form payments</b> count against the source of the response that
           paid.
         </Li>
-        <Li>
+        {/* <Li>
           <b>Paid invoices</b> from Quantalog Invoicing count against the
           first form response with the same email as the invoice&apos;s
           client. An invoice with no matching response shows as{" "}
           <b>Not from a form</b>.
-        </Li>
-        <Li>
+        </Li> */}
+        {/* <Li>
           Amounts are shown in your invoicing currency (INR or USD) using the
           daily exchange rate. Other currencies are listed separately.
+        </Li> */}
+        <Li>
+          Amounts are shown in INR or USD using the daily exchange rate. Other
+          currencies are listed separately.
         </Li>
       </Ul>
-      <Callout>
+      {/* <Callout>
         Invoices only count when the Invoicing app is on. The figures refresh
         about every 10 minutes.
-      </Callout>
+      </Callout> */}
+      <Callout>The figures refresh about every 10 minutes.</Callout>
 
       <H2 id="more">More on forms</H2>
       <Ul>

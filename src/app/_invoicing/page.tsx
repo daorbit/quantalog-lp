@@ -17,6 +17,7 @@ import { RelatedProducts } from "@/components/product/related-products";
 import { ProductComparisons } from "@/components/product/product-comparisons";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { seoKeywords } from "@/lib/seo-keywords";
 import { formatDate } from "@/lib/blog";
@@ -25,7 +26,7 @@ import { pageAlternates } from "@/lib/alternates";
 const PUBLISHED = "2026-10-29";
 const MODIFIED = BUILD_DATE;
 
-const TITLE = "GST invoicing software with quotations and UPI QR";
+const TITLE = "Free GST quotation and invoice software with UPI QR";
 
 const META_DESCRIPTION =
   "Send quotations and GST invoices from the workspace your leads are in, with CGST, SGST and IGST worked out, a UPI QR for the amount due and trackable links.";
@@ -163,7 +164,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: META_DESCRIPTION,
   alternates: pageAlternates("/invoicing"),
   keywords: seoKeywords("invoicing"),

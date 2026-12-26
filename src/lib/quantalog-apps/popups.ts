@@ -14,6 +14,7 @@ export const popupsApp: AppPage = {
   accent: "at the right moment.",
   description:
     "Show any published lead capture form as a popup or a corner slide-in, triggered by time, scroll or exit intent. It runs through the script you already installed.",
+  seoTitle: "Website popup builder for lead forms",
   metaDescription:
     "Website popups and slide-ins for your lead forms. Delay, scroll and exit-intent triggers, page and device targeting, and conversion per popup. No new code.",
   keywords: ["website popup builder", "exit intent popup", "slide-in form", "lead capture popup", "popup conversion tracking"],

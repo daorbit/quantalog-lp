@@ -20,7 +20,8 @@ export function GoogleData() {
         <SectionHeading
           eyebrow="Google Analytics & Search Console"
           title="Your Google data, next to your own."
-          body="Connect a GA4 property and a Search Console site, and read them beside your cookieless traffic, leads and invoices. One dashboard instead of three tabs."
+          // body="Connect a GA4 property and a Search Console site, and read them beside your cookieless traffic, leads and invoices. One dashboard instead of three tabs."
+          body="Connect a GA4 property and a Search Console site, and read them beside your cookieless traffic, leads and payments. One dashboard instead of three tabs."
           centered
         />
         <div className="mt-8 flex justify-center gap-2 sm:gap-3">

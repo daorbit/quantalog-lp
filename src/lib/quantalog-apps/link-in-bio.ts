@@ -14,6 +14,7 @@ export const linkInBioApp: AppPage = {
   accent: "and one for every release.",
   description:
     "A bio page for your Instagram, TikTok and YouTube profiles, and a smart link for each song, video or product with a button for every service it is on. Each gets a short link, a QR code and stats on where visitors came from.",
+  seoTitle: "Link in bio page and smart links with stats",
   metaDescription:
     "Make a link-in-bio page and a smart link for every song, video or product, each with a short link, a QR code and stats on where visitors came from.",
   keywords: [

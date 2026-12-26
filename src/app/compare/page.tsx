@@ -6,16 +6,19 @@ import { Cta } from "@/components/sections/cta";
 import { CompareCard } from "@/components/compare/compare-card";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, ORG_ID, SITE_ID } from "@/lib/schema";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { pageAlternates } from "@/lib/alternates";
 
-const TITLE = "Analytics, forms and invoicing comparisons";
+// const TITLE = "Google Analytics, Typeform and Zoho alternatives";
+const TITLE = "Google Analytics and Typeform alternatives";
 
 const DESCRIPTION =
-  "How Quantalog compares to Google Analytics, Plausible, Google Forms, Typeform, Calendly, Zoho Invoice, AgencyAnalytics and other tools: features, limits and price, including where the other tool is the better choice.";
+  // "How Quantalog compares to Google Analytics, Plausible, Google Forms, Typeform, Calendly, Zoho Invoice, AgencyAnalytics and other tools: features, limits and price, including where the other tool is the better choice.";
+  "How Quantalog compares to Google Analytics, Plausible, Google Forms, Typeform, Calendly, AgencyAnalytics and other tools: features, limits and price, including where the other tool is the better choice.";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: DESCRIPTION,
   alternates: pageAlternates("/compare"),
   openGraph: {

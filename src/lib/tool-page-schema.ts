@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { Faq } from "@/lib/faqs";
 import { graph, breadcrumbs, ORG_ID, SITE_ID } from "@/lib/schema";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { pageAlternates } from "@/lib/alternates";
 
@@ -16,7 +17,7 @@ type ToolPage = {
 
 export function toolPageMetadata(page: ToolPage): Metadata {
   return {
-    title: page.title,
+    title: pageTitle(page.title),
     description: page.description,
     alternates: pageAlternates(page.path),
     keywords: page.keywords,

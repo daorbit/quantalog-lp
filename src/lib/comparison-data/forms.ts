@@ -18,12 +18,12 @@ const PIPELINE_ROW: ComparisonRow = {
   verdict: "quantalog",
 };
 
-const INVOICE_ROW: ComparisonRow = {
-  point: "Paid response to GST invoice",
-  ours: "A paid response can create a paid GST invoice in Quantalog Invoicing on its own, linked to the customer.",
-  theirs: "",
-  verdict: "quantalog",
-};
+// const INVOICE_ROW: ComparisonRow = {
+//   point: "Paid response to GST invoice",
+//   ours: "A paid response can create a paid GST invoice in Quantalog Invoicing on its own, linked to the customer.",
+//   theirs: "",
+//   verdict: "quantalog",
+// };
 
 const ANALYTICS_ROW: ComparisonRow = {
   point: "Website analytics in the same login",
@@ -96,7 +96,7 @@ export const FORM_COMPARISONS: ComparisonEntry[] = [
         theirs: "Email notifications to the form owner.",
         verdict: "quantalog",
       },
-      withTheirs(INVOICE_ROW, "Not offered. Google Forms has no invoicing."),
+      // withTheirs(INVOICE_ROW, "Not offered. Google Forms has no invoicing."),
       {
         point: "Price and limits",
         ours: "Free plan: 1 form and 100 responses a month. Starter raises that to 10 forms and 2,000 responses, Pro to 50 forms and 25,000.",
@@ -165,7 +165,7 @@ export const FORM_COMPARISONS: ComparisonEntry[] = [
         PIPELINE_ROW,
         "Responses are reviewed in Results. Pipeline work usually happens in a connected CRM."
       ),
-      withTheirs(INVOICE_ROW, "Not offered. Typeform has no invoicing."),
+      // withTheirs(INVOICE_ROW, "Not offered. Typeform has no invoicing."),
       {
         point: "AI form building",
         ours: "Orbit drafts a form from a sentence or a photo of a paper form, and edits it when you ask.",
@@ -206,9 +206,11 @@ export const FORM_COMPARISONS: ComparisonEntry[] = [
     mark: BRAND_MARKS.tally,
     title: "Quantalog vs Tally Forms",
     description:
-      "A Tally Forms alternative for businesses that need what happens after the form: UPI payments through Razorpay, Cashfree or PayU, bookings with Google Meet, lead follow-up and GST invoices for paid responses.",
+      // "A Tally Forms alternative for businesses that need what happens after the form: UPI payments through Razorpay, Cashfree or PayU, bookings with Google Meet, lead follow-up and GST invoices for paid responses.",
+      "A Tally Forms alternative for businesses that need what happens after the form: UPI payments through Razorpay, Cashfree or PayU, bookings with Google Meet and lead follow-up.",
     intro:
-      "Tally gives away almost everything, with unlimited forms and submissions on its free plan under fair use. It is hard to beat on price, and this page will not pretend otherwise. It is for teams that need Indian payments, bookings, lead follow-up and invoices around their forms.",
+      // "Tally gives away almost everything, with unlimited forms and submissions on its free plan under fair use. It is hard to beat on price, and this page will not pretend otherwise. It is for teams that need Indian payments, bookings, lead follow-up and invoices around their forms.",
+      "Tally gives away almost everything, with unlimited forms and submissions on its free plan under fair use. It is hard to beat on price, and this page will not pretend otherwise. It is for teams that need Indian payments, bookings and lead follow-up around their forms.",
     whenTheirs:
       "Stay with Tally if you want unlimited forms and responses for free and a fast, document-style editor. For simple forms that send answers to Notion, Airtable, Sheets or a webhook, Tally is the better value.",
     checkedOn: CHECKED_ON,
@@ -242,7 +244,7 @@ export const FORM_COMPARISONS: ComparisonEntry[] = [
         PIPELINE_ROW,
         "Responses are listed in Tally or sent to a connected tool, where follow-up happens."
       ),
-      withTheirs(INVOICE_ROW, "Not offered. Tally has no invoicing."),
+      // withTheirs(INVOICE_ROW, "Not offered. Tally has no invoicing."),
       withTheirs(ANALYTICS_ROW, "Not offered. Tally is a form builder, not a website analytics tool."),
       {
         point: "Integrations",
@@ -260,7 +262,8 @@ export const FORM_COMPARISONS: ComparisonEntry[] = [
     faqs: [
       {
         q: "Why pay for Quantalog when Tally is free?",
-        a: "If a form only needs to collect answers, you probably should not. Quantalog earns its place when the form has to take a UPI payment, book a Meet call, move the lead through follow-up stages and turn a paid response into a GST invoice, all next to the analytics that brought the visitor.",
+        // a: "If a form only needs to collect answers, you probably should not. Quantalog earns its place when the form has to take a UPI payment, book a Meet call, move the lead through follow-up stages and turn a paid response into a GST invoice, all next to the analytics that brought the visitor.",
+        a: "If a form only needs to collect answers, you probably should not. Quantalog earns its place when the form has to take a UPI payment, book a Meet call and move the lead through follow-up stages, all next to the analytics that brought the visitor.",
       },
       {
         q: "Does Quantalog take UPI payments?",
@@ -278,9 +281,11 @@ export const FORM_COMPARISONS: ComparisonEntry[] = [
     mark: BRAND_MARKS.jotform,
     title: "Quantalog vs Jotform",
     description:
-      "A Jotform alternative for small businesses that want forms tied to their website traffic: UPI payments, bookings with Google Meet, lead follow-up and GST invoices for paid responses, in one workspace.",
+      // "A Jotform alternative for small businesses that want forms tied to their website traffic: UPI payments, bookings with Google Meet, lead follow-up and GST invoices for paid responses, in one workspace.",
+      "A Jotform alternative for small businesses that want forms tied to their website traffic: UPI payments, bookings with Google Meet and lead follow-up, in one workspace.",
     intro:
-      "Jotform is one of the most complete form platforms available, with thousands of templates, approvals, PDF documents, e-signatures and its own tables. Quantalog is narrower. This page is for small businesses that use a fraction of Jotform and want their forms tied to traffic, bookings and invoices.",
+      // "Jotform is one of the most complete form platforms available, with thousands of templates, approvals, PDF documents, e-signatures and its own tables. Quantalog is narrower. This page is for small businesses that use a fraction of Jotform and want their forms tied to traffic, bookings and invoices.",
+      "Jotform is one of the most complete form platforms available, with thousands of templates, approvals, PDF documents, e-signatures and its own tables. Quantalog is narrower. This page is for small businesses that use a fraction of Jotform and want their forms tied to traffic, bookings and payments.",
     whenTheirs:
       "Stay with Jotform if you rely on its approval flows, PDF editor, e-signatures, compliance plans or its huge template and integration library. As a form platform it does far more than Quantalog.",
     checkedOn: CHECKED_ON,
@@ -322,10 +327,10 @@ export const FORM_COMPARISONS: ComparisonEntry[] = [
         "Submissions land in Jotform Tables, which you can arrange into your own workflow.",
         "both"
       ),
-      withTheirs(
-        INVOICE_ROW,
-        "PDF documents can be generated from submissions. GST invoice numbering, tax split and reports are not part of the product."
-      ),
+      // withTheirs(
+      //   INVOICE_ROW,
+      //   "PDF documents can be generated from submissions. GST invoice numbering, tax split and reports are not part of the product."
+      // ),
     ],
     faqs: [
       {
@@ -348,7 +353,8 @@ export const FORM_COMPARISONS: ComparisonEntry[] = [
     logo: siCalendly,
     title: "Quantalog vs Calendly",
     description:
-      "A Calendly alternative for Indian businesses: a booking field with Google Meet links inside a full form, UPI payments through Razorpay, Cashfree or PayU, lead follow-up and GST invoices for paid bookings.",
+      // "A Calendly alternative for Indian businesses: a booking field with Google Meet links inside a full form, UPI payments through Razorpay, Cashfree or PayU, lead follow-up and GST invoices for paid bookings.",
+      "A Calendly alternative for Indian businesses: a booking field with Google Meet links inside a full form, UPI payments through Razorpay, Cashfree or PayU, and lead follow-up.",
     intro:
       "Calendly is the scheduler most teams reach for first, and as a pure scheduler it is hard to fault. Quantalog's booking is a field inside a form. It makes sense when the booking starts a sale: a paid consultation, a demo request with qualifying questions, or a class that needs a UPI payment.",
     whenTheirs:
@@ -405,7 +411,7 @@ export const FORM_COMPARISONS: ComparisonEntry[] = [
         verdict: "both",
       },
       withTheirs(PIPELINE_ROW, "Bookings are listed in Calendly. Follow-up usually happens in a connected CRM."),
-      withTheirs(INVOICE_ROW, "Not offered. Calendly takes the payment but does not issue GST invoices."),
+      // withTheirs(INVOICE_ROW, "Not offered. Calendly takes the payment but does not issue GST invoices."),
     ],
     faqs: [
       {

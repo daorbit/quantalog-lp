@@ -14,6 +14,7 @@ export const growthRadarApp: AppPage = {
   accent: "and whether the fix helped.",
   description:
     "Growth Radar reads your analytics, lead capture forms, bookings and Google Search data every morning, and lists the changes worth acting on with the numbers behind each one.",
+  seoTitle: "Find traffic that isn't turning into leads",
   metaDescription:
     "Find traffic that is not turning into enquiries, pages with weak conversion and forms people stop finishing. Evidence-backed findings, ranked by priority, with before-and-after tracking.",
   keywords: [

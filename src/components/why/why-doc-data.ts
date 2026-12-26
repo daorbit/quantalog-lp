@@ -20,11 +20,13 @@ export const whyDocSections: WhyDocSection[] = [
     blocks: [
       {
         kind: "p",
-        text: "Quantalog is a growth workspace. It brings website analytics, lead capture, SEO, social posting, email campaigns and invoicing into one place, so the whole path from a first visit to a paid invoice lives in one workspace instead of five or six separate tools.",
+        // text: "Quantalog is a growth workspace. It brings website analytics, lead capture, SEO, social posting, email campaigns and invoicing into one place, so the whole path from a first visit to a paid invoice lives in one workspace instead of five or six separate tools.",
+        text: "Quantalog is a growth workspace. It brings website analytics, lead capture, SEO, social posting and email campaigns into one place, so the whole path from a first visit to a paying customer lives in one workspace instead of five or six separate tools.",
       },
       {
         kind: "p",
-        text: "Because every part shares the same data, a lead keeps its source from the moment it arrives. When you look at a paid invoice, you can see which page, search or post brought that customer to you.",
+        // text: "Because every part shares the same data, a lead keeps its source from the moment it arrives. When you look at a paid invoice, you can see which page, search or post brought that customer to you.",
+        text: "Because every part shares the same data, a lead keeps its source from the moment it arrives. When you look at a paying customer, you can see which page, search or post brought that customer to you.",
       },
       {
         kind: "callout",
@@ -97,8 +99,9 @@ export const whyDocSections: WhyDocSection[] = [
       {
         kind: "list",
         items: [
-          "Send quotations and GST-ready invoices, and turn an accepted quote into an invoice in one click.",
-          "Paid form responses can create a paid invoice automatically.",
+          // "Send quotations and GST-ready invoices, and turn an accepted quote into an invoice in one click.",
+          "Collect payments on your forms through your own Razorpay, Cashfree or PayU account.",
+          // "Paid form responses can create a paid invoice automatically.",
           "Keep the team moving with a shared task board.",
         ],
       },
@@ -107,7 +110,8 @@ export const whyDocSections: WhyDocSection[] = [
         kind: "list",
         items: [
           "Ask questions about your own numbers in plain words and get a direct answer.",
-          "Let Orbit draft forms and invoices, and send you weekly insights.",
+          // "Let Orbit draft forms and invoices, and send you weekly insights.",
+          "Let Orbit draft forms for you and send you weekly insights.",
           "Connect Claude or ChatGPT to your workspace through the Quantalog connector.",
         ],
       },
@@ -127,14 +131,16 @@ export const whyDocSections: WhyDocSection[] = [
           { title: "Attract", text: "Analytics, SEO and social posting show which pages, searches and posts bring people in." },
           { title: "Capture", text: "Forms, popups and bookings ask for the details that matter, at the moment someone is interested." },
           { title: "Convert", text: "The lead pipeline, email campaigns and tasks help you follow up while the lead is still warm." },
-          { title: "Get paid", text: "Quotes and invoices turn a won lead into revenue, with payment details and a share link." },
+          // { title: "Get paid", text: "Quotes and invoices turn a won lead into revenue, with payment details and a share link." },
+          { title: "Get paid", text: "Payment fields and paid bookings turn a won lead into revenue, paid straight into your own gateway account." },
           { title: "Learn and repeat", text: "Reports, Insights and Orbit tell you which channel brought your best customers, so you can put more into it." },
         ],
       },
       { kind: "h3", id: "grow-example", text: "An example" },
       {
         kind: "p",
-        text: "Someone finds your Instagram post, visits your pricing page and books a call through your form. You send a quote, they accept it and pay the invoice. In Quantalog this is one connected story: the report shows that Instagram brought you a paying customer, and the next post goes out with more confidence.",
+        // text: "Someone finds your Instagram post, visits your pricing page and books a call through your form. You send a quote, they accept it and pay the invoice. In Quantalog this is one connected story: the report shows that Instagram brought you a paying customer, and the next post goes out with more confidence.",
+        text: "Someone finds your Instagram post, visits your pricing page and books a call through your form. You agree on the work and they pay through your form. In Quantalog this is one connected story: the report shows that Instagram brought you a paying customer, and the next post goes out with more confidence.",
       },
     ],
   },
@@ -146,7 +152,8 @@ export const whyDocSections: WhyDocSection[] = [
         kind: "steps",
         items: [
           { title: "Add your website", text: "Create a workspace, add your site and paste one small script before </head>. Your first visit shows up live." },
-          { title: "Turn on the apps you need", text: "Open Apps and switch on only what you use, such as Tasks, Invoicing, Alerts or Campaigns." },
+          // { title: "Turn on the apps you need", text: "Open Apps and switch on only what you use, such as Tasks, Invoicing, Alerts or Campaigns." },
+          { title: "Turn on the apps you need", text: "Open Apps and switch on only what you use, such as Tasks, Goals, Alerts or Campaigns." },
           { title: "Publish a form", text: "Start from a template, a sentence for Orbit or a blank form, then share the link or embed it on your site." },
           { title: "Connect your channels", text: "Connect Search Console, LinkedIn, Instagram, Telegram or WhatsApp in a few clicks." },
           { title: "Read and act", text: "Schedule an email report, check Insights each week and ask Orbit what changed and why." },
@@ -174,7 +181,7 @@ export const whyDocSections: WhyDocSection[] = [
           ["SEO audits and Search Console", "Included", "An SEO suite"],
           ["Social post scheduling", "Included", "A scheduling app"],
           ["Email campaigns", "Included", "An email marketing tool"],
-          ["Quotes and invoices", "Included, GST-ready", "An invoicing app"],
+          // ["Quotes and invoices", "Included, GST-ready", "An invoicing app"],
           ["AI assistant on your data", "Included", "Copying numbers into a chatbot"],
         ],
       },
@@ -183,7 +190,8 @@ export const whyDocSections: WhyDocSection[] = [
         kind: "list",
         items: [
           "If you depend on Google Ads conversion imports or modelled ad attribution, Google Analytics does that better.",
-          "If you need full accounting with ledgers, expenses and inventory, use accounting software alongside Quantalog's invoicing.",
+          // "If you need full accounting with ledgers, expenses and inventory, use accounting software alongside Quantalog's invoicing.",
+          "If you need full accounting with ledgers, expenses and inventory, use accounting software alongside Quantalog.",
           "If you need a large enterprise data warehouse, a dedicated BI tool will go further.",
         ],
       },
@@ -241,7 +249,7 @@ export const whyDocSections: WhyDocSection[] = [
       {
         kind: "list",
         items: [
-          "Start free with up to 10k pageviews a month, and move up only when you grow.",
+          "Start free with one site and up to 10,000 events a month, and move up only when you grow.",
           "Paid plans add higher limits, longer ranges and more reports.",
           "Some Quantalog apps are a one-time unlock per workspace, never a new subscription.",
           "Orbit AI is included in every plan.",

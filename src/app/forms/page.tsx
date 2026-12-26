@@ -19,6 +19,7 @@ import { FormDropoffPreview } from "@/components/product/form-dropoff-preview";
 import { FormIntegrations } from "@/components/product/form-integrations";
 import { JsonLd } from "@/components/json-ld";
 import { graph, breadcrumbs, service, article, ORG_ID, SITE_ID } from "@/lib/schema";
+import { pageTitle } from "@/lib/page-title";
 import { site } from "@/lib/site";
 import { seoKeywords } from "@/lib/seo-keywords";
 import { formatDate } from "@/lib/blog";
@@ -175,7 +176,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: pageTitle(TITLE),
   description: META_DESCRIPTION,
   alternates: pageAlternates("/forms"),
   keywords: seoKeywords("forms"),
@@ -344,7 +345,8 @@ export default function FormsPage() {
         body="Side-by-side comparisons with the form builders teams most often leave, including where the other tool is the better choice."
       />
 
-      <RelatedProducts hrefs={["/analytics", "/invoicing", "/reports"]} />
+      {/* <RelatedProducts hrefs={["/analytics", "/invoicing", "/reports"]} /> */}
+      <RelatedProducts hrefs={["/analytics", "/orbit-ai", "/reports"]} />
 
       <Cta
         title="Build one and watch who fills it in."
