@@ -33,6 +33,11 @@ function Body() {
         <b>Check access</b>. Every Google Analytics widget in the workspace reads
         that property, and you can switch it at any time from the same panel.
       </P>
+      <P>
+        New here? The same two steps are part of signing up, and Home links to them
+        until Google Analytics is connected. You don&apos;t need the Quantalog script
+        to use GA4.
+      </P>
       <Ul>
         <Li>
           The property needs a web data stream for a website in this workspace.

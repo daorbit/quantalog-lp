@@ -62,6 +62,12 @@ function Body() {
         away. Only an owner of the property can add users.
       </Callout>
 
+      <P>
+        You can also do this while signing up, or later from Home. There you add the email and press <b>Verify</b>, and
+        Quantalog finds and links the property for your website. You don&apos;t need the Quantalog script to use Search
+        Console.
+      </P>
+
       <H2 id="linking">Linking a property</H2>
       <P>
         Back in Apps, the Google Search Console page lists every website in the workspace. Press{" "}

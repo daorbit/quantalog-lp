@@ -227,6 +227,10 @@ function Body() {
         </Li>
       </Ul>
       <P>
+        Until your first lead arrives, the cards on this page show a blurred
+        sample of what you will see.
+      </P>
+      <P>
         Each source shows its leads, how many you marked <b>Won</b> in the{" "}
         <a href="/docs/forms-entries-and-links#pipeline">pipeline</a>, and its
         win rate. Each response also shows its source, campaign and landing

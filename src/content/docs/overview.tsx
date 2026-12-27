@@ -30,8 +30,27 @@ function Body() {
 
       <H2 id="quickstart">Quickstart</H2>
       <P>
-        Sign up, create a site, and paste one script tag into your{" "}
-        <Code>&lt;head&gt;</Code>. Real-time numbers appear within seconds.
+        Sign up, name your workspace and add your website. Then pick where your
+        numbers come from. One is enough to start, and you can add the others later
+        from Home.
+      </P>
+      <Ul>
+        <Li>
+          <b>Google Analytics</b> — add our email to your GA4 property as a Viewer and
+          paste the property ID. <A href="/docs/google-analytics#connecting">See how</A>.
+        </Li>
+        <Li>
+          <b>Google Search Console</b> — add our email as a user, and we find your
+          property. <A href="/docs/search-visibility#connecting">See how</A>.
+        </Li>
+        <Li>
+          <b>The Quantalog script</b> — paste one script tag into your{" "}
+          <Code>&lt;head&gt;</Code>. Real-time numbers appear within seconds.
+        </Li>
+      </Ul>
+      <P>
+        Each one is checked before you move on. You can also skip this step: forms,
+        invoices, tasks and scheduled posts work without any of them.
       </P>
       <Pre label="index.html">{`<script async
   src="${site.api}/tracker.js"
@@ -44,9 +63,18 @@ function Body() {
 
       <H2 id="home">Your Home page</H2>
       <P>
-        Home shows today&apos;s visitors on a live world map, with this week&apos;s
-        numbers below it. It covers every site in your workspace. To build your own
-        layout, create a <A href="/docs/dashboards">dashboard</A>.
+        Home follows what you connected. With only Google Analytics or Search
+        Console, it shows those numbers for the last 7 or 30 days, and a link to add
+        the next source. With nothing connected yet, the map shows zeros and the cards
+        below it show a blurred sample of what you will see. Each card has a
+        button for the source that fills it, and <b>Connect data</b> at the top opens
+        the full list.
+      </P>
+      <P>
+        Once the Quantalog script is on your site, Home shows today&apos;s visitors on
+        a live world map, with this week&apos;s numbers below it. It covers every site
+        in your workspace. To build your own layout, create a{" "}
+        <A href="/docs/dashboards">dashboard</A>.
       </P>
       <Ul>
         <Li>
